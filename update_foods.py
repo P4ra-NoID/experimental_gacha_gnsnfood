@@ -68,28 +68,26 @@ def request_json(url, payload=None, retries=3):
     raise RuntimeError(f"取得に失敗しました: {url} ({last_error})")
 
 
-def fetch_entry_list_page(page_num, page_size=100):
-    """分類内の項目を1ページ分取る。filters の書き方は候補を順に試す。"""
-    payload_variants = [
-        {"filters": [], "menu_id": MENU_ID,
-         "page_num": page_num, "page_size": page_size, "use_es": True},
-        {"filters": {}, "menu_id": MENU_ID,
-         "page_num": page_num, "page_size": page_size, "use_es": True},
-        {"menu_id": MENU_ID,
-         "page_num": page_num, "page_size": page_size, "use_es": True},
-    ]
+def fetch_entry_list_page(page_num, page_size=30):
+    """分類内の項目を1ページ分取る。
+
+    page_size は 30 まで。100 を指定すると
+    retcode=100010 (invalid request parameter) になる。
+    """
+    payload = {"filters": [], "menu_id": MENU_ID,
+               "page_num": page_num, "page_size": page_size,
+               "use_es": True}
     errors = []
     for url in LIST_URLS:
-        for payload in payload_variants:
-            try:
-                result = request_json(url, payload, retries=1)
-            except RuntimeError as e:
-                errors.append(str(e))
-                continue
-            if result.get("retcode") == 0 and result.get("data"):
-                return result["data"]
-            errors.append(f"{url}: retcode={result.get('retcode')} "
-                          f"message={result.get('message')}")
+        try:
+            result = request_json(url, payload, retries=1)
+        except RuntimeError as e:
+            errors.append(str(e))
+            continue
+        if result.get("retcode") == 0 and result.get("data"):
+            return result["data"]
+        errors.append(f"{url}: retcode={result.get('retcode')} "
+                      f"message={result.get('message')}")
     raise RuntimeError("項目一覧を取得できませんでした:\n" + "\n".join(errors))
 
 
