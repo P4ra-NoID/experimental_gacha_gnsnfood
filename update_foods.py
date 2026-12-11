@@ -1,8 +1,13 @@
 #!/usr/bin/env python3
-"""HoYoWiki から「美味しそうな〜」料理を集めて foods.json を作る。
+"""HoYoWiki から料理を集めて foods.json を作る。
 
-手打ちしていた name / image / flavor / link を、wiki のデータから
-自動で組み立てるためのスクリプト。標準ライブラリだけで動く。
+「美味しそうな〜」（美味しい品質）と、その普通の品質の料理を集める。
+オリジナル料理や素材は入れない。手打ちしていた
+name / image / flavor / link を、wiki のデータから自動で組み立てる
+ためのスクリプト。標準ライブラリだけで動く。
+
+すでに foods.json にある料理は再取得せず、新しく増えた分だけ
+詳細を取りに行く（wiki へのアクセスを減らすため）。
 
 使い方:
     python3 update_foods.py
@@ -22,10 +27,10 @@ from pathlib import Path
 
 # テイワット物産（食べ物や素材が入っている分類）
 MENU_ID = "9"
-# 美味しい品質の料理だけを排出する、という今のガチャの仕様
+# 美味しい品質の料理名に付く接頭辞。普通の品質は接頭辞なし
 NAME_PREFIX = "美味しそうな"
 # これより少なかったら異常とみなして foods.json を上書きしない
-MIN_EXPECTED = 50
+MIN_EXPECTED = 200
 
 LIST_URLS = [
     "https://sg-wiki-api.hoyolab.com/hoyowiki/genshin/wapi/get_entry_page_list",
@@ -115,7 +120,7 @@ def strip_html(text):
     return re.sub(r"[ \t]+", " ", text).strip()
 
 
-def fetch_food(entry_id):
+def fetch_food(entry_id, expected_name, quality):
     result = request_json(ENTRY_URL.format(entry_id=entry_id))
     if result.get("retcode") != 0:
         raise RuntimeError(f"entry {entry_id}: {result.get('message')}")
@@ -123,39 +128,78 @@ def fetch_food(entry_id):
     name = (page.get("name") or "").strip()
     image = (page.get("icon_url") or "").strip()
     flavor = strip_html(page.get("desc") or "")
-    if not name.startswith(NAME_PREFIX) or not image or not flavor:
+    if name != expected_name or not image or not flavor:
         return None
     return {
         "name": name,
+        "quality": quality,
         "image": image,
         "flavor": flavor,
         "link": f"https://wiki.hoyolab.com/pc/genshin/entry/{entry_id}?lang=ja-jp",
     }
 
 
+def load_existing(out_path):
+    """既存の foods.json を entry ID -> 料理 の辞書で返す。"""
+    try:
+        data = json.loads(out_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    existing = {}
+    for food in data if isinstance(data, list) else []:
+        match = re.search(r"/entry/(\d+)", food.get("link") or "")
+        if match and food.get("name") and food.get("image") \
+                and food.get("flavor"):
+            existing[match.group(1)] = food
+    return existing
+
+
 def main():
+    out_path = Path(__file__).resolve().parent / "foods.json"
+    existing = load_existing(out_path)
+
     entries = fetch_all_entries()
-    targets = {}
+    by_name = {}
     for entry in entries:
         name = (entry.get("name") or "").strip()
         entry_id = str(entry.get("entry_page_id") or "").strip()
-        if entry_id and name.startswith(NAME_PREFIX):
-            targets[entry_id] = name
-    print(f"「{NAME_PREFIX}〜」の候補: {len(targets)}件")
+        if entry_id and name:
+            by_name.setdefault(name, entry_id)
+
+    # 「美味しそうな○○」と、同じ○○の普通の料理を候補にする。
+    # これで素材やオリジナル料理は混ざらない。
+    targets = []  # (entry_id, name, quality)
+    for name, entry_id in by_name.items():
+        if not name.startswith(NAME_PREFIX):
+            continue
+        targets.append((entry_id, name, "delicious"))
+        base_name = name[len(NAME_PREFIX):]
+        normal_id = by_name.get(base_name)
+        if normal_id:
+            targets.append((normal_id, base_name, "normal"))
+    targets.sort(key=lambda t: (t[1].removeprefix(NAME_PREFIX), t[2]))
+    delicious = sum(1 for t in targets if t[2] == "delicious")
+    print(f"候補: 美味しい {delicious}件 / "
+          f"普通 {len(targets) - delicious}件")
 
     foods = []
-    for i, entry_id in enumerate(sorted(targets, key=int), start=1):
-        try:
-            food = fetch_food(entry_id)
-        except RuntimeError as e:
-            print(f"  スキップ {entry_id} {targets[entry_id]}: {e}",
-                  file=sys.stderr)
+    fetched = 0
+    for entry_id, name, quality in targets:
+        cached = existing.get(entry_id)
+        if cached and cached.get("name") == name:
+            foods.append({**cached, "quality": quality})
             continue
+        try:
+            food = fetch_food(entry_id, name, quality)
+        except RuntimeError as e:
+            print(f"  スキップ {entry_id} {name}: {e}", file=sys.stderr)
+            continue
+        fetched += 1
         if food:
             foods.append(food)
-        if i % 50 == 0:
-            print(f"  詳細取得 {i} / {len(targets)}")
         time.sleep(0.15)  # wiki に優しく
+    print(f"詳細を新規取得: {fetched}件（既存の再利用: "
+          f"{len(foods) - fetched}件）")
 
     print(f"取得できた料理: {len(foods)}件")
     if len(foods) < MIN_EXPECTED:
@@ -163,7 +207,6 @@ def main():
               file=sys.stderr)
         return 1
 
-    out_path = Path(__file__).resolve().parent / "foods.json"
     out_path.write_text(
         json.dumps(foods, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",

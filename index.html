@@ -52,6 +52,28 @@ button:hover {
   transform: scale(1.05);  
 }  
   
+.mode-select {  
+  display: flex;  
+  flex-wrap: wrap;  
+  justify-content: center;  
+  gap: 4px;  
+  margin-bottom: 6px;  
+}  
+  
+.mode-btn {  
+  background: rgba(255,255,255,0.75);  
+  color: #8b5e34;  
+  border: 2px solid #c98c3a;  
+  padding: 8px 18px;  
+  font-size: 15px;  
+  margin: 4px;  
+}  
+  
+.mode-btn.selected {  
+  background: #c98c3a;  
+  color: white;  
+}  
+  
 .sound-toggle {  
   position: fixed;  
   top: 15px;  
@@ -144,6 +166,10 @@ a {
 🔉  
 </button>  <div class="container">    <h1>原神料理ガチャ</h1>    <div class="subtitle">  
     何が出るかな？  
+  </div>    <div class="mode-select" id="modeSelect">  
+    <button class="mode-btn" data-mode="delicious" onclick="setMode('delicious')">美味しいのだけ</button>  
+    <button class="mode-btn" data-mode="normal" onclick="setMode('normal')">普通のだけ</button>  
+    <button class="mode-btn selected" data-mode="all" onclick="setMode('all')">完全ランダム</button>  
   </div>    <button id="drawBtn" onclick="drawFood()">  
     1回注文する  
   </button>    <div class="note">  
@@ -151,7 +177,7 @@ a {
 初心者なのでUIが終わっています。許して  
 音出ます。オフにもできます。  
 あまり難しく考えず、気軽にポチポチしてください✌️  
-※現在排出されるのは美味しい料理のみで、  
+※美味しい料理と普通の料理が出ます。  
 オリジナル料理は提供されません。  
 ⚠️出典はHoYowikiからです  
 公式や他のサイトとは一切関係ありません  
@@ -180,7 +206,8 @@ a {
 
 <script>  
   
-let lastIndex = -1;  
+let lastLink = "";  
+let mode = "all";  
 let soundEnabled = true;  
 const titleBgm = document.getElementById("titleBgm");  
   
@@ -206,9 +233,25 @@ fetch("foods.json")
     console.error(error);
   });  
   
+function setMode(newMode) {  
+  mode = newMode;  
+  document.querySelectorAll(".mode-btn").forEach((btn) => {  
+    btn.classList.toggle("selected", btn.dataset.mode === mode);  
+  });  
+}  
+  
+function qualityOf(food) {  
+  if (food.quality) return food.quality;  
+  return food.name.startsWith("美味しそうな") ? "delicious" : "normal";  
+}  
+  
 function drawFood() {
 
-  if (foods.length === 0) {
+  const pool = mode === "all"  
+    ? foods  
+    : foods.filter((food) => qualityOf(food) === mode);  
+  
+  if (pool.length === 0) {
     alert("料理を読み込み中です。少し待ってからもう一度押してください。");
     return;
   }
@@ -223,15 +266,13 @@ function drawFood() {
     sfx.play().catch(() => {});  
   }  
   
-  let index;  
+  let food;  
   
   do {  
-    index = Math.floor(Math.random() * foods.length);  
-  } while (index === lastIndex);  
+    food = pool[Math.floor(Math.random() * pool.length)];  
+  } while (pool.length > 1 && food.link === lastLink);  
   
-  lastIndex = index;  
-  
-  const food = foods[index];  
+  lastLink = food.link;  
   
   document.getElementById("foodImage").src = food.image;  
   document.getElementById("foodName").textContent = food.name;  
@@ -240,6 +281,7 @@ function drawFood() {
   
   document.getElementById("card").style.display = "block";  
   document.getElementById("drawBtn").style.display = "none";  
+  document.getElementById("modeSelect").style.display = "none";  
   document.getElementById("againBtn").style.display = "inline-block";  
   document.getElementById("backBtn").style.display = "inline-block";  
   
@@ -256,6 +298,7 @@ function backToTitle() {
   
   document.getElementById("card").style.display = "none";  
   document.getElementById("drawBtn").style.display = "inline-block";  
+  document.getElementById("modeSelect").style.display = "flex";  
   document.getElementById("againBtn").style.display = "none";  
   document.getElementById("backBtn").style.display = "none";  
   
@@ -272,6 +315,7 @@ function backToTitle() {
   
   document.getElementById("card").style.display = "none";  
   document.getElementById("drawBtn").style.display = "inline-block";  
+  document.getElementById("modeSelect").style.display = "flex";  
   document.getElementById("againBtn").style.display = "none";  
   document.getElementById("backBtn").style.display = "none";  
   

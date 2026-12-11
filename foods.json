@@ -1,950 +1,2193 @@
 [
   {
-    "name": "美味しそうな獣肉のビリヤニ",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/11/29/86506456/4e9f475ae70b43d6763429bebfe28552_5556147725723283247.png",
-    "flavor": "肉の香ばしい匂いがするビリヤニ。パティサラの花びらは散らばるオアシスのように、ロングライスと肉でできた黄金色の王座に横たわる。香辛料の香りが米粒に均一に絡みついており、口に入れる度にさまざまな味を楽しめる。そしてまもなく皿の上が空っぽになると、最後の味を噛み締めようと、食通も唇を舐めずにはいられない。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/2951?lang=ja-jp"
+    "name": "美味しそうなお肉たっぷり寿司",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/04/06/75248538/8197957081671d3da56b1117016d7189_7755084518339485167.png",
+    "flavor": "焼いたお肉をネタにした寿司。柔らかな肉の食感と濃厚な肉汁は、一瞬にして歯と頬の隙間を満たす。一皿食べれば、まるで高い山の頂から遠くを眺めているかのような気分になり、不思議な満足感を得られる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/5195?lang=ja-jp",
+    "quality": "delicious"
   },
   {
-    "name": "美味しそうなローズシュリカンド",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/01/27/194600931/125693e093a85f84deb8a5271d84667f_5090880914516806554.png",
-    "flavor": "発酵乳で作られたデザート。密度ある凝乳（カード）と新鮮な花びら、香ばしいナッツの三者が甘く芳醇な味わいを醸し出す。滑らかなミルクの香りが喉を駆け抜け、あの頃咲き誇った花の馨りがゆったりと心に流れる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3088?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなサモサ",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/01/27/194600931/b3b0732c76a545ce3bed93cf0530c333_5370181866860570516.png",
-    "flavor": "油で揚げた軽食。サクサクな黄金色の皮は柔らかい餡をふっくらと包み込んでいる。一個目はがつがつ食べて、二個目はゆっくり味わう…そうしているうちにいつも間にか味に酔いしれてしまい、うっとりと再び手を伸ばした時には、皿の上にはもう何もないと気づく。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3346?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなポテトボート",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/01/26/194600931/ad584297947ddc7f504fa006d96087f4_7199494019389018772.png",
-    "flavor": "焼き上げたお菓子。砂金の川のように流れ出す魅力的なチーズが香りを凝縮し、美味しいルッカデヴァータダケと繊細で柔らかいジャガイモを運んでくれる。口に入れれば、まるで船に乗って、川をのんびり漂っているかのような気分に。この美食の旅が少しでも長く続きますように…",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3376?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな魚のクリームソース",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/01/26/194600931/4ce7e274a0532e45bdf044a3eaf41df0_1298480276799799367.png",
-    "flavor": "魚にソースをかけた料理。繊細なクリームソースの上に横たわる白く透き通った魚肉は、一口食べただけで魚が飛び出すような新鮮な美味しさを感じさせてくれる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3377?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなタンドリーチキン",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/01/26/194600931/3495895d4978eecafce2ef67b1a930c4_8420946932426808701.png",
-    "flavor": "スメール独自の鳥肉料理。踊る火種が鶏肉の旨味を赤い皮に閉じ込め、一口で豊かな風味が口中に広げる。香料のリズムに合わせて、舌の上で鳥肉がミステリアスで魅力的なスメールダンスを踊り、人々を祭りの宴会にいるような気分にさせてくれる…",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3379?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなシャフリサブスシチュー",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/02/17/132746206/8e56afa1fe17abf05d666ce698db9311_5640907715283353129.png",
-    "flavor": "風味の強いシチュー。独特な香りの素材が組み合わさって、味覚に素晴らしい刺激を与えてくれる。大きな肉の塊は柔らかく煮込まれ、深い緑色に包まれている。まるでこれを味わった人を緑豊かな森の中での散策に誘っているようだ。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3467?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな香味ミートロール",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/02/17/132746206/a446c17005e879b045f07f0506bc982c_6040049332763655108.png",
-    "flavor": "ひき肉をベースにした料理。パリッとした歯ざわりの皮に、風味豊かなおいしい具が包まれていて、普通のミートロールよりも層が厚いのが特徴。一つ食べるだけで、肉の香りが幸福感とともに脳天を突き抜け、独特の味わいを楽しめる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3471?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなエルマイト鍋",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/03/04/171031298/166ab918cda91ce52fc05c0882ab9eb1_5079324445146392920.png",
-    "flavor": "煮込んでできた肉料理。大きな獣肉の塊が濃厚なスープに浸っており、口に入れただけでとろけていく。独特な風味の香辛料が肉の香りとのハーモニーを作っており、それが舌の上で砂漠の歌を奏でれば、舌鼓を打たずにはいられない。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3625?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなハニートゥルンバ",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/03/04/171031298/a3b1aca199a5ca4b81c74660766dba0d_936907432198606628.png",
-    "flavor": "油で揚げたスイーツ。甘いシロップを身に纏う、黄金色が鮮やかな一口サイズのトゥルンバは、一つ食べたらまた一つと、あっという間に平らげてしまう。おや、皿にまだ少しだけシロップが残っているようだ。この甘いひとときをもう少しだけ延ばせるかも…？",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3629?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなミントフルーツティー",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/04/04/171031298/720f900fa5474c7542ad28c724143568_1261432968770895064.png",
-    "flavor": "さっぱりした爽やかなドリンク。お茶の甘くて濃厚な風味が爽やかな花の香りと融合し、同時に果物の甘さと絡み合う。それが喉を通れば、まるで芳しい花が咲き誇ったかのよう。あれ、なんでまたコップに氷しか残ってないんだろう？",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3691?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな超贅沢盛り合わせピザ",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/04/06/171031298/2721dd9bdee29277da7650edecf80076_13977028288001918.png",
-    "flavor": "トッピングの豊富なピザ。出来たての湯気の中、パリッとした耳を軽く引っ張ると、まるで滝のようなチーズが香ばしい肉の香りを纏って、舌を満足させてくれる。もちろん、満腹感もがっつりだ。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3697?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな瓊玉果湯",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/04/14/171031298/60b4ce8fadb7f0cb3424834f7d0b0594_229014712260572990.png",
-    "flavor": "璃月の伝統的なデザート。透き通ったスープに浸る大きな果物は、さらさらと流れる川に漂う船のようであり、舌に踊る花と果物の香りはまるでそよ風のようだ。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3782?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなファテ",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/04/14/171031298/8f27d682b8483c15a74fd325a72a7c23_8831710647615074442.png",
-    "flavor": "古くから伝わるスメール料理。柔らかなヨーグルトが香ばしいツルツル豆を包み、シルクのような夢へといざなってくれる。夢から覚めても、まだ口にピタパンの香ばしい麦の香りが残っている。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3785?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな花と果実のトリオ",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/25/75248538/1a69782042748a1fc6c9ca4f32f1a228_7607592714850674716.png",
-    "flavor": "ロマンチックな匂い溢れるデザート。甘ったるい香りが漂うサクサクの皮と口当たりのいい爽やかなフルーツ餡が口の中で溶け込み合う絶品。一番歓声を上げたくなるのは、こんがり焼き色と雪のような真っ白がいい具合に混じったメレンゲ。まるで太陽の光で焼かれた雲のようで、まさに空へ舞い上がるほどの美味しさを舌先にたっぷりとプレゼントしてくれる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4155?lang=ja-jp"
+    "name": "お肉たっぷり寿司",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/03/17/75248538/e1385914166724e5337c2bbaba9b1eeb_857684068431499823.png",
+    "flavor": "焼いたお肉をネタにした寿司。柔らかな薄切り肉が幾層にも重なり、高い山となっている。繊細な大根おろしが意味するのは白い山頂だ。この一皿は見た目だけでなく、味覚も楽しませてくれる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/5194?lang=ja-jp"
   },
   {
     "name": "美味しそうなきのこのクリームスープ",
     "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/71d6cc5e50f0449b7625962eac4a32b2_765887116183467643.png",
     "flavor": "どこにでもある濃厚なスープ。滑らかで温かい口当たりは、まるでシルクに包まれ、舞台の上でしなやかに軽やかに踊っているかのようだ…幕が下りた後も、豊かなその余韻はしばらく続く。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4160?lang=ja-jp"
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4160?lang=ja-jp",
+    "quality": "delicious"
   },
   {
-    "name": "美味しそうなフォアグラ・ドゥ・フォンテーヌ",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/659486bc43f59dc7d56dc69f1646d699_4340530168776703737.png",
-    "flavor": "フォンテーヌの伝統料理。柔らかく繊細な口当たりは、まるで滑らかなシルクのよう。舌先でそっと触れただけで、スルッと喉へと滑り込む。これほど贅沢を極めた絶品料理はまさに罪の味だが、もし食べなければ、それこそ一生の罪だろう。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4161?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな鴨肉のコンフィ",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/bbee3d761dd107f78c44025eb2244a76_8888008471856957578.png",
-    "flavor": "焼いて仕上げた料理。ふっくらとジューシーな鴨のもも肉は「コンフィ」という名の魔法によって、皮はカリッと、肉質はちょうどいい加減の柔らかさに仕上がっている…調理に費やした時間と苦労がこの瞬間、全て報われたのだ！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4164?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなポワソンチャンティー・パイ",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/09bb8b6ede6361865be69a9a36d746a3_974498206753510462.png",
-    "flavor": "魚がベースのミートパイ。火の踊りの中で、魚の脂がじわっとパイに染み込み、サクッと膨らんだ皮に焼き色が付きはじめる。出来立てのパイを待ちかねてフーフー吹きながら一口かじると、お魚たちが舌先で讃美歌を歌い始めたかのようだ。伸びやかに響くその歌声はとてもロマンチックだ。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4168?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなガーリックバゲット",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/136a63f3b3e261bc680582d402e2da6a_6409653201387545800.png",
-    "flavor": "スライスしたバゲット。フォンテーヌでは、一番美味しいバゲットを作るパン職人を選抜する大会が定期的に開かれるという。選抜されたパン職人はパレ・メルモニアでその腕を披露することになる。もしこのバゲットで大会に参加したら、優勝すること間違いなし！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4172?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなフィッシュアンドチップス",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/dda6dd585feb5b835d5d8ce1fd180dac_6558452589153750040.png",
-    "flavor": "油で揚げたおつまみ。お魚の切り身と短冊切りのジャガイモが油の中で楽しそうにジュワジュワっと音を立て、高温から生まれた魅力的な匂いが複雑に絡み合っては、鼻先をくすぐる…もしポテトを食べることよりも幸せなことがあるとすれば、それはきっとフィッシュフライと一緒に頬張ることだろう！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4175?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなミートソースラザニア",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/9ace902ff51ce7bc990ed82a409ac8f2_7754634416148769966.png",
-    "flavor": "焼き上げたパスタ料理。鍋と火の歌の中で精練されたミートソースが、ラザニア用パスタとチーズで築き上げられた王座で王冠をその手に。口に入れた瞬間、言葉では言い表せない程の美味しさに脳が占領され、今日を「ミートソースラザニアの日」と定めたくなる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4177?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなイル・フロッタント",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/3776afe2e9d337b96f3e289fe5ae8502_6781132279042180024.png",
-    "flavor": "卵白で作ったデザート。白霜のようなソースの上に、ふわふわの露のようなメレンゲが浮かぶその姿は、まるで旅人の探索を待ちわびる不思議なお宝のようだ。言葉では言い表せないほどの美味しさは、豪華な宝箱を開けた時と同じように満足感たっぷり！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4180?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなフォンテーヌ風オニオンスープ",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/af7f6f66ca7ee9c51268c577ffb71dff_5329398968785237942.png",
-    "flavor": "玉ねぎがベースのスープ。とろーんと伸びる金色のチーズに、上の面はサクサクで下の面はジュワーッと柔らかいパン。玉葱のコクに薄めの塩味がアクセントとなり、少しいただくだけで全身がぽっかぽかになる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4182?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなラタトゥイユ・タッセス",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/4559d19bea68b3fad1c6b1c8831bc09c_4004415741016773097.png",
-    "flavor": "色んな野菜を入れて作ったごった煮。噂によれば、かつてフォンテーヌで最も厳しいと言われる美食家が、この素朴な一品を食べた後、自身の子供時代を思い出し、熱い涙を流したという。この物語には誇張された部分があるかもしれないが、目の前のこの料理は正真正銘の美食と言えよう。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4186?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなタルタルタワー",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/25/75248538/8b8b341bf4ccaf5bfadc0b6dde130421_2021076662243706421.png",
-    "flavor": "新鮮な生肉料理。まろやかで柔らかい鮮肉のミンチに、卵の黄身が絡まり、ジューシーな甘味が際立つ。肉の旨味と豊かな汁の香りが口の中で歓喜のパレードを披露し、最も純粋で原始的な美味しさを満喫させてくれる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4189?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなベッシーチキン",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/09/11/75248538/c4481cd74b31604d19d62ebef022163e_5290238724400395562.png",
-    "flavor": "フォンテーヌの有名な伝統料理。旨味たっぷりの汁が肉の中にぎゅっと閉じ込められ、豊かな香りが魅力のこの料理は、グルメたちの最愛の一品。あっという間に一皿を平らげた後も、その僅かに残る余韻を楽しもうと思わず唇を舐めてしまう。ほっぺが落ちる程美味しいこの料理は、フォンテーヌのグルメ界の輝く宝石と言っていいだろう。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4192?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなポワソンシーフードスープ",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/a31e32c096840f5bf33b731b8f32abe2_2855899818535844605.png",
-    "flavor": "水産物で作ったスープ。お日様の光を浴びて金色に輝くさざ波のような濃厚なスープは、海の豊かな香りとともに口の中に流れ込む。たっぷり入った様々な海鮮の具は、代々受け継がれる名画の色合いのように、相互に入り混じりながらも調和がとれている。あっという間に飲み干した後は、スープの1滴たりとも残すまいとパンにつけて食べずにはいられない。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4197?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな水郷のアスピック",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/284037ad33f8d331b280c93b4165f38d_3283554579024375539.png",
-    "flavor": "水産物で作った冷菜。肉ゼリーと魚卵が口の中でプチプチと炸裂し、驚きと喜びに満ちた味覚を楽しめる。間もなくして一皿平らげられた。周りに誰もいないし…こっそりお皿を舐めてもいいだろう、ね？",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4201?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなパート・ドゥ・フリュイ",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/ccf7bb6197c09c1ef25b44ef71e5c7d6_1367891605904637210.png",
-    "flavor": "柔らかいスイーツ。一口噛んだ瞬間、フルーツの香りが口いっぱいに広がり、まるで色とりどりの果樹園が小さなスイーツの中に濃縮されたかのようだ。知らぬうちに、キャンディージャーは空っぽになってしまったが、手にくっついたべたべたのアイシングさえ無駄にしたくない！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4204?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな晶螺マドレーヌ",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/02b8a382eed2ae9b65ec7500f80df842_4003856994817542145.png",
-    "flavor": "可愛い形をしたデザート。フォンテーヌにはある言い伝えがある——「もし世の中に晶螺マドレーヌが嫌いな人がいるとすれば、それはきっと晶螺マドレーヌを食べたことがないからだろう。」ふわふわの口当たりと甘さが織りなすこのケーキを食べたら、きっと誰もが直ちにその虜となるだろう！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4207?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな仙果スムージー",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/31/75248538/e028880153e5190b845b80647cacf9b9_2503440603525189338.png",
-    "flavor": "シンプルな色合いのドリンク。ほんのわずかにフルーツの香りを帯びた爽やかなかき氷を口に入れると、思わずこんな想像をしてみる——慶雲頂の仙気をまとった雲も、こんなふわふわで不思議な味がするんじゃないだろうか？",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4243?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな清露デュエット",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/31/75248538/66d2ae5855b182acc30945d3c1eaba5a_2532477986675292911.png",
-    "flavor": "二種のフルーツのフレーバーが楽しめるドリンク。一口飲むと、果物の香りが口の中でこだまし、白いビーチに座ってオレンジ色の朝日がゆっくりと昇る景色を眺めているかのような感覚とともに、気持ちもやる気満々になる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4246?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなスペアリブのロースト",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/06/132746206/0ed637cdf0d00d7f4a1b6dc86d7f84cb_2375025099872109964.png",
-    "flavor": "パリパリの皮で覆われた肉料理。オーブンから取り出しもしないうちに、肉の香ばしさが漂ってくる。一口食べると、皮のサクッとした食感と、肉のとろけるような柔らかさが広がる。運ばれてきた瞬間、食卓の主役に！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4391?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなコンソメスープ",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/06/132746206/6fb291038491be2beb69de8aa4d9ca7d_7532847782679593008.png",
-    "flavor": "手間暇かけて調理されたスープ。食器に浅く注がれたスープには、広大な青空と果てしない大地のエッセンスが閉じ込められており、肉と野菜の香りが見事に調和している。かつて、スチームバード新聞のあるコラムニストが、筆が進まず困っていた。しかしこのスープを一杯飲むと、たちまちインスピレーションが湧きあがり、どんどん筆が乗ったのだという。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4395?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなトラウト·アマンディーヌ",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/06/132746206/6424a8473a6448a31af6e80392c7fa9a_1312441080020830790.png",
-    "flavor": "油で焼いた大きな魚肉。甘くてサクサクの杏仁と、ジューシーな魚を一緒に盛り付ける。海流に身を任せて漂うかのような感覚を味わいながら、弾けるような新鮮な風味を思う存分楽しむことができる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4398?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなコーヒーババロア",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/08/75248538/77397b011437d526407c992bcd621dbe_1280030014661809087.png",
-    "flavor": "爽やかなデザート。濃厚な卵とミルクの香り、コーヒーの豊かな味わいが舌の上で絶妙に融合する。特に驚かされるのは、シルクのような滑らかさ。そして、きめ細かさを損なわない食感。レストランの、いっこうに人気が衰えないデザートメニューだというのも納得の一品！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4433?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなハギス",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/08/75248538/8dab4296f1ed89e64c2a3270d7cb5199_6051972396810124015.png",
-    "flavor": "濃厚な風味の料理。一口味わうと、芳醇な臓物とさまざまな香料が舌の上で多層的な味を展開する。じっくり味わうと、溢れるような肉の風味の中に長い余韻が心地よく続く。ある詩人がこれを食べた後、感激のあまり、賛美の詩を書き綴ったというが、無理からぬことであろう。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4436?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなポート風トリップ",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/08/75248538/641f92beb2516083c521625ad863bbad_8070765725830688129.png",
-    "flavor": "内臓を主な材料とした料理。大きくてホロホロのハチノスは、フルーティーな香りを放っている。意表を突く斬新さはないが、芳醇な伝統の風味に満ちる。食べ始めたら、もうフォークが止まらない！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4439?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなナルボンヌのトマトファルシ",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/08/75248538/83cab5cd3f60529384eaa9a511eebc41_8376039625862816499.png",
-    "flavor": "栄養バランスが良い料理。ジューシーでふっくらしたトマトは、しっかりした挽肉に軽やかな遊び心を添える。一口かじっただけで絶妙な酸味が広がり、丸ごと完食すれば美味しさのあまり、心の曇り空もすっかり晴れ渡る。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4442?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなポム・ブラック・プティング",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/07/75248538/502c89cfe9957771120dd3531fd17972_1860185456680139444.png",
-    "flavor": "フォンテーヌの伝統料理。ブラッドソーセージの脂っこさを、甘く香ばしいリンゴが絶妙に中和しており、辺りにはこんがり焼けた香ばしい匂いが漂う。思わず目を輝かせて、感嘆の声を上げてしまった。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4445?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなカスレ",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/08/75248538/c0aa1a412c828970d5ae41445fe3b236_8225910349547419600.png",
-    "flavor": "素朴な郷土煮込み料理。時間は美味しさを引き出す魔法の武器。長時間じっくり煮込んだことで、肉は旨味たっぷりのスープを吸い込み、とろけるような柔らかさに。その肉と風味豊かな豆が合わされば、心温まる美味しさが生まれる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4448?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなクレームクレープシュゼット",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/08/75248538/6412c3609eeb6c916dd5788d06fd3b37_2523847415550668814.png",
-    "flavor": "具材の入ったクレープ。軽やかなクリームと濃厚なジャムが絶妙なハーモニーを奏で、柔らかなクレープは、まるで風になびくスカート。舌の上で優雅なダンスが始まる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4451?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなフォカロルスのために",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/11/10/75248538/761a8fb7a91be8cadeb1d7ebe9db4b08_1560054755805478226.png",
-    "flavor": "長方形の小さなケーキ。コーヒーとアーモンドの香りが思考を前へと押し進めてくれる。いつの間にか、絶え間なく展開する壮大華麗な歌劇に引き込まれたかのよう。その魅力に浸りながら、最後の幕が下りてこないことを願うばかり。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4588?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなプクプクシュークリーム",
-    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/11/10/75248538/23d950dec1143e784ed6d560ac7faca3_3838263578070212118.png",
-    "flavor": "クリームを挟んだデザート。一口食べると病みつきになり、思わず残りを一気に平らげてしまう。口元に付いたクリームでさえ、心を幸せな気持ちで満たしてくれる。食後のデザートがいつもこれだったら、この冒険生活はどれほど素晴らしいものになるだろう！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4590?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなポンコロ・ワッカリング",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2023/12/27/75248538/c3d1586b11e2716406a7036e9c55499d_5270870379396228840.png",
-    "flavor": "金色に輝く揚げ物で一種の軽食。出来たての香ばしい香りが漂うと、誰もがすぐに食欲をそそられる。左手で「ワッカリング」を持ち、右手で「ポンコロ」をつまむ。軽妙なサクサク音と共に、口いっぱいに旨味が広がる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4816?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなカラフルマカロン",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2023/12/27/75248538/d2249748f0b0d025eb1d96051d68e7f9_8986809818399500795.png",
-    "flavor": "色とりどりの丸い小さな焼き菓子。外は薄くサクサクで中はしっとり柔らかく、すべてが完璧でちょうどいい具合。一つ食べてみると、まるで子猫に軽く鼻先を擦り付けられたような気持ちになる。誰もがこの甘いロマンに魅了されるだろう。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4819?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな千霊ムース",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2023/12/27/75248538/b9b41726668159a6d9c155d86392227d_220899453088873073.png",
-    "flavor": "青く輝く千霊祭のデザート。それはキラキラと透き通っており、まるで輝く水面のよう。形は上品で趣があり、枝から摘んだばかりの花を思わせる。口当たりが軽やかで、雪溶けのような喉越しを味わえる。千霊祭で最も幸せな点を挙げるなら、これほど美味しいものを食べられることであろう！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4824?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな金玉満堂",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/27/75248538/da24ab22c1dd1b066084b3cda642d784_3086648837396925045.png",
-    "flavor": "新鮮な香り漂う璃月の料理。なめらかに練り上げたカニの身とみそがプリプリしたエビを包んだ様は、まるで精巧に細工された宝物のようで、思わず食指が動く。味見をすると、口の中に新鮮な香りがあふれ、舌の上では波が湧き上がる——エビとカニの群れがなす、美味の川を堪能できるだろう。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4957?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな繁絃急管",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/27/75248538/f976ffbc5d24f6ef2ffcc15dabf9b165_1172849323542623103.png",
-    "flavor": "独特な風味の肉料理。それぞれ食感の異なるこま切り肉はさまざまな楽器を一斉に奏でたようで、繊細な味付けがたくさんの香りを巧みに融合させている。ある評論家が言うように、百の調べに乗って味が千変万化し、複雑に絡み合うこま切れ肉からは色々な味が続々と出てくる——その妙はまるで仙境に登るかのごとく…",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4960?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな知足常楽",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/27/75248538/5053defa9b0a6150fc9838c5dfc0f5ae_9167993608415249926.png",
-    "flavor": "にがりの旨味が香る豆腐料理。香ばしく炒めた豆腐には濃厚な香りの出汁が含まれており、クセになる辛さの中に何とも言えない「肉の香り」が漂う。軽く噛むだけで口の中にコクが広がり、余韻が尽きない。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4963?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな心尽くし",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/27/75248538/5d43adb7c773adc68d3cc364f6b56073_6680788390849624448.png",
-    "flavor": "豊富な食材を用いた主食。黄金色の卵液がご飯の一粒一粒に錦の衣を羽織らせ、ハムの芳醇な薫りが、強い火力によってその中に見事に沁み込んでいる。このように心のこもった料理を味わえば、遠路はるばる訪れた親族や友人の誰もが「わが家に帰ったような気分」になるだろう。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4966?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな八宝福禄鴨",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/10/75248538/03a277e51d5dca285e0514bfaf5bdb73_2146378108869630989.png",
-    "flavor": "真の力量が試される料理。丸々と太った福禄鴨が鍋から出ると、食欲を抑えきれなくなる。最後に濃厚な餡をかけ、さらに赤くつや出しをする。こうして、色・香り・味が集まって一体となる。一口食べれば忘れられないこと違いなし。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4969?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなモツのコリコリ炒め",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/10/75248538/f2c4d90f4742b5e2524765672aef9a08_2898686255360552095.png",
-    "flavor": "璃月の名物料理の一つ。紅と白の二輪の肉の花が、舌の先で咲いているかのようだ。柔らかくて歯ごたえが良く、塩辛い風味がよく染み込んでいて、まさに絶品と言える。ペロリと一皿平らげて、美味なりと連呼することだろう。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4972?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな大肉団子の醤油煮",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/10/75248538/d2b2ee543f7d6df61ee9813eba8337ea_8014396247676352735.png",
-    "flavor": "伝統的な璃月の名物料理。青々とした刻みネギと赤い肉団子がお互いを引き立て合っている。繊細かつ卓越した包丁さばきによって、口に入れるとすぐにとろけ、脂がのっているのにしつこくない。一口食べれば、思わず絶賛の声が漏れる。すべて平らげれば、きっと幸運に恵まれるだろう。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4975?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな蜜汁チャーシュー",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/10/75248538/c863f328c041f2268a452044e47b119a_6302031794386406345.png",
-    "flavor": "璃月伝統の焼き料理の一つ。赤くふっくらとしており、香りは芳醇で味は濃厚。一目見ただけで食べたくてたまらなくなるだろう。口に入れると甘みのある肉からたっぷりの肉汁が広がる。ご飯一杯ではとても足りないだろう！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4978?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな良茶満月",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/10/75248538/5cdd9132dcf2e255e490df88d66cc089_6416606948223745023.png",
-    "flavor": "卵黄が入った茶葉のお菓子。舌触りの良い卵黄がほろほろとほぐれ、そこに幽谷のかすかなお茶の香りが混ざり合う。ほんの一口かじるだけで確実に幸せな気持ちになることができ、うっとりとする。飽きることなく何個でも食べられ、最後は口の端についた皮さえも逃がさず食べたくなる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4981?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな玉紋茶葉蛋",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/10/75248538/a9ba44bab4d6f34f0249917ee5f695d3_4233610346311308129.png",
-    "flavor": "伝統的な璃月料理の一つ。茶の香りが卵の中に見事に溶け込んでいて、大きくかぶりついても、少しずつかじっても、どちらも味わい深いものがある。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4984?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな仔鳩の茶葉燻製",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/10/75248538/940904b2eb34d0233704f84b2faa4b02_2031266020904401127.png",
-    "flavor": "人々に愛される料理。薄い皮はパリッとしており、まるで褐色を帯びた半透明の紙のようである。引き締まった鳩肉とコクのある肉汁は、客の食欲を満足させるばかりか、その心までをも鷲掴みにする。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4987?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな古華風・魚と羊肉の煮込み",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/10/75248538/652b061e199406b254fd259faba441d4_5881193768140104280.png",
-    "flavor": "手記に載っていた古い料理。乳白色のスープが喉を通ると、あまりに美味しすぎて、胃が二つないのを惜しいと思ってしまう。冬にこんな鍋を食べたら、次の春は物足りなく感じてしまうのではないだろうか。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4990?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな沈玉茶",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/10/75248538/69627b7f7b5dc8c6a1f33eb96db6ef34_1382738701439611336.png",
-    "flavor": "よく見る璃月のお茶。その口当たりは淡く上品。まるでそよ風が、沈玉の谷いっぱいに広がる爽やかな香りを口の中に運び、茶山の上でさらさらと湧く水の音を耳元に届けてくれているかのようだ。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4993?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなお肉たっぷり寿司",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/04/06/75248538/8197957081671d3da56b1117016d7189_7755084518339485167.png",
-    "flavor": "焼いたお肉をネタにした寿司。柔らかな肉の食感と濃厚な肉汁は、一瞬にして歯と頬の隙間を満たす。一皿食べれば、まるで高い山の頂から遠くを眺めているかのような気分になり、不思議な満足感を得られる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/5195?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなバブルスフレ",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/04/28/75248538/34bf9a5757f03c449f32eb583c9b9fab_4807637815831779183.png",
-    "flavor": "バブルオレンジに詰めた小さなケーキ。最初はふんわりとした食感で、やがて濃厚な卵の風味と爽やかでフルーティーな香りが口の中でとろける。まるで柔らかな雲の中で溺れているかのよう——周りの空気までほのかに甘く染まる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/5614?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな鴨胸肉のオレンジソースソテー",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/06/07/75248538/7f9ac358fc7a417dfeb0bfca654fc723_8193509580283923475.png",
-    "flavor": "果物の香りがする肉料理。柑橘の香りがジューシーな鴨肉に独特の甘さを添える。完全に飲み込む前に、フォークが次の一切れに移ってしまう——待ちきれないほどの美味しさなのだ。フォンテーヌの食文化がいかに変化しようとも、この料理が定番の一品として残り続けているのも納得できる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/5718?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなフリカッセ・ドゥ・プーレ",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/07/26/75248538/f4ee1b9f189ec011f5672d4256ea83ab_4600390202522817828.png",
-    "flavor": "誰もが知るフォンテーヌの肉料理。クリームとチキンがロマンチックなダンスを踊り、たちまち濃厚な香りを広げて、食べた人を心地よくさせる。噂によると、この料理はフォンテーヌの食卓の常連らしい…こんなに美味しいなら、確かに一生食べても飽きないだろう。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6283?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなプクプクアイスクリーム",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/07/26/75248538/5640ebd6b6329b16890b13d6c1361b32_6796190113647939097.png",
-    "flavor": "水色のアイスクリーム。カップにあるキュートなプクプク獣の模様がいいアクセントとなっている。ミルクの香りが織りなすまろやかな味わいが、塩気と交じり合う。食べるときはまるで海流を漂うかのような、新たな冒険に出会える。このような美味しい冒険は、いつまでも終わらないことを願いたい！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6287?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなカリカリクロワッサン",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/07/26/75248538/69d74ec9c272d513fd324f405e4221b0_3992944928879648999.png",
-    "flavor": "パンとコーヒーのセット。両端の尖ったパンは、外はカリカリ、中はふっくら。バターの甘い匂いが漂っている。コーヒーの濃い香りと交じり合い、まさに傑作と言える一品。朝食でも間食でも、このような完璧なセットを食べられたら、どんなに疲れた人でも元気を取り戻せるだろう。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6290?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな獣肉ハリケーン",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/06/75248538/98cb2a6b6864be064993489f931746de_1688236615673620393.png",
-    "flavor": "人気の肉料理。濃厚な肉の香りが体と心に旋風を巻き起こし、肉料理への欲求を満たしてくれる。なるほど、大勢が集まる場でこの料理が必ず登場するのも頷ける。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6692?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなアップルシュトゥルーデル",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/06/75248538/f1a8b5eb086db5004a298eedeb3f9f41_6150476580846727733.png",
-    "flavor": "リンゴをベースにした伝統的なスイーツ。甘いリンゴの香りが鼻から抜けると、暖炉の傍にいるかのような幸福感に包まれる。一口目を飲み込まないうちから、まるで誰かに操られるかのように、フォークは次の一切れへと伸びていく。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6695?lang=ja-jp"
+    "name": "きのこのクリームスープ",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/26/75248538/fc2f0df85700e8516664fe2092589f7e_2041081421690414315.png",
+    "flavor": "どこにでもある濃厚なスープ。十分に煮込んだ具材を潰してペースト状にし、クリームと一緒に温めれば出来上がり。シンプルながら熱々の美味しさを堪能できて、胃袋も心もぽかぽかにしてくれる一品。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4158?lang=ja-jp"
   },
   {
     "name": "美味しそうなきらきらジュエリー",
     "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/06/75248538/9923f147fc42d879d050be27dce05c5c_2230210948153994352.png",
     "flavor": "カラフルなクッキー。透明感のある甘酸っぱいジャムの光沢で、サクサクのクッキーがさらに魅力的に輝いて見える。鮮やかでカラフルなお菓子の味は、高級宝石と同じくらい価値がある！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6698?lang=ja-jp"
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6698?lang=ja-jp",
+    "quality": "delicious"
   },
   {
-    "name": "美味しそうな温泉タイム",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/06/75248538/9ffa3de9479b5c655acdc9deea169343_2778828852598014429.png",
-    "flavor": "グレインの実で作ったピザ。長く伸びたチーズの糸がまるで金色の滝のよう。ジューシーなグレインの実の甘みと塩気のハーモニーに胃袋が踊りまくる。一皿平らげた後もしばらく余韻が残る。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6701?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなドキドキポンポン",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/fcdcff70a514debebb9b5872b331c52c_443088457280669319.png",
-    "flavor": "色んな味がするお菓子。口の中で「小さな爆弾」が次々と炸裂する感触は、サプライズの連続。たまらず両手で交互に口の中へ放り込めば、パチパチという音と共に、ストレスまで一気に吹っ飛ぶ。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6704?lang=ja-jp"
+    "name": "きらきらジュエリー",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/03/75248538/fc87e40b40bb4688690b6a3cccdb6e89_5147141424341072331.png",
+    "flavor": "カラフルなクッキー。生地のプレートの上に、様々な色合いをした違う味のジャムが飾られている。まるで精巧な宝石のペンダントのようだが、正体は甘くて美味しいクッキー。間違えないように注意して！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6697?lang=ja-jp"
   },
   {
     "name": "美味しそうなちび竜ビスケット",
     "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/b1489cbc2791b8616d3b5f3e95a07a62_2652775060129806344.png",
     "flavor": "赤ちゃん竜の形をしたクッキー。香ばしいバターの香りが食欲をくすぐり、ショコアトゥルの種とグレインの実が織り成す美味しさを引き立てる。可愛らしい見た目は人を魅了し、甘い匂いで次に伸ばす手を止められない。指先から零れ落ちるクッキーの欠片も見逃さない！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6707?lang=ja-jp"
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6707?lang=ja-jp",
+    "quality": "delicious"
   },
   {
-    "name": "美味しそうなカラフルフォレスト",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/248b5d525f067160c892b5d6d1c4da51_118394712986404472.png",
-    "flavor": "新鮮なフルーツと野菜のサラダ。酸味の効いた豊かな味が舌から心へと染みわたり、まるで森の中を散策している時のような、瑞々しい爽やかさを感じられる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6710?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな魚のミントソースグリル",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/fd9d6abdbf2f4bbe1284d195d2bfe4bd_7316689879253543299.png",
-    "flavor": "たっぷりソースの絡んだ焼き魚。香ばしいカリカリの皮と、柔らかく弾力のある身…ごく普通の調理方法が生んだ、最上の味わい。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6713?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなタタコス",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/e1021b29e17aa669d5c3697101a47065_1267573447403724849.png",
-    "flavor": "薄い生地で具材を包んだ料理。熱々の生地と具をかじり、口の中に流れ込んでくる香りと情熱に酔いしれていると、ナタの人々に伝わる、とある言葉が思い浮かぶ——「人生は裏切っても、タタコスは絶対に裏切らない」。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6716?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなセビチェ",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/bcaf4e4cbc27f15079d4ae790e59a9ec_8020092322914662361.png",
-    "flavor": "フルーツ香る魚のマリネ。フレッシュな味わいの後に、酸味と辛味の織りなす刺激の波が押し寄せる。波のように幾重にも重なる味が、小さな魚料理に凝縮されている。味の海のサーフィンが終わっても、興奮は冷めない。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6719?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなチョコレート",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/791362fe91f0110ed17885df3bc3d863_2621836743181200340.png",
-    "flavor": "ボール状のおやつ。口に入れるとベルベットのように滑らかに溶け始め、ショコアトゥルの種のほのかな温かさの後に、軽やかな甘みが広がる。味わっていると、最後には自然と笑みがこぼれてしまう——そんな、まさに魔法の味。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6722?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなカウサ",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/b0e203467d5637f2d1615368246b47fd_5913615999485608887.png",
-    "flavor": "色鮮やかな料理。見た目が繊細でしっとりとした口当たりも申し分ない。それぞれの層の味が交わって、口の中で味覚の花火が打ち上げられる。これほど完璧な前菜を味わえば、メインディッシュへの期待は無限に膨れ上がってしまうだろう。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6725?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなグレインカップ",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/d872b087b10ff7dbaefe9465ef06e2e0_2355000751816879321.png",
-    "flavor": "グレインの実のおやつ。新鮮なグレインの実の粒が舌の上で炸裂し、まるで口の中で賑やかなパーティーが始まったよう。爽やかで甘い後味もたまらない。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6728?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなグレイン・ポソレ",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/d9b04912151fda2d6f84923ffdf6f36d_6461899839878555221.png",
-    "flavor": "野菜と肉のバランス抜群のスープ。柔らかい肉とシャキシャキした野菜の旨み、刺激的な辛さとスープの爽やかさが織りなす味の変化に心躍る。一気に一杯平らげてしまったが、まだ物足りない！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6731?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなグレインチップス",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/46ecc9d731d7bd88f3e19f2154b25b31_4264438226313276640.png",
-    "flavor": "三角形のチップス。サックサクののチップスに甘酸っぱいソース、濃厚なチーズ、香ばしい肉。口へ運ぶ手が止まらない。この最高の組み合わせは、まさに罪の味！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6734?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなアカラジェ",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/d52239a820d7912ef6a2467698c3d93c_4054758416970253570.png",
-    "flavor": "油で揚げた軽食。揚げるという魔法の調理によって黄金の輝きを放つ衣は、中身の水分をしっかり閉じ込めてくれた。噛むとサクサクで、ジューシーで、二倍楽しい。一皿に二つしかないのが残念すぎる！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6737?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなブレイズ・ミートシチュー",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/962f57b742e145913a8c84c6a726325b_2665251798791541755.png",
-    "flavor": "辛い煮込み料理。色んな香料が肉の濃厚な香りを際立たせ、適度な辛さが口の中を覚醒させる。じゅわーっと溢れ出す肉汁とともに、幸福感が沸き上がる。最後の一滴まで飲み干したいっ！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6740?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなゴールデンアップルペストリー",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/21/75248538/ee2350302d2b4c8c872c2ba25b92f36f_7054391224157986741.png",
-    "flavor": "リンゴで作ったデザート。たっぷりの甘い餡が味覚を包み、金色に輝く光のように、梢や葉の隙間を通って心へと届く。この暖かさに気分まで晴れやかになる。一つだけじゃ物足りない！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6746?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなワンダーボックス",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/27/75248538/1c62dd398e73d6f6ace4d7e98ad2b959_5005506481374562599.png",
-    "flavor": "仲間たちの考えたレシピを元に作られたお菓子の詰め合わせ。みんなの気持ちがたっぷり込められている。驚くほど細かい技によって仕上げられたお菓子からは真心が伝わってくる。食べるのがもったいぐらいだ。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6749?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなショコアトゥル水",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/10/10/75248538/d8fbf058eb766d96ac8a48ee81058582_3298271744064696632.png",
-    "flavor": "ショコアトゥルの種で作られたナタの飲み物。ショコアトゥルの種の濃厚な香りと混ざり合った純粋なミルクの香りが、柔らかく滑らかなウォーベンのように、舌を軽やかに撫でる。後に残ったかすかな甘みは、心まで溶かしてゆく…",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7043?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな牛ハツの串焼き",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/10/10/75248538/eb2fc360c44927f74f2f9b4ba01853a7_2592042967576670152.png",
-    "flavor": "街角でよく見かける串焼き。炭火の上に横たわった肉から伝わってくるジュージューという音は、食欲の戦いの始まりを宣言する角笛の音のように、食べるのを待ちきれなくさせる。焼きあがったら、弾むような歯ごたえと溢れるほど濃厚な肉汁の相乗効果で、最高に爽快な食体験を提供してくれるだろう。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7047?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな山と海と空",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/12/08/169033420/065cd43c16073d1c7c4fa21686364065_7716443743721048552.png",
-    "flavor": "肉と野菜の盛り合わせ。香料の風味がたっぷり浸み込んだ分厚い肉塊と、歯ごたえのある野菜や果物が舌の上で踊り出す。味覚も胃袋も大感動。ファンが大勢いるのも納得の一品だ。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7170?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな火山ケーキ",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/12/08/169033420/f38c31b7f81855dda30fbfb1853b682b_5924228487030998386.png",
-    "flavor": "火山の形をしたケーキ。熱々の「小さな火山」と冷たい「火山雲」が、香ばしく濃厚な「マグマ」と共に口の中に流れ込む。甘さだけでなく、心地よさに包まれる一品。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7173?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなグレインラップ",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/12/08/169033420/082aeb637980777d428ed373a77addc6_6370109531429985096.png",
-    "flavor": "大きな葉っぱで包まれた主食。柔らかい具に、グレインの実の香りが漂う。口に入れると、甘辛い中にやや塩気が混ざった絶妙な味が楽しめる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7176?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなミステリードリンク",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/12/08/169033420/f24222217c58301175230befcc6f981f_367167815705332758.png",
-    "flavor": "グレインの実で作ったドリンク。鮮やかな色をした液体が静かにグラスの中に浮かんでいる姿は、まるできらびやかなグラデーションを見せる宝石のよう。ほのかな香りと甘さが、古の部族の神秘を覗き見るような余韻に誘う。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7179?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな高らかな歌声",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/12/08/169033420/d6a4a8080067e1d9441524ac4726d238_6091146414351320363.png",
-    "flavor": "スッとするのど飴。透き通った飴が喉に冷たい風を送り込み、湧き出る泉のように喉を潤してくれる。澄んだ声は生まれたばかりの小鳥のように翼を広げ、待ちに待った空へと飛んでいく…",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7182?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな炎岩の歌",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2025/01/06/75248538/98a73e6bb70930968157e37425531cb3_7301929948915544444.png",
-    "flavor": "ナタの伝統料理。じっくりと火を通したおかげで食材の中に旨味エキスがたっぷり閉じ込められている。料理の風味にさらなる華を添えるのは、まるで貴重なウォーベンに織り込まれた金糸のような、ほのかに漂うスモーキーな香り。一口ほおばれば、誰もが感嘆の声を上げてしまう。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7334?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな清心の花パイ",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2025/01/06/75248538/2212d8536b5d317e459720b3dde05758_8872468106059592272.png",
-    "flavor": "花びらで作られたお菓子。一口食べれば、口いっぱいに花々が咲き誇り、その香りが心に染みわたるような感覚になる。名残惜しく思いながら、最後の一口を食べ終えると、手にはまだほんのりと香りが残っている…",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7337?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな梅落雪間酔",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2025/01/25/75248538/639d115241f2c97de9f976da4130ff0a_701986246586931376.png",
-    "flavor": "上品な見た目の璃月料理。粉雪のようにふんわりしており、まるで本物の雪が舌先に舞い降りたかのよう。その直後、カニの濃厚で新鮮な味わいがやって来て、一瞬で口の中を満たしていく。それはまるで、静寂の銀世界に咲き誇る一輪の梅の花のように人を魅了させる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7340?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなパステル・デ・ハイバ",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/17/72c69d59f5b83689330da686a0b57302_1455952177454348197.png",
-    "flavor": "金色に輝く鍋料理。カニの甘さは、雲を突き抜けて輝く朝の光のようだ。濃厚なチーズの香りは、朝日をさらに温かく感じさせてくれる。幸福感が舌の上から胃の中にまで広がり、感覚器官の全てがその虜になる一品。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7533?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな豊穣のフルーツジュース",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/17/f59fd49715d311c54fd800c8daf86b58_2520712956061682340.png",
-    "flavor": "爽やかな香りのフレッシュなジュース。まるで朝の果樹園にいるような感覚に包まれる。露のついた果物が舌の上で溶け、元気がみなぎる…あれ？どうして(♂:俺♀:私)はトレーニングジムのほうに走っているんだろう？",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7536?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなグレインスティック",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/17/1f2e402550d3e97d63fca34331329e24_1198184320601171992.png",
-    "flavor": "カラフルなおやつ。くしゃっとした音と共に、グレインの実の甘い香りが口の中に広がり、平凡だけど間違いなしの幸せを感じられる。さすがはかの有名な「お小遣いイーター」！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7539?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなまっくろタマゴ",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/17/fb86944870a85c20d23bda921bf5abb9_470599246433234757.png",
-    "flavor": "黒い殻に包まれた卵。黒の中に、霜のような白さを帯びており、まるで静寂の霧の中に佇む黒真珠のようだ。食べれば寿命が延びるという噂があるのも納得である。つまり、反対にこれを食べなければ…",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7542?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなチーズとキノコの串焼き",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/25/8c7368316eb3df350632943ec9f417f6_6346375730800160033.png",
-    "flavor": "たっぷりチーズの載った串。程よく焼き上がった肉厚のキノコは、肉にも勝る味わいだ。一口かじれば、すぐにジューシーな汁が口の中に広がり、溢れんばかりの香ばしさと幸せを感じられる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7545?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなハーベスト・ブーン",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/17/0416526501d4e0002a78bdeea07c680d_2069214535262160133.png",
-    "flavor": "グレインの実が主役の料理。焼き上がり、立ち上る湯気で期待は頂点へ。口に入れると、グレインの実の甘さと肉の旨味が舌の上で踊り出す…おっと、いつの間にか自分まで踊っちゃってた。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7550?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなミニドゥボールケーキ・改良版",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/05/07/6a5f6c6e458f76588181cef90dc6d81d_4443263818539574232.png",
-    "flavor": "ドゥボールケーキを改良して作った小さなケーキ。ティータイムの美しい演奏が流れる中、なめらかなソースは手から滑り落ちるシルクのように舌を撫で、人々を虜にする…今夜の夢にも、この小さなケーキは出てくるだろう…",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7644?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなシェルキャンディ",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/04/24/2dd1cf5a0b3443dd35ac76ba0c23ae62_8146004562094758248.png",
-    "flavor": "色とりどりのキャンディ。宝石のように綺麗なキャンディが精巧な箱の中に静かに並んでおり、人々に甘いサプライズを届ける瞬間を待っている。シュヴァルマラン映影ランドよりも楽しいことがあるとしたら、それはきっとランドの中でシェルキャンディを食べること！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7647?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな特製ドリンク「455」",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/06/16/74800503f2af76e26f4ed7a68eba543f_8781773721627665077.png",
-    "flavor": "近頃かなり流行っている特製ドリンク。爽やかな口当たりで、一口飲めば長い干ばつの終わりを告げる恵みの雨のように、疲れと焦燥感を吹き飛ばしてくれる。「まるで傾いていた世界が、元に戻るかのようだ！」——このドリンクを飲んで、そう語った人すらいる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7797?lang=ja-jp"
+    "name": "ちび竜ビスケット",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/03/75248538/78f839455c034d1ffd1798e0aa3f247c_4494042098343259790.png",
+    "flavor": "赤ちゃん竜の形をしたクッキー。サクサクの食感とほんのり甘い味、そして竜が描かれたキュートな見た目に、ナタ人だけでなく、竜までが虜だとか？ちょっと待って…竜がクッキーを食べるの？",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6706?lang=ja-jp"
   },
   {
     "name": "美味しそうなつぶつぶミルクパイ",
     "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/06/16/f96febb747d75cfb8df0740fc6b6d706_988873662626000679.png",
     "flavor": "斬新なスイーツ。カリカリの皮が奏でる軽やかな音が、幸せな一時の幕開けを告げる——ほんのり温かいフィリングがゆっくりと溶け、つぶつぶが歯の間で弾ける。この次々と変化していく食感…あらゆる食事の締めくくりに相応しい、最高の一品だ！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7801?lang=ja-jp"
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7801?lang=ja-jp",
+    "quality": "delicious"
   },
   {
-    "name": "美味しそうなミートラバーフェスタ",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/06/16/d23fc5e12c6c01311fd8579aaac0d9df_7106300593959223487.png",
-    "flavor": "肉料理とコーヒーのセット。特製のソースは、まるで風元素のように肉の濃厚な香りを拡散させ、プリッとしたエビが舌の上で踊り出す。そして溢れ出る肉汁は、何度でも心を満たしてくれる…たとえお腹いっぱいになっても、このミートラバーフェスタを終わらせるわけにはいかない！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7816?lang=ja-jp"
+    "name": "つぶつぶミルクパイ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/06/16/47cda445208da677c67a6f950011bce2_2943834407896018686.png",
+    "flavor": "斬新なスイーツ。サクサクの香ばしいパイとミルク味のフィリング、そして次々に弾けるつぶつぶの変わった食感——食後に食べると、すべての味覚を満足させてくれる。熱いうちに召し上がれ！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7800?lang=ja-jp"
   },
   {
-    "name": "美味しそうなフルーツネクター",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/06/16/b36e79e281c916a59db1e22906afd8a1_7918070375813084496.png",
-    "flavor": "沢山の果汁を混ぜたドリンク。一口飲めば、まるで陽射しを浴びたフルーツバスケットに飛び込んだかのように、爽やかな香りが鼻をくすぐる。飲むたびに、完璧に溶け合ったフルーツの風味を感じさせてくれるこのドリンクは、熱波が襲ってきた時に飲めば、魂の救済になると言っても過言ではない！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7819?lang=ja-jp"
+    "name": "美味しそうなまっくろタマゴ",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/17/fb86944870a85c20d23bda921bf5abb9_470599246433234757.png",
+    "flavor": "黒い殻に包まれた卵。黒の中に、霜のような白さを帯びており、まるで静寂の霧の中に佇む黒真珠のようだ。食べれば寿命が延びるという噂があるのも納得である。つまり、反対にこれを食べなければ…",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7542?lang=ja-jp",
+    "quality": "delicious"
   },
   {
-    "name": "美味しそうなアシャパン",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/21/c56929f59a00872c25f86b65532f8560_4708711375068370564.png",
-    "flavor": "かわいい形をした小さなパン。サクサクな皮はモラのように金色に輝いており、玉ねぎの甘い匂いがしょっぱい鳥肉の細切りをふんわりと包み込んでいる。まるでバカンスの始まりを告げる前奏曲のようで、リゾートに向かう足取りも軽くなる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8317?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなナナズパインケーキ",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/21/70d5cc718bd70bc5e0db72bcd800e11a_1476090850100549990.png",
-    "flavor": "不思議な形をしたケーキ。食欲をそそる黄金色の表面は、夕日に照らされたパイン町を思い起こさせる。「ナナシアン」がニヤリと笑っている様子を見ていると、こちらも思わず口角が上がってしまう。その卵とミルクの香りに包まれれば、みんなとパイン町で過ごした楽しい時間を永遠に残したいと思わずにはいられなくなるだろう。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8320?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなジェントル・シーブリーズ",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/21/79c1f4425eeb8ed78d0db5f6acd30311_1088920489855452934.png",
-    "flavor": "爽やかなドリンク。爽やかで優しい炭酸が舌の上で軽やかに跳ね、果汁の甘さとソーダの塩味がちょうどいい具合に溶け合っている。まるで海風と共に波間を歩きながら、リゾートの賑やかな声を聞いているかのようだ。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8323?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなチュペ・デ・カマロネス",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/21/535dd07c6b18607c6cf687ea9ffa3a70_6479225144744183685.png",
-    "flavor": "オレンジ色の濃厚なスープ。飲むと口の中に暖かく奥深い味わいが広がり、濃厚なスープの絶妙な辛さ、そしてエビと野菜の織りなす甘味が混じり合う。まるで体内に元素エネルギーが流れ込んだかのように元気がみなぎってくる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8326?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなホワイトベリークルムカケ",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/2f1caa7dbb1dc1276c1a42dd0c768065_8050460791146274896.png",
-    "flavor": "ナド・クライの定番スイーツ。サクサクの表面と、中のなめらかで甘いクリームという対照的な食感が、口の中で絶妙なハーモニーを奏でる。余韻を楽しむ暇も惜しんで、お皿に手を伸ばしてしまう。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8653?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなハーベスト・オブ・ザ・デイ",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/6a814c8b95d55a248f6fd75fd05bdcf5_362212965024768062.png",
-    "flavor": "野菜のサラダ。生き生きとした色鮮やかな野菜の土台に、ベリーが温かく甘い風味を添え、透明感あふれる花びらが素敵なアクセントになっている。舌の上で咲き誇る、まさに収穫の饗宴だ。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8657?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな燻製フィッシュステーキ",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/d154529187e23b314ae5e0d349f43697_6150070642365889847.png",
-    "flavor": "大きな魚の切り身。やわらかな切り身は口に入れるとすっと溶け、塩気と旨味の中にほのかな甘みが漂う。最後に燻製の香りが口内をゆるやかにめぐり、美味の余韻に完璧な幕を下ろす。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8661?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな辺境クリスプ・ブレッド",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/d509786530d8b64ea13450ac3bc0e899_5327595619620569590.png",
-    "flavor": "ライ麦で作られたクリスプ・ブレッド。コクのある穀物の香りは、まるで麦畑からの挨拶のよう。素朴な味わいが、何ものにも代えがたい安らぎを与えてくれる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8665?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなソマルケーキ",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/eeab51672d298002acc4e65d7aa0fba3_6219367322257512927.png",
-    "flavor": "ソマルの実で作られたケーキ。一口食べれば、まるで青々と茂るベリーの森にいるかのような錯覚に陥る。鮮やかで明るい甘さの中に、サワークリームが爽やかな酸味をもたらしてくれる。間違いなく、お祭りの雰囲気を最高に盛り上げてくれる一品！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8668?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなツインベリーロール",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/ab6cf87fe33842ae3993cf281b68cc5c_6217021998230656831.png",
-    "flavor": "ベリー入りのパン。焼きたてのツインベリーロールはほかほか！サクサクの皮を破った中はふんわり柔らかく、まるでブランケットに包まれたような気持ちになる。心に湧き上がる幸福感は、どんな寒さも跳ね返しそうだ。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8672?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなベリーとお肉のソテー",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/e082b9fa2a467d8b016239caa67a9787_4062309440553884806.png",
-    "flavor": "マッシュポテトを添えたお肉のソテー。柔らかいお肉の旨味を、塩が引き立てている。ベリーの自然な甘みと合わされば、まるで舌の上でピクニックをしているかのよう。楽しく、心癒される一品だ。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8675?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなルーレットカクテル",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/98f490975555a33149dc00a48d7219fa_7234858896521930727.png",
-    "flavor": "カラフルなドリンク。花や果実の甘さと爽やかさが完全に調和している。一杯だけでは満足できず、針を回す前に心の中でつい、空のカップに止まりませんようにと願ってしまう。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8678?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなナド・クライ・ホットドッグ",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/2816e99e70e664be140c810c8f230da9_8793847782647937515.png",
-    "flavor": "定番のファストフード。焼きたてのソーセージと香ばしく焼き上げたパンの組み合わせ。一口かじれば魅力的な脂の香りが口いっぱいに広がる。ぺろりと平らげてしまった…一つでは物足りない！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8681?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなカリカリステーキ",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/09717c87e2be79fd8c2a140e77f86e58_6639015344772137585.png",
-    "flavor": "大きな塊肉のステーキ。焼きあがった瞬間、肉の香りが魂の奥深くにまで染み渡る。だからナド・クライの人々は、冷たい風が吹きすさぶ日には、このステーキこそが温かな太陽だと口を揃えて言うのだろう。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8684?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな鳥肉のホワイトベリー漬け焼き",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/d2efb66022125afdaf01b4dfdde59f15_2735843161312626936.png",
-    "flavor": "切り分けられた鳥肉の料理。琥珀のように透き通ったソースが、隅々まで均一に絡んでいる。酸味と甘みのある衣の中には、柔らかくジューシーな肉の塊が詰まっており、どんな主食と合わせてもあっという間に食べてしまう一品！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8687?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなホワイトベリークッコ",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/10/20/1f2c829afc111f97ae6a905ad6676e74_5372966587206357159.png",
-    "flavor": "辺境でよく見かける甘いパイ。ずっしりした生地はほのかな穀物の香りで、二種のベリーの甘酸っぱさを引き立てている。重厚で元気の出る味わい。ナド・クライの人々の心の慰めとなっているのも頷ける。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8958?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなロヒケイット",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/10/20/3fcf8ff44df85fe539271156829e2096_7114478505544385471.png",
-    "flavor": "極寒地帯では定番の濃厚スープ。絹のように滑らかなスープが具材を均等に包み込み、ひと口飲めば、体の内側に真っ赤な太陽が昇るかのように、温かな心地よさが広がっていく。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8961?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなスパイシーサクサクチキン",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/12/01/acb496728121cc3c821c803410374335_4203375628613633867.png",
-    "flavor": "サクサクとした食感の緑色の衣をまとったフライドチキン。熱いうちに一口かじると、辛味が味覚を刺激し、豊かな肉汁が口の中で炸裂する。その味を噛み締めていると、どんな知識でも吸収できそうな気がする！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/9052?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな豊穣瑞雪餅",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/fcc483f25085d4a727fb229867d1b2ed_7108064966210894146.png",
-    "flavor": "米で作られた璃月のお菓子。新雪のように真っ白で、食感も淡く、さらりと溶けていく。食べ終わっても、すっきりとした繊細な甘さが心地よく残る。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/9157?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなカリカリ春巻き",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/12/23aafdfdf522af83e1624b8906e3706d_1424689687089912556.png",
-    "flavor": "油で揚げた璃月のお菓子。パリッと皮を破ると、ジューシーな餡が口いっぱいに！黄金色のカリカリな皮に包まれているのは、風味豊かな具だけじゃない、活気あふれる璃月の魂だ。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/9160?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなフラワーベリーキャンディ",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/12/07d8786622a6e87e6ed86c3e1d1b090d_1066915448477107108.png",
-    "flavor": "ナド・クライのキャンディ。キラキラと輝くキャンディが舌に乗った瞬間、フルーティーで甘酸っぱい香りとともに、爽やかな甘さが口いっぱいに広がる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/9163?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな野菜の缶詰スープ",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/07/ba7019e64fa5c1cf2fb49853990d0246_2867153786736115677.png",
-    "flavor": "いろんな野菜で作られたスープ。極めてシンプルな調理法で野菜本来の味を引き出した。一口飲むだけで、お腹から全身へ、ホッと温かくなっていく。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/9166?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなキャンプファイヤーの狂喜",
-    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2026/10/02/20698350/e2322504f1832201c99238cd0b0d7e9f_7394722339921484569.png",
-    "flavor": "大きな肉の盛り合わせ。分厚い生肉から松と塩がほのかに香り、ソーセージからは燻製の深い香りが漂い、さらにはスライスされたハムが濃厚な味わいを約束する。この豪快でボリューミーな盛宴に、ナド・クライの人々は誰もが親指を立てるだろう。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/9169?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなパンダフル・キノコ",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/07/5eaf66ee31b6db2e5062db62adb7d653_7629766687851905412.png",
-    "flavor": "素朴な惣菜パン。柔らかくジューシーなキノコを、焼き上げられた生地がしっかりと閉じ込めている。一口食べれば、豊かな香りと旨味が口いっぱいに広がって、お腹も心も大満足の一品。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/9172?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな鍛金冷玉",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/02/22/0ac359a425f2ab12a6a58df180d7d88a_6996112096464949684.png",
-    "flavor": "璃月の鶏肉料理。鶏皮は歯切れがよく弾力があり、煮こごりは豊潤な脂の香りを放つ。引き締まった身は塩味と旨味を兼ね備え、骨ですらほのかな甘みを感じさせる…様々な風味が絡み合い、味覚を完全に征服する。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/9875?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなポートフィッシュバーガー",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/07/c3e8bb38461133917e89f421f6a0837e_3155595721850938215.png",
-    "flavor": "魚肉を挟んだハンバーガー。しっかりとしたバンズ、柔らかな魚の切り身、シャキシャキとした具材が織りなす食感のグラデーションに、思わず大口を開けて平らげてしまいたくなる。この本場の味を毎日楽しむために、一家そろってドーンマンポートへ移住した人がいるという噂すらあるが、あながち大袈裟な話でもなさそうだ…",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/10466?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなウィンドミル・モーニング",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/07/7abb03b37fd256d35709a25969381c2b_591214199138538815.png",
-    "flavor": "ミルハーヴェンの定番朝ごはん。焼き上がると、濃厚な肉の香りと香ばしさが混ざり合い、早起きの眠気をすべて食欲へと変えてくれる。新しい一日は、この素敵な序曲から始めるべきだ！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/10469?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな肉詰め豆腐",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/05/15/fa8eae7e6d46a55e841e177e997944e1_5999099290270333084.png",
-    "flavor": "肉餡を詰めた豆腐料理。金縁の骨灰磁器の平皿に、4つの黄金色に輝く肉詰め豆腐がきれいに並べられている。湯気が香りを伴って立ち上り、鼻腔をくすぐるとたちまち食欲がそそられる。豆腐をぺろりと平らげた後に皿に残る琥珀色のタレは、ご飯に混ぜて食べると極上の味わいだ。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/10789?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなミントバブルガム",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/05/21/58e535a62c2c6040f5693d217cf063f8_3060446050919042078.png",
-    "flavor": "弾力のある柔らかいお菓子。爽やかな味わいが滑り台で急降下するように喉を通り、心地よい爽快感をもたらす。さらに面白いことに、軽く息を吹き込むだけで、透き通った風船を膨らませることができるのだ。暇つぶしにはうってつけだろう！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/10792?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなスペアリブの樺蒸し",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/06/25/a99f9e6eca0854843c82bf733187b4c0_2924546142325856517.png",
-    "flavor": "木の枝とスペアリブを組み合わせた料理。フォークで軽くつつくと、枝に積もった雪のように肉がつるつると滑り落ちる。口に含むと、程よい塩味と樺の香りのハーモニーが心まで満たしてくれる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/10995?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなミートライ麦パン",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/06/25/1b8cb1c35a78fd8c174a984488f3132a_520947177574950656.png",
-    "flavor": "魚肉入りのパン。こんがりと焼きあがった硬めのパンを両手でちぎると、ベーコンの濃厚な香りに続き、魚肉の爽やかな香りが広がる。そうして肉汁の染み込んだパンの香ばしさは極上だ。一口食べると、冷えた身体もほかほかと温まるだろう。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/10998?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな肉の壺焼き",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/5cd4414e1d0bf768cf73e8d7e507a1aa_3875560129960656629.png",
-    "flavor": "陶器の壺に盛られた肉料理。蓋代わりのパイ生地を開けると、濃厚な肉の香りが湯気とともに押し寄せてくる。まるで雪の夜に暖炉へよく燃える薪を一本くべたかのようで、思わずその温かさに溺れてしまいそうになる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11278?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなセラーガーデン・スモークソーセージ",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/6ed398bd0b1180c87142acc54366807e_3638336588127047705.png",
-    "flavor": "スライスされたソーセージ。引き締まった肉の食感に加え、スモークの塩気と旨味が口の中でそれぞれの席につき、互いに会釈し合うように溶け合う——それはまるで、息の合った合奏のようでもある…テーブルに並べられるといつも真っ先になくなるのも無理はない。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11281?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな鮮魚のストロガニナ",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/efca5b49abda71df1602b5119226e5cc_3321912044755483314.png",
-    "flavor": "細長い魚の切り身。紙のように薄い魚肉が、小さな氷の彫刻の花びらのように皿に盛られている。一片つまんで口に入れると、すっきりとした甘みが舌先で雪のように溶けて広がる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11284?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうな雪国スープ",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/cc817b3f7b113241a1d2bc89a9534247_4056814356555913230.png",
-    "flavor": "冷製のスープ。微かに光を帯びた乳白色のスープは、口に含むと清らかな白雪のようで、即座にサワークリームの豊かなコクが広がり、気分をすっきりさせてくれる。野菜のシャキシャキ感、卵黄のしっかりとした食感、角切りハムの旨味と、ひとさじごとに違った食感が楽しめ、まるで美味しいサプライズボックスを開けているかのようだ。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11287?lang=ja-jp"
-  },
-  {
-    "name": "美味しそうなボルシチ",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/ef8c990d80c248272d3bd72427ed3fca_2264385241507854913.png",
-    "flavor": "真っ赤なスープ。熱々のスープが喉を通った瞬間から、温もりが食道を伝って体内を駆け巡り、まるで誰かが胸の奥に炎を灯したかのように、その熱が静かに広がり、最後には耳の先まで温まる。吹雪の道を急ぐ時、この一杯のスープはコートをもう一枚羽織るよりも、はるかに頼りになる！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11290?lang=ja-jp"
+    "name": "まっくろタマゴ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/17/b2fea62d610042e9700dab608d52e68f_3305330021526821946.png",
+    "flavor": "黒い殻に包まれた卵。炎と鉱物のエッセンスを吸収して形成された。よほど変な方法で調理しない限り、普通の卵とあまり味は変わらない。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7541?lang=ja-jp"
   },
   {
     "name": "美味しそうなアイススグリのアイスクリーム",
     "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/c28cd41e7a30bce9deace9a28c60de1d_5061848344236051726.png",
     "flavor": "グラスに入ったデザート。よく見ると、果肉の細かな模様がうっすら見える。まるで氷の層に閉じ込められた、小さな夕焼けのようだ。スネージナヤの屋外の気温なら、この甘い夕焼けを一日保存しても問題ないだろう。だが、酸味と甘みが完璧に調和したこの味わいからして、そこまで残ることは絶対にないだろう…",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11293?lang=ja-jp"
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11293?lang=ja-jp",
+    "quality": "delicious"
   },
   {
-    "name": "美味しそうなグルポフ黒パン",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/330cd11ad6cc2aaf2fa670fd2afc09f8_932738401928070364.png",
-    "flavor": "ずっしりとしたパン。ひと切れちぎって口に入れると、まずは穏やかでほのかな酸味が広がり、続いてライ麦特有の素朴な穀物の香りが感じられる。重厚感があり、噛めば噛むほどやみつきになる。最後に喉の奥深くからかすかな甘みが湧き上がり、まるで凍土の下に隠された、心を打つ一抹の生気のようだ。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11296?lang=ja-jp"
+    "name": "アイススグリのアイスクリーム",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/e02a297895904739241e382aa37cb9dd_1576055065997368502.png",
+    "flavor": "グラスに入ったデザート。クリーム、ミルク、蜂蜜と砕いたベリーを混ぜ合わせ、凍らせてきめ細かくなめらかなアイスクリームに仕上げ、丸くすくってグラスに盛ったもの。人々は気温に関係なく、この果実とミルクの香りが溶け合った美味しさを喜んで味わっている。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11292?lang=ja-jp"
   },
   {
-    "name": "美味しそうなメドヴィク",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/df7dcdd655ebe541380dd86045b0f506_8665278685178109161.png",
-    "flavor": "蜂蜜を使ったケーキ。琥珀色のハニー生地と乳白色のクリームが交互に重なり合っている。一層、また一層とぴったり重なり合う姿はまるで年代記のようで、どのページにも同じように素晴らしく、人々を魅了する物語が綴られている。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11299?lang=ja-jp"
+    "name": "美味しそうなアカラジェ",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/d52239a820d7912ef6a2467698c3d93c_4054758416970253570.png",
+    "flavor": "油で揚げた軽食。揚げるという魔法の調理によって黄金の輝きを放つ衣は、中身の水分をしっかり閉じ込めてくれた。噛むとサクサクで、ジューシーで、二倍楽しい。一皿に二つしかないのが残念すぎる！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6737?lang=ja-jp",
+    "quality": "delicious"
   },
   {
-    "name": "美味しそうなスネージナヤ串焼き",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/f740ff1477dd327ec8fc5d1cecbe1a16_5191526698985539225.png",
-    "flavor": "大ぶりの肉の串焼き。カリッという軽い音とともに、肉汁が惜しみなくあふれ出す。漬けダレは炎の中でまろやかな下味となり、肉本来の旨味を引き立てている。口元が脂と肉汁でテカテカになっても、この美味しさを前にしては気にしていられない…",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11302?lang=ja-jp"
+    "name": "アカラジェ",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/03/75248538/fd3515c04f10d68415b2dcbe9aecc683_8884263994593428312.png",
+    "flavor": "油で揚げた軽食。ボール状に握った豆粉でできた生地を揚げ、中に野菜やエビの唐揚げ、そしてソースを入れれば出来上がり。少し手間はかかるが、それに見合う大満足の美味しさ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6736?lang=ja-jp"
   },
   {
-    "name": "美味しそうな白の雪玉花",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/45eb69d0ecd59fc7215fe95bb784e524_246459929522348051.png",
-    "flavor": "定番のレイヤードサラダ。縁に添えられた雪玉花は、まるで雪原の果てに咲いているかのよう。黄金色の卵黄は落日となって、地平線を染め上げている。目にも美しい芸術品にすっかり夢中になり、スプーンが空の皿に触れて小さな音を立てた時、ようやく我に返る——ああ、もう食べ終わっていたのか？",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11305?lang=ja-jp"
+    "name": "美味しそうなアシャパン",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/21/c56929f59a00872c25f86b65532f8560_4708711375068370564.png",
+    "flavor": "かわいい形をした小さなパン。サクサクな皮はモラのように金色に輝いており、玉ねぎの甘い匂いがしょっぱい鳥肉の細切りをふんわりと包み込んでいる。まるでバカンスの始まりを告げる前奏曲のようで、リゾートに向かう足取りも軽くなる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8317?lang=ja-jp",
+    "quality": "delicious"
   },
   {
-    "name": "美味しそうなスイート・アイスクリームセット",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/10/46c5c6f381779150ced02e9ea0444955_1501730638718338252.png",
-    "flavor": "アイスカップの詰め合わせ。きめ細かくなめらかなアイスクリームが舌の上でのんびりと融け、ひんやりとした冷たさと甘さが、ゆっくりとほどけていく。箱が空になっても、手放すのがもったいなく感じてしまうほど。目を閉じるだけで、幸せな余韻がまた広がっていく。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11310?lang=ja-jp"
+    "name": "アシャパン",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/21/4812526d6fad3a74d1ac99f88b813dec_7581477315652934286.png",
+    "flavor": "かわいい形をした小さなパン。鳥肉の細切りをパン生地で包み、形を整えてから鍋に入れて油で揚げる。最後にソースでサングラスを描いてあげるのを忘れずに！このパンが大人気なのも頷ける…こんなにもかわいいアシャを嫌う人なんているはずがない！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8316?lang=ja-jp"
   },
   {
-    "name": "美味しそうな宮廷焼き魚",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/09/18/2be0e5a425ef86f34e619969da9b82e0_3950941491007617752.png",
-    "flavor": "丸ごと一匹の魚で作った料理。幾層にも重なるサクサクの黄金色の皮の下、魚肉は舌の上でとろけるほど柔らかく、濃厚なクリームソースが肉汁とともに口の中に広がる。もし晩餐会に出されれば、最も寡黙なスネージナヤの貴族でさえ、思わず絶賛するだろう。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11749?lang=ja-jp"
+    "name": "美味しそうなアップルシュトゥルーデル",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/06/75248538/f1a8b5eb086db5004a298eedeb3f9f41_6150476580846727733.png",
+    "flavor": "リンゴをベースにした伝統的なスイーツ。甘いリンゴの香りが鼻から抜けると、暖炉の傍にいるかのような幸福感に包まれる。一口目を飲み込まないうちから、まるで誰かに操られるかのように、フォークは次の一切れへと伸びていく。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6695?lang=ja-jp",
+    "quality": "delicious"
   },
   {
-    "name": "美味しそうな仙茶酥",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/09/22/41244b33d55229c5ebb2a0334e09fdbf_1316100611234289624.png",
-    "flavor": "宵観餅を真似て作られた新しいお菓子。仙茶のほのかな苦みが舌の根元からゆっくりと広がり、奥深くに沈むどっしりとした甘みが感じられ、最後はほのかに木の香りを思わせる静かな余韻に収束していく。まるで遠くから漂ってくる茶葉を炒る香りが感じられるようだ。さすが二人のシェフが生み出したレシピ！",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11752?lang=ja-jp"
+    "name": "アップルシュトゥルーデル",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/02/75248538/f535d6126855c0fa68b98ce9591bf1dc_7955009737058501071.png",
+    "flavor": "リンゴをベースにした伝統的なスイーツ。サクサクの美味しさの秘密は薄い皮。噂によると、モンドのベテランパティシエが作った皮は、本のページにかぶせても文字が透けて見えるほど薄いのだという。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6694?lang=ja-jp"
   },
   {
-    "name": "美味しそうなモルス",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/09/18/9e9d3e961fa8671c6b357aac44fb27be_5826270557229857495.png",
-    "flavor": "深紅色の果実酒。まだ口元に近づけてもいないのに、甘酸っぱいベリーの香りがすでに鼻に忍び込んでくる。口当たりは清冽でありながら淡白ではなく、ハチミツの甘さが絶妙にベリーのほのかな酸味を包み込み、一口で誰の味蕾をも虜にしてしまう。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11755?lang=ja-jp"
+    "name": "美味しそうなイル・フロッタント",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/3776afe2e9d337b96f3e289fe5ae8502_6781132279042180024.png",
+    "flavor": "卵白で作ったデザート。白霜のようなソースの上に、ふわふわの露のようなメレンゲが浮かぶその姿は、まるで旅人の探索を待ちわびる不思議なお宝のようだ。言葉では言い表せないほどの美味しさは、豪華な宝箱を開けた時と同じように満足感たっぷり！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4180?lang=ja-jp",
+    "quality": "delicious"
   },
   {
-    "name": "美味しそうなチキンキッチェヴ",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/02/5a2f99d059f49862453b4b01cb5a7e8f_3498971896342595465.png",
-    "flavor": "パン粉をたっぷりまぶした料理。黄金色のサクサクな衣にナイフを入れた瞬間、雪解けのようにバターが溢れ出し、皿の上に小さな渓流を作る。口の中でとろける鶏肉と共に、食卓に黄金の交響曲を奏でる。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/13654?lang=ja-jp"
+    "name": "イル・フロッタント",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/27/75248538/9d5ec3398bbcaf8d83509e01ea7b5d6a_6110389894472607909.png",
+    "flavor": "卵白で作ったデザート。作り方は至ってシンプルで、卵白を泡立てたら半分完成。その後、温めた卵白をソースに入れたら残りの半分もそれでお終い。完成品は造形からしてロマンに溢れ、フォンテーヌの貴婦人たちがティータイムを楽しむ際の第一候補となっている。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4194?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなウィンドミル・モーニング",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/07/7abb03b37fd256d35709a25969381c2b_591214199138538815.png",
+    "flavor": "ミルハーヴェンの定番朝ごはん。焼き上がると、濃厚な肉の香りと香ばしさが混ざり合い、早起きの眠気をすべて食欲へと変えてくれる。新しい一日は、この素敵な序曲から始めるべきだ！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/10469?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ウィンドミル・モーニング",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/03/eaad98625a198a7642bb0da1d5aafa23_6968956088822603113.png",
+    "flavor": "ミルハーヴェンの定番朝ごはん。スライスしたミートローフを温め、目玉焼き、ソーセージ、ジャガイモを添えれば、伝統的な朝食の出来上がり。栄養たっぷりで、忙しい朝にエネルギーをたっぷりもらえそうだ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/10468?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなエルマイト鍋",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/03/04/171031298/166ab918cda91ce52fc05c0882ab9eb1_5079324445146392920.png",
+    "flavor": "煮込んでできた肉料理。大きな獣肉の塊が濃厚なスープに浸っており、口に入れただけでとろけていく。独特な風味の香辛料が肉の香りとのハーモニーを作っており、それが舌の上で砂漠の歌を奏でれば、舌鼓を打たずにはいられない。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3625?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "エルマイト鍋",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/03/02/171031298/43a0572b97f050a4b2aeeb76da3950a1_6571336350991220823.png",
+    "flavor": "煮込んでできた肉料理。一風変わったとんがり帽子型の鍋蓋は、煮る過程で料理の水分が失われるのを抑えてくれる。これは砂漠の民だけが持つ、料理の知恵だ。この美味しい料理は、エルマイト旅団が各地を転々とすることからスメールでもはやり始めたもので、名前もそこに由来する。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3627?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなカウサ",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/b0e203467d5637f2d1615368246b47fd_5913615999485608887.png",
+    "flavor": "色鮮やかな料理。見た目が繊細でしっとりとした口当たりも申し分ない。それぞれの層の味が交わって、口の中で味覚の花火が打ち上げられる。これほど完璧な前菜を味わえば、メインディッシュへの期待は無限に膨れ上がってしまうだろう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6725?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "カウサ",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/03/75248538/68d9247950392bd720d4f0c8b5dddfb5_3001225758290475721.png",
+    "flavor": "色鮮やかな料理。ジャガイモをすりつぶしてペースト状にし、間に色んな具材を挟む。最後にソースをかければツヤが出て、手の込んだ小さなケーキのような見た目に。多くのナタ人の大好物だ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6724?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなカスレ",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/08/75248538/c0aa1a412c828970d5ae41445fe3b236_8225910349547419600.png",
+    "flavor": "素朴な郷土煮込み料理。時間は美味しさを引き出す魔法の武器。長時間じっくり煮込んだことで、肉は旨味たっぷりのスープを吸い込み、とろけるような柔らかさに。その肉と風味豊かな豆が合わされば、心温まる美味しさが生まれる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4448?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "カスレ",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/08/75248538/6e17a864db8f28287802dc4edeab381d_3289487757678455407.png",
+    "flavor": "素朴な郷土煮込み料理。土鍋に全ての食材を混ぜ合わせ、煮込むだけ。この料理の正式名称は「カスレの土鍋で煮たツルツル豆と鳥肉のコンフィと燻製ソーセージにマルコット草を添えて」。長いため、カスレと略して呼ばれている。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4447?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなカラフルフォレスト",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/248b5d525f067160c892b5d6d1c4da51_118394712986404472.png",
+    "flavor": "新鮮なフルーツと野菜のサラダ。酸味の効いた豊かな味が舌から心へと染みわたり、まるで森の中を散策している時のような、瑞々しい爽やかさを感じられる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6710?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "カラフルフォレスト",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/03/75248538/612edb0d5fb8cd4f14b55632238344e6_6906723845283847320.png",
+    "flavor": "新鮮なフルーツと野菜のサラダ。作り方は超簡単。湯がいたグレインの実と細かく切った野菜の上に、ドレッシングをかけてよく混ぜ合わせれば完成！何といっても、いくら食べても罪悪感ゼロ！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6709?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなカラフルマカロン",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2023/12/27/75248538/d2249748f0b0d025eb1d96051d68e7f9_8986809818399500795.png",
+    "flavor": "色とりどりの丸い小さな焼き菓子。外は薄くサクサクで中はしっとり柔らかく、すべてが完璧でちょうどいい具合。一つ食べてみると、まるで子猫に軽く鼻先を擦り付けられたような気持ちになる。誰もがこの甘いロマンに魅了されるだろう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4819?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "カラフルマカロン",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2023/12/25/75248538/0bb1164b5fac836c3ac76647e55ebec1_5022473766871445905.png",
+    "flavor": "色とりどりの丸い小さな焼き菓子。フォンテーヌには「デザートにマカロンがないのは、源泉のない水のようなもの」ということわざがある。水の国を代表するスイーツの一つとして、フォンテーヌのパティシエはもちろん、巷のスイーツ愛好家もその作り方をそらんじることができる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4818?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなカリカリクロワッサン",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/07/26/75248538/69d74ec9c272d513fd324f405e4221b0_3992944928879648999.png",
+    "flavor": "パンとコーヒーのセット。両端の尖ったパンは、外はカリカリ、中はふっくら。バターの甘い匂いが漂っている。コーヒーの濃い香りと交じり合い、まさに傑作と言える一品。朝食でも間食でも、このような完璧なセットを食べられたら、どんなに疲れた人でも元気を取り戻せるだろう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6290?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "カリカリクロワッサン",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/07/26/75248538/36c9f7a7ec485db4b4a2426d40d7f2e5_6884745092540105289.png",
+    "flavor": "パンとコーヒーのセット。こねた生地に卵液を塗り、オーブンで焼く。すると、熱々の膨らんだパンが焼きが上がる。噂によれば、卵液を塗るこの工程はパン職人がサインしているのだという。今回のサインはとても整っているようだ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6289?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなカリカリステーキ",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/09717c87e2be79fd8c2a140e77f86e58_6639015344772137585.png",
+    "flavor": "大きな塊肉のステーキ。焼きあがった瞬間、肉の香りが魂の奥深くにまで染み渡る。だからナド・クライの人々は、冷たい風が吹きすさぶ日には、このステーキこそが温かな太陽だと口を揃えて言うのだろう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8684?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "カリカリステーキ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/5804aecb3c7f0f23c623fe2a75f27c2a_4572215879908958558.png",
+    "flavor": "大きな塊肉のステーキ。肉の表面に網状の切り込みを入れ、漬け込んでからオーブンで焼き上げた。シンプルな調理法が、食材の本質的な旨味を引き出してくれる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8683?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなカリカリ春巻き",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/12/23aafdfdf522af83e1624b8906e3706d_1424689687089912556.png",
+    "flavor": "油で揚げた璃月のお菓子。パリッと皮を破ると、ジューシーな餡が口いっぱいに！黄金色のカリカリな皮に包まれているのは、風味豊かな具だけじゃない、活気あふれる璃月の魂だ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/9160?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "カリカリ春巻き",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/12/a4b87ac3394f300fcc89c6e7506d66fb_7728692132412327451.png",
+    "flavor": "油で揚げた璃月のお菓子。刻んだ肉と野菜を筒状に包み、黄金色になるまで揚げたもの。外はカリッと、中はみっちりで、みんな大好き人気の一品。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/9159?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなガーリックバゲット",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/136a63f3b3e261bc680582d402e2da6a_6409653201387545800.png",
+    "flavor": "スライスしたバゲット。フォンテーヌでは、一番美味しいバゲットを作るパン職人を選抜する大会が定期的に開かれるという。選抜されたパン職人はパレ・メルモニアでその腕を披露することになる。もしこのバゲットで大会に参加したら、優勝すること間違いなし！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4172?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ガーリックバゲット",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/27/75248538/b4fb40418910d4c43ae73572525fabc9_3482571939192657386.png",
+    "flavor": "スライスしたバゲット。オーブンから出したばかりのバケットは…外はカリッ、中はふわっ。バターとガーリックの香りが広がって、絶妙なお味！フォンテーヌ人が仕事終わりによくこのパンを買って行くのも頷ける。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4170?lang=ja-jp"
   },
   {
     "name": "美味しそうなキャビアのブリニ",
     "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/02/1f3bb6bb1b620909ced00aed593f89cb_3832297224610750614.png",
     "flavor": "キャビアを添えた小さなクリスプ・ブレッド。その上に盛られた艶のある漆黒のキャビアは、まるで小さな真珠のようで、一粒一粒がふっくらとして控えめな光沢を放っている。クリスプ・ブレッドの柔らかさと、歯の間で弾ける魚卵の旨みある塩気が完璧に交わり、まるで氷に閉ざされた最も貴重な海の恵みが、この一口に凝縮されているかのようだ。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/13657?lang=ja-jp"
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/13657?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "キャビアのブリニ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/02/604876ceba213bdfedc87a1271f0a055_8173051653015831371.png",
+    "flavor": "キャビアを添えた小さなクリスプ・ブレッド。生地を黄金色に焼き上げ、サワークリームを絞り、塩気と旨みのあるキャビアをスプーン一杯分添えれば完成。ブリニは柔らかい食感で、ほんのりとミルクの香りが漂い、キャビアの濃厚な旨みと互いに引き立て合っている。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/13656?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなキャンプファイヤーの狂喜",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2026/10/02/20698350/e2322504f1832201c99238cd0b0d7e9f_7394722339921484569.png",
+    "flavor": "大きな肉の盛り合わせ。分厚い生肉から松と塩がほのかに香り、ソーセージからは燻製の深い香りが漂い、さらにはスライスされたハムが濃厚な味わいを約束する。この豪快でボリューミーな盛宴に、ナド・クライの人々は誰もが親指を立てるだろう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/9169?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "キャンプファイヤーの狂喜",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/07/084fabaef5336bd7490c15f453d68991_2079579840138554279.png",
+    "flavor": "大きな肉の盛り合わせ。スネージナヤから届いた塩漬けの生肉に、ナド・クライ産のハムとソーセージを添えた肉料理。ナド・クライの年配の人々は、焚き火を囲みながら、酒を片手にじっくりとこの料理を味わう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/9168?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなクレームクレープシュゼット",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/08/75248538/6412c3609eeb6c916dd5788d06fd3b37_2523847415550668814.png",
+    "flavor": "具材の入ったクレープ。軽やかなクリームと濃厚なジャムが絶妙なハーモニーを奏で、柔らかなクレープは、まるで風になびくスカート。舌の上で優雅なダンスが始まる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4451?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "クレームクレープシュゼット",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/08/75248538/d3b0a404f19a59face44f94586b27a80_6397565903308038768.png",
+    "flavor": "具材の入ったクレープ。まずはクレープ生地を焼き、次にジャム、クリーム、果物のスライスをトッピング。作り方は一つだけではなく、具材次第で様々な味が楽しめる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4450?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなグルポフ黒パン",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/330cd11ad6cc2aaf2fa670fd2afc09f8_932738401928070364.png",
+    "flavor": "ずっしりとしたパン。ひと切れちぎって口に入れると、まずは穏やかでほのかな酸味が広がり、続いてライ麦特有の素朴な穀物の香りが感じられる。重厚感があり、噛めば噛むほどやみつきになる。最後に喉の奥深くからかすかな甘みが湧き上がり、まるで凍土の下に隠された、心を打つ一抹の生気のようだ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11296?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "グルポフ黒パン",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/f82efc8529ed5337c79d9efc87c942ea_1133748235402127277.png",
+    "flavor": "ずっしりとしたパン。生地は長時間の低温発酵を必要とし、焼き上げると外は硬く、中はきめ細かくぎっしりと詰まっている。長期間保存できるため、スネージナヤの行商人や兵士、狩人たちの定番の携帯食となっている。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11295?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなグレインカップ",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/d872b087b10ff7dbaefe9465ef06e2e0_2355000751816879321.png",
+    "flavor": "グレインの実のおやつ。新鮮なグレインの実の粒が舌の上で炸裂し、まるで口の中で賑やかなパーティーが始まったよう。爽やかで甘い後味もたまらない。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6728?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "グレインカップ",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/03/75248538/ec0db0c9d2b5f8b036184e62f76a95a3_185708454397429132.png",
+    "flavor": "グレインの実のおやつ。グレインの実を一粒ずつもいで、エンバーコアフラワーの蜜と一緒に煮込んだら出来上がり。一粒一粒のジューシーな果肉の香りと甘みが楽しめる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6727?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなグレインスティック",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/17/1f2e402550d3e97d63fca34331329e24_1198184320601171992.png",
+    "flavor": "カラフルなおやつ。くしゃっとした音と共に、グレインの実の甘い香りが口の中に広がり、平凡だけど間違いなしの幸せを感じられる。さすがはかの有名な「お小遣いイーター」！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7539?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "グレインスティック",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/17/8480534cbb66dd905e8ceefacd4c44e2_3975805114615474679.png",
+    "flavor": "カラフルなおやつ。甘くてサクサクしている。屋台に並べると、不思議な魔法を発動する——子供たちのポケットに入っているお小遣いをパクパク食べてしまうのだ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7538?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなグレインチップス",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/46ecc9d731d7bd88f3e19f2154b25b31_4264438226313276640.png",
+    "flavor": "三角形のチップス。サックサクののチップスに甘酸っぱいソース、濃厚なチーズ、香ばしい肉。口へ運ぶ手が止まらない。この最高の組み合わせは、まさに罪の味！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6734?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "グレインチップス",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/03/75248538/7eebb852578a0f77e5cc80dd4b04edcf_521687567098667102.png",
+    "flavor": "三角形のチップス。油で揚げたチップスの上にソースをかけ、チーズをまぶし、最後に細切りした肉を載せれば、美味しいナタの朝食の誕生だ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6733?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなグレインラップ",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/12/08/169033420/082aeb637980777d428ed373a77addc6_6370109531429985096.png",
+    "flavor": "大きな葉っぱで包まれた主食。柔らかい具に、グレインの実の香りが漂う。口に入れると、甘辛い中にやや塩気が混ざった絶妙な味が楽しめる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7176?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "グレインラップ",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/11/23/75248538/26d515ad0aff86ce7be972eb71cf45c2_8405480991973899723.png",
+    "flavor": "大きな葉っぱで包まれた主食。ナタにはこういうことわざがある——「グレインラップの葉は必ず天より舞い降りる。」定められた運命であるという意味だ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7175?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなグレイン・ポソレ",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/d9b04912151fda2d6f84923ffdf6f36d_6461899839878555221.png",
+    "flavor": "野菜と肉のバランス抜群のスープ。柔らかい肉とシャキシャキした野菜の旨み、刺激的な辛さとスープの爽やかさが織りなす味の変化に心躍る。一気に一杯平らげてしまったが、まだ物足りない！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6731?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "グレイン・ポソレ",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/03/75248538/17254f2d7188126ce6677a3da6c9fb8d_5909796175226841763.png",
+    "flavor": "野菜と肉のバランス抜群のスープ。ナタでは、色んなスープや具のバージョンが食べられているが、グレインの実をたっぷり入れるというところだけは不変のレシピである。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6730?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなコンソメスープ",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/06/132746206/6fb291038491be2beb69de8aa4d9ca7d_7532847782679593008.png",
+    "flavor": "手間暇かけて調理されたスープ。食器に浅く注がれたスープには、広大な青空と果てしない大地のエッセンスが閉じ込められており、肉と野菜の香りが見事に調和している。かつて、スチームバード新聞のあるコラムニストが、筆が進まず困っていた。しかしこのスープを一杯飲むと、たちまちインスピレーションが湧きあがり、どんどん筆が乗ったのだという。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4395?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "コンソメスープ",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/06/132746206/8834694bbbc9b0aaf655ea41c2b40a1f_408771657103667942.png",
+    "flavor": "手間暇かけて調理されたスープ。食材をペースト状にし、出汁で煮込み、最後に濾して透明なスープにする。フォンテーヌの街中ではある不思議な噂が流れている。インスピレーションの枯渇した作家がこのスープを一気に飲み干すと、たちまちアイディアが湧きあがってくるという…だが、そのような驚くべき効果は、商人によって作り上げられた巧妙な宣伝なのではあるまいか？",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4394?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなコーヒーババロア",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/08/75248538/77397b011437d526407c992bcd621dbe_1280030014661809087.png",
+    "flavor": "爽やかなデザート。濃厚な卵とミルクの香り、コーヒーの豊かな味わいが舌の上で絶妙に融合する。特に驚かされるのは、シルクのような滑らかさ。そして、きめ細かさを損なわない食感。レストランの、いっこうに人気が衰えないデザートメニューだというのも納得の一品！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4433?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "コーヒーババロア",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/08/75248538/dee02ec9fdeacb9cf856f4f5de66b6cc_6038725027274769824.png",
+    "flavor": "爽やかなデザート。フォンテーヌの代表的なデザートで、作り方は簡単でお手軽。材料のバランスさえ適切であれば、失敗することはほぼない。なめらかな食感の中に、ちょっとした清涼感があり、食べた瞬間、元気になる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4432?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなゴールデンアップルペストリー",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/21/75248538/ee2350302d2b4c8c872c2ba25b92f36f_7054391224157986741.png",
+    "flavor": "リンゴで作ったデザート。たっぷりの甘い餡が味覚を包み、金色に輝く光のように、梢や葉の隙間を通って心へと届く。この暖かさに気分まで晴れやかになる。一つだけじゃ物足りない！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6746?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ゴールデンアップルペストリー",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/21/75248538/da9a3f4d9e954645a1bf939ebb60a954_2061249987456674308.png",
+    "flavor": "リンゴで作ったデザート。リンゴを均等に小さく切り、砂糖と他の香料を加え、とろみが出るまで煮詰める。その後、四角い生地で包んで、黄金色に膨らむまで焼く。サクッとした生地が柔らかい具材を包み込む一品。老若男女を問わず美味しく食べられる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6745?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなサモサ",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/01/27/194600931/b3b0732c76a545ce3bed93cf0530c333_5370181866860570516.png",
+    "flavor": "油で揚げた軽食。サクサクな黄金色の皮は柔らかい餡をふっくらと包み込んでいる。一個目はがつがつ食べて、二個目はゆっくり味わう…そうしているうちにいつも間にか味に酔いしれてしまい、うっとりと再び手を伸ばした時には、皿の上にはもう何もないと気づく。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3346?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "サモサ",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/01/27/194600931/ea24a3943a076d9603f507f625b85070_9100742333905499190.png",
+    "flavor": "油で揚げた軽食。サクサクな薄い皮の中によく混ぜ合わせた肉餡を入れて三角形に包み、油で黄金色になるまで揚げたもの。よく見かけるのが肉餡と野菜餡の二種類であるため、肉食派と菜食派によって「肉餡野菜餡戦争」が巻き起こっている。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3344?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなシェルキャンディ",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/04/24/2dd1cf5a0b3443dd35ac76ba0c23ae62_8146004562094758248.png",
+    "flavor": "色とりどりのキャンディ。宝石のように綺麗なキャンディが精巧な箱の中に静かに並んでおり、人々に甘いサプライズを届ける瞬間を待っている。シュヴァルマラン映影ランドよりも楽しいことがあるとしたら、それはきっとランドの中でシェルキャンディを食べること！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7647?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "シェルキャンディ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/04/24/4681ba869b751970ea92f4f64ce9bde5_2950503312930653389.png",
+    "flavor": "色とりどりのキャンディ。シュヴァルマラン映影ランドで売られているシェルキャンディの中には、ごく稀に真珠が紛れているという。手に入れることができるのは、いちばん幸運なお客さんだけ…果たして、その幸運なお客さんになれるのだろうか？",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7646?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなシャフリサブスシチュー",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/02/17/132746206/8e56afa1fe17abf05d666ce698db9311_5640907715283353129.png",
+    "flavor": "風味の強いシチュー。独特な香りの素材が組み合わさって、味覚に素晴らしい刺激を与えてくれる。大きな肉の塊は柔らかく煮込まれ、深い緑色に包まれている。まるでこれを味わった人を緑豊かな森の中での散策に誘っているようだ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3467?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "シャフリサブスシチュー",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/02/17/132746206/46600cd3fbc228c63a43bb395751174b_3284393147055226496.png",
+    "flavor": "風味の強いシチュー。とりどりの野菜をミックスして刻み、肉と一緒に鍋で煮込む。レモンを加えることで、まろやかな酸味ある味に仕上がっている。スメールの人々は、よくこれをご飯にかけて食べる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3465?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなショコアトゥル水",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/10/10/75248538/d8fbf058eb766d96ac8a48ee81058582_3298271744064696632.png",
+    "flavor": "ショコアトゥルの種で作られたナタの飲み物。ショコアトゥルの種の濃厚な香りと混ざり合った純粋なミルクの香りが、柔らかく滑らかなウォーベンのように、舌を軽やかに撫でる。後に残ったかすかな甘みは、心まで溶かしてゆく…",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7043?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ショコアトゥル水",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/10/10/75248538/1e11b793f44fdfbfc9d03b9353b7c219_4454016717048877555.png",
+    "flavor": "ショコアトゥルの種で作られたナタの飲み物。最初はショコアトゥルの種を砕いて、様々な香料を加えて作った飲み物だったのが、命名の由来である。時代の変化と共に砂糖が加えられて甘くなり、幅広い層に好まれるようになったが、名前はショコアトゥル水のままだ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7042?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなジェントル・シーブリーズ",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/21/79c1f4425eeb8ed78d0db5f6acd30311_1088920489855452934.png",
+    "flavor": "爽やかなドリンク。爽やかで優しい炭酸が舌の上で軽やかに跳ね、果汁の甘さとソーダの塩味がちょうどいい具合に溶け合っている。まるで海風と共に波間を歩きながら、リゾートの賑やかな声を聞いているかのようだ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8323?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ジェントル・シーブリーズ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/21/401547248bc55d674e4a294f3bb009b6_5033247386314422220.png",
+    "flavor": "爽やかなドリンク。軽やかな白と青のグラデーションは、まるで海風に撫でられた波をそのまま持ってきたかのようだ。バカンス中に飲めば、もっと心地よくなれることだろう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8322?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなスイート・アイスクリームセット",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/10/46c5c6f381779150ced02e9ea0444955_1501730638718338252.png",
+    "flavor": "アイスカップの詰め合わせ。きめ細かくなめらかなアイスクリームが舌の上でのんびりと融け、ひんやりとした冷たさと甘さが、ゆっくりとほどけていく。箱が空になっても、手放すのがもったいなく感じてしまうほど。目を閉じるだけで、幸せな余韻がまた広がっていく。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11310?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "スイート・アイスクリームセット",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/07/d0fa4f6b072d989a293eaaba957057a2_7138388087466263818.png",
+    "flavor": "アイスカップの詰め合わせ。4種類の異なるフレーバーのアイスをそれぞれ紙のカップに盛り付けて、一つの箱にまとめたもの。好きなフレーバーをすくって食べる派もいれば、一カップずつ食べていく派もいるが、最終的に箱が空っぽになってしまうことに違いはない。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11309?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなスネージナヤ串焼き",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/f740ff1477dd327ec8fc5d1cecbe1a16_5191526698985539225.png",
+    "flavor": "大ぶりの肉の串焼き。カリッという軽い音とともに、肉汁が惜しみなくあふれ出す。漬けダレは炎の中でまろやかな下味となり、肉本来の旨味を引き立てている。口元が脂と肉汁でテカテカになっても、この美味しさを前にしては気にしていられない…",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11302?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "スネージナヤ串焼き",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/bf327a252ba052eb738b7e9c921793b5_8387031340089447195.png",
+    "flavor": "大ぶりの肉の串焼き。漬け込んだ肉を鉄串に刺し、炭火の上で返しながら、外は香ばしく中は柔らかくなるまで焼き上げる。庭での集まりや狩りの途中、さらには雪をかいて作った小さな空き地でも、スネージナヤにおいて火を起こせる場所ならどこでも見られる料理だ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11301?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなスパイシーサクサクチキン",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/12/01/acb496728121cc3c821c803410374335_4203375628613633867.png",
+    "flavor": "サクサクとした食感の緑色の衣をまとったフライドチキン。熱いうちに一口かじると、辛味が味覚を刺激し、豊かな肉汁が口の中で炸裂する。その味を噛み締めていると、どんな知識でも吸収できそうな気がする！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/9052?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "スパイシーサクサクチキン",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/12/01/74eefc9c54da6dff270ac706d85f51d2_3208568781366629740.png",
+    "flavor": "サクサクとした食感の緑色の衣をまとったフライドチキン。鶏肉に、香辛料を調合した衣をつけて油で揚げた料理。これを食べると、勉学に励む意欲が湧いてくるらしい…本当にそんな不思議な効果があるのだろうか？",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/9051?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなスペアリブのロースト",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/06/132746206/0ed637cdf0d00d7f4a1b6dc86d7f84cb_2375025099872109964.png",
+    "flavor": "パリパリの皮で覆われた肉料理。オーブンから取り出しもしないうちに、肉の香ばしさが漂ってくる。一口食べると、皮のサクッとした食感と、肉のとろけるような柔らかさが広がる。運ばれてきた瞬間、食卓の主役に！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4391?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "スペアリブのロースト",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/06/132746206/ec07f97246c583abe38c2bd274c4f15f_6464498127460013395.png",
+    "flavor": "パリパリの皮で覆われた肉料理。まず、リブの表面をさっと炙り、ソースを塗った後、事前に調理したパリパリの皮で包む。最後に低温でじっくりと焼き上げる。厳しい火加減のコントロールにより、表面の皮はパリッと、中の肉は柔らかくジューシーに仕上がる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4390?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなスペアリブの樺蒸し",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/06/25/a99f9e6eca0854843c82bf733187b4c0_2924546142325856517.png",
+    "flavor": "木の枝とスペアリブを組み合わせた料理。フォークで軽くつつくと、枝に積もった雪のように肉がつるつると滑り落ちる。口に含むと、程よい塩味と樺の香りのハーモニーが心まで満たしてくれる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/10995?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "スペアリブの樺蒸し",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/06/25/f833fb4f942c7bf753a8b7acdcf085f0_4929529461460605729.png",
+    "flavor": "木の枝とスペアリブを組み合わせた料理。塩漬けにしたスペアリブを干した後、樺の枝に乗せて蒸し上げたもの。蒸したての肉はほろほろと柔らかく、ほのかな木の香りが漂う。ナド・クライの祝祭における定番料理の一つである。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/10994?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなセビチェ",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/bcaf4e4cbc27f15079d4ae790e59a9ec_8020092322914662361.png",
+    "flavor": "フルーツ香る魚のマリネ。フレッシュな味わいの後に、酸味と辛味の織りなす刺激の波が押し寄せる。波のように幾重にも重なる味が、小さな魚料理に凝縮されている。味の海のサーフィンが終わっても、興奮は冷めない。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6719?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "セビチェ",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/03/75248538/865516cc539bc9b4d4d9503860605c62_6107679129684633767.png",
+    "flavor": "フルーツ香る魚のマリネ。皮を取り除いた新鮮な生魚を角切りにし、マリネの液に漬け込む。魚が白くなってきたら、細かく切った付け合わせの野菜を載せれば、酸っぱ辛いナタの名物の出来上がり。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6718?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなセラーガーデン・スモークソーセージ",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/6ed398bd0b1180c87142acc54366807e_3638336588127047705.png",
+    "flavor": "スライスされたソーセージ。引き締まった肉の食感に加え、スモークの塩気と旨味が口の中でそれぞれの席につき、互いに会釈し合うように溶け合う——それはまるで、息の合った合奏のようでもある…テーブルに並べられるといつも真っ先になくなるのも無理はない。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11281?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "セラーガーデン・スモークソーセージ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/8ede68d25ed969b82b1d4a1f1dfc3bb9_9175730732481484215.png",
+    "flavor": "スライスされたソーセージ。味付けして腸詰めにした肉を燻製し、薄切りにしてそのまま盛り付けたもの。セラーガーデン・レストランの看板メニューであり、食事の際には誰もが喜ぶ万能の一品でもある。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11280?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなソマルケーキ",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/eeab51672d298002acc4e65d7aa0fba3_6219367322257512927.png",
+    "flavor": "ソマルの実で作られたケーキ。一口食べれば、まるで青々と茂るベリーの森にいるかのような錯覚に陥る。鮮やかで明るい甘さの中に、サワークリームが爽やかな酸味をもたらしてくれる。間違いなく、お祭りの雰囲気を最高に盛り上げてくれる一品！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8668?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ソマルケーキ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/666a7247a8cb0cc6d71ecb2e082c9b44_2331367785072315248.png",
+    "flavor": "ソマルの実で作られたケーキ。焼き上げたケーキ生地にベリージャムをかけ、サワークリームを絞り、最後にソマルの実をひとつ飾る——なんともかわいらしい見た目だ。お祭りによく登場する、小さく甘いサプライズ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8667?lang=ja-jp"
   },
   {
     "name": "美味しそうなソリャンカ",
     "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/02/56b4f1429d48d667d095e4ada901919c_5009768643197221104.png",
     "flavor": "ピリッとした辛味のある濃厚なスープ。鍋の蓋を開けた瞬間、橙色の濃厚なスープがプクプクと煮え立ち、一口飲めば、酸味と辛味が舌先で踊り出し、続いて塩気と香ばしさ、そして薪の炎がじっくりと醸し出した深いコクが広がる…ポカポカと温かくお腹の中に流れ込み、まるで分厚い毛布で体を包み込んだかのようだ。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/13660?lang=ja-jp"
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/13660?lang=ja-jp",
+    "quality": "delicious"
   },
   {
-    "name": "美味しそうな雪色ノクターン",
-    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/02/c818c0cc864781bee6a0ad6957c49837_631156280400582130.png",
-    "flavor": "炭酸入りの特製ドリンク。ピンクとオレンジ色の液体がグラスの中で静かに揺れ、きめ細かな気泡が我先にと立ち上る様子は、夜に粉雪がとめどなく舞い落ちる光景によく似ている。",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/13663?lang=ja-jp"
+    "name": "ソリャンカ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/02/a87e788005f61cb346541e5493210581_4113352972991935357.png",
+    "flavor": "ピリッとした辛味のある濃厚なスープ。澄んだ川の水を汲み、さいの目に切った各種食材を加え、煮込んで作られる。漬け込んだ魚肉と野菜が独特の風味をもたらし、濃厚な橙色のスープは酸味と辛味が交じり合った奥深い味わいとなっている。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/13659?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなタタコス",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/e1021b29e17aa669d5c3697101a47065_1267573447403724849.png",
+    "flavor": "薄い生地で具材を包んだ料理。熱々の生地と具をかじり、口の中に流れ込んでくる香りと情熱に酔いしれていると、ナタの人々に伝わる、とある言葉が思い浮かぶ——「人生は裏切っても、タタコスは絶対に裏切らない」。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6716?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "タタコス",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/03/75248538/afc01c3b29529696c81dc0de7e086fd9_6902906493529965373.png",
+    "flavor": "薄い生地で具材を包んだ料理。薄い生地を焼き、野菜や焼いたエビを載せ、最後にソースをかける——たったのスリーステップでタタコスの完成だ。ナタでは、燃素と同じように至るところで見られる料理である。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6715?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなタルタルタワー",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/25/75248538/8b8b341bf4ccaf5bfadc0b6dde130421_2021076662243706421.png",
+    "flavor": "新鮮な生肉料理。まろやかで柔らかい鮮肉のミンチに、卵の黄身が絡まり、ジューシーな甘味が際立つ。肉の旨味と豊かな汁の香りが口の中で歓喜のパレードを披露し、最も純粋で原始的な美味しさを満喫させてくれる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4189?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "タルタルタワー",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/28/75248538/71df40cab8f37f2befc65a779eea7302_294231312138122290.png",
+    "flavor": "新鮮な生肉料理。上質な肉の塊を切り刻み、調味料を加えて混ぜた後、生卵の黄身と一緒にいただく。この料理を考案したのが誰なのかは知られていないが、もしかしたら窮地に陥った冒険者の閃きによって誕生した料理なのかもしれない…",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4187?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなタンドリーチキン",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/01/26/194600931/3495895d4978eecafce2ef67b1a930c4_8420946932426808701.png",
+    "flavor": "スメール独自の鳥肉料理。踊る火種が鶏肉の旨味を赤い皮に閉じ込め、一口で豊かな風味が口中に広げる。香料のリズムに合わせて、舌の上で鳥肉がミステリアスで魅力的なスメールダンスを踊り、人々を祭りの宴会にいるような気分にさせてくれる…",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3379?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "タンドリーチキン",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/01/26/194600931/8a9d1178cc92966b0a25686688350082_2590465874738337184.png",
+    "flavor": "スメール独自の鳥肉料理。派手なテクニックは必要なく、赤くなるまで香料に漬けた鳥肉を粘土で作った炉で焼くだけ。スメールの名物料理が質素な炉で作られるなどとは、信じがたいことだろう。ベテランの料理人にとって、この炉は冒険者が死ぬまで決して手放さない剣と同じくらい重要なものだと言われている。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3381?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなチキンキッチェヴ",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/02/5a2f99d059f49862453b4b01cb5a7e8f_3498971896342595465.png",
+    "flavor": "パン粉をたっぷりまぶした料理。黄金色のサクサクな衣にナイフを入れた瞬間、雪解けのようにバターが溢れ出し、皿の上に小さな渓流を作る。口の中でとろける鶏肉と共に、食卓に黄金の交響曲を奏でる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/13654?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "チキンキッチェヴ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/02/bb523b2d3504401b4028b1143cc25002_1788157985754521789.png",
+    "flavor": "パン粉をたっぷりまぶした料理。鶏肉を叩いて柔らかくし、その中に香草バターを包み込み、パン粉をまぶしてきつね色になるまで揚げている。外の衣はサクサクで、中は柔らかくジューシー。ナイフで切ると、溶け出したバターがゆっくりと流れ出るのが見える。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/13653?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなチュペ・デ・カマロネス",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/21/535dd07c6b18607c6cf687ea9ffa3a70_6479225144744183685.png",
+    "flavor": "オレンジ色の濃厚なスープ。飲むと口の中に暖かく奥深い味わいが広がり、濃厚なスープの絶妙な辛さ、そしてエビと野菜の織りなす甘味が混じり合う。まるで体内に元素エネルギーが流れ込んだかのように元気がみなぎってくる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8326?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "チュペ・デ・カマロネス",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/21/7c495afe082e4ce6d9feba3083f1717e_2496056142702809224.png",
+    "flavor": "オレンジ色の濃厚なスープ。香辛料を炒めてから、食材とブイヨンを入れて煮込む。鍋に顔を近づけて嗅いでみると、かすかな塩気の中に、熱い辛さが混じっているのが感じられる。オレンジ色のスープは見ているだけで食欲が湧き、食べればなおさらやみつきになる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8325?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなチョコレート",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/791362fe91f0110ed17885df3bc3d863_2621836743181200340.png",
+    "flavor": "ボール状のおやつ。口に入れるとベルベットのように滑らかに溶け始め、ショコアトゥルの種のほのかな温かさの後に、軽やかな甘みが広がる。味わっていると、最後には自然と笑みがこぼれてしまう——そんな、まさに魔法の味。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6722?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "チョコレート",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/03/75248538/512c397af75887add8c4b4d571e57eaf_3229716565756943242.png",
+    "flavor": "ボール状のおやつ。ショコアトゥルの種が芽吹く土地は、チョコレートに特別な風味を与えるという。荒々しい鉱土の香り、甘い果物の香り…次の一口はどんな味がするんだろう？",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6721?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなチーズとキノコの串焼き",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/25/8c7368316eb3df350632943ec9f417f6_6346375730800160033.png",
+    "flavor": "たっぷりチーズの載った串。程よく焼き上がった肉厚のキノコは、肉にも勝る味わいだ。一口かじれば、すぐにジューシーな汁が口の中に広がり、溢れんばかりの香ばしさと幸せを感じられる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7545?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "チーズとキノコの串焼き",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/25/ad9184466d7539e1c8e805e07c2b7a47_5656200128619869604.png",
+    "flavor": "たっぷりチーズの載った串。赤トロピカルキノコの傘を外してたっぷりチーズをかけた後、串に刺して焼く。食欲をそそる香りの中に、微かにフルーツの匂いが漂う。熱いうちに食べるのがおすすめ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7544?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなツインベリーロール",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/ab6cf87fe33842ae3993cf281b68cc5c_6217021998230656831.png",
+    "flavor": "ベリー入りのパン。焼きたてのツインベリーロールはほかほか！サクサクの皮を破った中はふんわり柔らかく、まるでブランケットに包まれたような気持ちになる。心に湧き上がる幸福感は、どんな寒さも跳ね返しそうだ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8672?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ツインベリーロール",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/d3dd0532766ba3eed63e8e5f9dec37a3_6274063968664829137.png",
+    "flavor": "ベリー入りのパン。発酵させた生地を細長く伸ばし、砂糖とベリーを包み込んで巻き上げ、焼き上げた後にベリーの果肉を散らす。通常はコーヒーと一緒に、朝食やアフタヌーンティーの時間に味わわれる一品だ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8671?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなトラウト·アマンディーヌ",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/06/132746206/6424a8473a6448a31af6e80392c7fa9a_1312441080020830790.png",
+    "flavor": "油で焼いた大きな魚肉。甘くてサクサクの杏仁と、ジューシーな魚を一緒に盛り付ける。海流に身を任せて漂うかのような感覚を味わいながら、弾けるような新鮮な風味を思う存分楽しむことができる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4398?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "美味しそうなドキドキポンポン",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/fcdcff70a514debebb9b5872b331c52c_443088457280669319.png",
+    "flavor": "色んな味がするお菓子。口の中で「小さな爆弾」が次々と炸裂する感触は、サプライズの連続。たまらず両手で交互に口の中へ放り込めば、パチパチという音と共に、ストレスまで一気に吹っ飛ぶ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6704?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ドキドキポンポン",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/03/75248538/890b6fe029491ecd4937b9ff4d0f6c67_4236802054917891946.png",
+    "flavor": "色んな味がするお菓子。目を閉じれば、次にどんな味が来るのか、ドキドキが止まらない。冒険好きな「懸木の民」には大人気の一品だ。ちなみに、「ポンポン」はグレインの実が高温で弾ける音から来ている。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6703?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなナド・クライ・ホットドッグ",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/2816e99e70e664be140c810c8f230da9_8793847782647937515.png",
+    "flavor": "定番のファストフード。焼きたてのソーセージと香ばしく焼き上げたパンの組み合わせ。一口かじれば魅力的な脂の香りが口いっぱいに広がる。ぺろりと平らげてしまった…一つでは物足りない！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8681?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ナド・クライ・ホットドッグ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/733f655d765340f6b3ea4ffe4af89610_8787047160636516502.png",
+    "flavor": "定番のファストフード。パンにソーセージを挟み、揚げた玉ねぎを散らしてソースをかければ、おいしくて満腹感たっぷりのナド・クライ・ホットドッグの完成だ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8680?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなナナズパインケーキ",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/21/70d5cc718bd70bc5e0db72bcd800e11a_1476090850100549990.png",
+    "flavor": "不思議な形をしたケーキ。食欲をそそる黄金色の表面は、夕日に照らされたパイン町を思い起こさせる。「ナナシアン」がニヤリと笑っている様子を見ていると、こちらも思わず口角が上がってしまう。その卵とミルクの香りに包まれれば、みんなとパイン町で過ごした楽しい時間を永遠に残したいと思わずにはいられなくなるだろう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8320?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ナナズパインケーキ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/21/c185899be1666b89cc9805df57505010_3434800908526098697.png",
+    "flavor": "不思議な形をしたケーキ。分量を正確に調整した生地を型に入れ、焼き上げる。縁は焦げやすいので、黄金色のナナズパインケーキを作るには、火加減のコントロールが重要となってくる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8319?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなナルボンヌのトマトファルシ",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/08/75248538/83cab5cd3f60529384eaa9a511eebc41_8376039625862816499.png",
+    "flavor": "栄養バランスが良い料理。ジューシーでふっくらしたトマトは、しっかりした挽肉に軽やかな遊び心を添える。一口かじっただけで絶妙な酸味が広がり、丸ごと完食すれば美味しさのあまり、心の曇り空もすっかり晴れ渡る。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4442?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ナルボンヌのトマトファルシ",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/08/75248538/95fdcae399317bb163f20408aaf15687_6494411095622112916.png",
+    "flavor": "栄養バランスが良い料理。丸いトマトをくり抜き、ミンチにした肉を詰め、焼き上げる。出来上がりは甘酸っぱく、柔らかい。フォンテーヌの食卓に欠かせない人気の定番料理である。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4441?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなハギス",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/08/75248538/8dab4296f1ed89e64c2a3270d7cb5199_6051972396810124015.png",
+    "flavor": "濃厚な風味の料理。一口味わうと、芳醇な臓物とさまざまな香料が舌の上で多層的な味を展開する。じっくり味わうと、溢れるような肉の風味の中に長い余韻が心地よく続く。ある詩人がこれを食べた後、感激のあまり、賛美の詩を書き綴ったというが、無理からぬことであろう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4436?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ハギス",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/08/75248538/d5d28ac899664772eec1cede2dcf7dd2_6570197966650405082.png",
+    "flavor": "濃厚な風味の料理。羊の内臓をミンチにし、燕麦と共に羊の胃に詰め、各種香料を加えて、袋状にしたもの。盛り付ける際には、多くの場合胃袋は取り除かれ、中身のみをカブやジャガイモのピューレを添えて味わう。地域性を色濃く反映した逸品で、フォンテーヌの人々はこれで特別なゲストをもてなす。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4435?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなハニートゥルンバ",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/03/04/171031298/a3b1aca199a5ca4b81c74660766dba0d_936907432198606628.png",
+    "flavor": "油で揚げたスイーツ。甘いシロップを身に纏う、黄金色が鮮やかな一口サイズのトゥルンバは、一つ食べたらまた一つと、あっという間に平らげてしまう。おや、皿にまだ少しだけシロップが残っているようだ。この甘いひとときをもう少しだけ延ばせるかも…？",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3629?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ハニートゥルンバ",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/03/03/171031298/c5f7d32dfab2a93ff35ad808563595ad_2286545544550913914.png",
+    "flavor": "油で揚げたスイーツ。形を整えた生地をそのまま鍋に入れて油で揚げ、黄金色になったら取り出す。まだ熱いうちにシロップに浸ければ、スメール人の日常生活に欠かせない甘味となる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3631?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなハーベスト・オブ・ザ・デイ",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/6a814c8b95d55a248f6fd75fd05bdcf5_362212965024768062.png",
+    "flavor": "野菜のサラダ。生き生きとした色鮮やかな野菜の土台に、ベリーが温かく甘い風味を添え、透明感あふれる花びらが素敵なアクセントになっている。舌の上で咲き誇る、まさに収穫の饗宴だ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8657?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ハーベスト・オブ・ザ・デイ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/df276188639bb6c2696758841e76711d_283104855884983583.png",
+    "flavor": "野菜のサラダ。その日に採れた最も新鮮な花や果物、野菜を選び、ライ麦パンとドレッシングを添えた。さっぱり美味しく、満足感もばっちり。敬虔な霜月の子の民であれば、毎日食べているという。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8656?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなハーベスト・ブーン",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/17/0416526501d4e0002a78bdeea07c680d_2069214535262160133.png",
+    "flavor": "グレインの実が主役の料理。焼き上がり、立ち上る湯気で期待は頂点へ。口に入れると、グレインの実の甘さと肉の旨味が舌の上で踊り出す…おっと、いつの間にか自分まで踊っちゃってた。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7550?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ハーベスト・ブーン",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/17/045a675a36c837f54e10668d9ebc94a3_4114459208384579484.png",
+    "flavor": "グレインの実が主役の料理。ひき肉を炒めて皿に盛り付け、肉のブロックと卵を載せる。そして最後にグレインの実をすったソースをかけてオーブンで焼く。鮮やかさを増した色合いになれば出来上がり。豊穣の邦で豊作を祝う時の定番料理だ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7549?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなバブルスフレ",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/04/28/75248538/34bf9a5757f03c449f32eb583c9b9fab_4807637815831779183.png",
+    "flavor": "バブルオレンジに詰めた小さなケーキ。最初はふんわりとした食感で、やがて濃厚な卵の風味と爽やかでフルーティーな香りが口の中でとろける。まるで柔らかな雲の中で溺れているかのよう——周りの空気までほのかに甘く染まる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/5614?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "バブルスフレ",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/04/27/75248538/dd66a50d457baad5d81f0a17c96063ed_1164000825950717077.png",
+    "flavor": "バブルオレンジに詰めた小さなケーキ。くり抜いたバブルオレンジの中に卵白をメレンゲにして入れ、スフレが均一に膨らむまで焼き上げる。「バブル」という言葉が使われているのは、材料にバブルオレンジが使われているからだけでなく、出来上がったものが泡のようにふわふわとした食感を体験させてくれるからである。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/5613?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなパステル・デ・ハイバ",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/17/72c69d59f5b83689330da686a0b57302_1455952177454348197.png",
+    "flavor": "金色に輝く鍋料理。カニの甘さは、雲を突き抜けて輝く朝の光のようだ。濃厚なチーズの香りは、朝日をさらに温かく感じさせてくれる。幸福感が舌の上から胃の中にまで広がり、感覚器官の全てがその虜になる一品。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7533?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "パステル・デ・ハイバ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/17/d4b50335b5760359c02a7575567a76d5_2637311067506102869.png",
+    "flavor": "金色に輝く鍋料理。食材を炒めてから鍋に入れ、チーズにぷつぷつと気泡が見えてくるまで焼けば出来上がり。家庭の夕食でも、お祭りの宴会でも、この豪華な料理が出てくると歓声が湧き上がる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7532?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなパンダフル・キノコ",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/07/5eaf66ee31b6db2e5062db62adb7d653_7629766687851905412.png",
+    "flavor": "素朴な惣菜パン。柔らかくジューシーなキノコを、焼き上げられた生地がしっかりと閉じ込めている。一口食べれば、豊かな香りと旨味が口いっぱいに広がって、お腹も心も大満足の一品。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/9172?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "パンダフル・キノコ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/07/a5fd64e870b1156430cd9715306baaa8_6611382631504072478.png",
+    "flavor": "素朴な惣菜パン。炒めたフィリングをライ麦生地で包み、発酵させてからさらに焼き上げる。「傘」に入れた切り込みがなければ、本物のキノコと見分けるのは難しいかもしれない。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/9171?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなパート・ドゥ・フリュイ",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/ccf7bb6197c09c1ef25b44ef71e5c7d6_1367891605904637210.png",
+    "flavor": "柔らかいスイーツ。一口噛んだ瞬間、フルーツの香りが口いっぱいに広がり、まるで色とりどりの果樹園が小さなスイーツの中に濃縮されたかのようだ。知らぬうちに、キャンディージャーは空っぽになってしまったが、手にくっついたべたべたのアイシングさえ無駄にしたくない！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4204?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "パート・ドゥ・フリュイ",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/27/75248538/83b9a3708d08d45437952b1dd51e6bb5_7766736915677083131.png",
+    "flavor": "柔らかいスイーツ。当初は果物の保存方法の一つとして作られていたものだが、長い時を経て、今やフォンテーヌ人にとっては、子供時代の思い出の味となっている。口の中に広がる甘さと抜群の嚙み応えのお陰で、いくら食べても飽きが来ない。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4202?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなファテ",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/04/14/171031298/8f27d682b8483c15a74fd325a72a7c23_8831710647615074442.png",
+    "flavor": "古くから伝わるスメール料理。柔らかなヨーグルトが香ばしいツルツル豆を包み、シルクのような夢へといざなってくれる。夢から覚めても、まだ口にピタパンの香ばしい麦の香りが残っている。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3785?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ファテ",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/04/14/171031298/b44b6aa6fa5e74bee8437d166a26c0e3_2273765586877086779.png",
+    "flavor": "古くから伝わるスメール料理。カリっと焼いたピタパンを砕いて、煮込んだツルツル豆と用意したヨーグルトに混ぜたらさあ召し上がれ。今では様々な調理方法があるが、作りやすくて簡単なところは共通している。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3784?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなフィッシュアンドチップス",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/dda6dd585feb5b835d5d8ce1fd180dac_6558452589153750040.png",
+    "flavor": "油で揚げたおつまみ。お魚の切り身と短冊切りのジャガイモが油の中で楽しそうにジュワジュワっと音を立て、高温から生まれた魅力的な匂いが複雑に絡み合っては、鼻先をくすぐる…もしポテトを食べることよりも幸せなことがあるとすれば、それはきっとフィッシュフライと一緒に頬張ることだろう！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4175?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "フィッシュアンドチップス",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/27/75248538/1fe5feec9b5c4d8228a98f26883399b6_6969853512370064295.png",
+    "flavor": "油で揚げたおつまみ。魚の切り身に衣をつけて、きつね色になるまでカリッと揚げたら、ポテトを添えてさあ召し上がれ。どんなソースと合わせても、食べる人を笑顔にしてくれる不思議な力がある。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4173?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなフォアグラ・ドゥ・フォンテーヌ",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/659486bc43f59dc7d56dc69f1646d699_4340530168776703737.png",
+    "flavor": "フォンテーヌの伝統料理。柔らかく繊細な口当たりは、まるで滑らかなシルクのよう。舌先でそっと触れただけで、スルッと喉へと滑り込む。これほど贅沢を極めた絶品料理はまさに罪の味だが、もし食べなければ、それこそ一生の罪だろう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4161?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "フォアグラ・ドゥ・フォンテーヌ",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/26/75248538/02eb1ac4f39b8548762bc66d65183cc7_5021417618794721145.png",
+    "flavor": "フォンテーヌの伝統料理。シンプルに火を入れただけのフォアグラをお皿に盛りつけて一品に。外はこんがり、中はじゅわっと柔らかい。絶妙な味は正確な火加減の賜物であり、調理中は一心不乱に集中しなければならない。少しでも気を散じれば、せっかくのフォアグラが鍋いっぱいの脂へと変わり果ててしまう…",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4163?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなフォカロルスのために",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/11/10/75248538/761a8fb7a91be8cadeb1d7ebe9db4b08_1560054755805478226.png",
+    "flavor": "長方形の小さなケーキ。コーヒーとアーモンドの香りが思考を前へと押し進めてくれる。いつの間にか、絶え間なく展開する壮大華麗な歌劇に引き込まれたかのよう。その魅力に浸りながら、最後の幕が下りてこないことを願うばかり。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4588?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "フォカロルスのために",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/11/09/75248538/a55997f408600764015abfdc3b17d28c_3513011940480618491.png",
+    "flavor": "長方形の小さなケーキ。遥か昔、あるパティシエが、フォンテーヌの人々が水神を深く敬愛していたことからインスピレーションを受け、このデザートを作ったという。技術力を要する手順や、いくつも重なった層は、水神の影響力を如実に示している。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4587?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなフォンテーヌ風オニオンスープ",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/af7f6f66ca7ee9c51268c577ffb71dff_5329398968785237942.png",
+    "flavor": "玉ねぎがベースのスープ。とろーんと伸びる金色のチーズに、上の面はサクサクで下の面はジュワーッと柔らかいパン。玉葱のコクに薄めの塩味がアクセントとなり、少しいただくだけで全身がぽっかぽかになる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4182?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "フォンテーヌ風オニオンスープ",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/27/75248538/2134d7b26ad2d1185c2098aef4ed143e_2987842429527000470.png",
+    "flavor": "玉ねぎがベースのスープ。玉葱をキツネ色になるまで炒めた後、出し汁を入れて煮込む。スープボウルに移してスライスしたパンを載せ、チーズをまぶして焼いたら出来上がり。熟練のシェフは皆、玉葱を切る時に涙が出ないコツを掴んでいる——玉葱を切る作業は、弟子に任せればいいのだ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4193?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなフラワーベリーキャンディ",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/12/07d8786622a6e87e6ed86c3e1d1b090d_1066915448477107108.png",
+    "flavor": "ナド・クライのキャンディ。キラキラと輝くキャンディが舌に乗った瞬間、フルーティーで甘酸っぱい香りとともに、爽やかな甘さが口いっぱいに広がる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/9163?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "フラワーベリーキャンディ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/12/ed5de499e01605041d1fa9f966dc92d5_8128036330077588145.png",
+    "flavor": "ナド・クライのキャンディ。ナド・クライの草花や果実から作られた、カラフルなキャンディ。広く寒いこの地では、ささやかな甘さが心地いい。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/9162?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなフリカッセ・ドゥ・プーレ",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/07/26/75248538/f4ee1b9f189ec011f5672d4256ea83ab_4600390202522817828.png",
+    "flavor": "誰もが知るフォンテーヌの肉料理。クリームとチキンがロマンチックなダンスを踊り、たちまち濃厚な香りを広げて、食べた人を心地よくさせる。噂によると、この料理はフォンテーヌの食卓の常連らしい…こんなに美味しいなら、確かに一生食べても飽きないだろう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6283?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "フリカッセ・ドゥ・プーレ",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/07/26/75248538/e7c98e8da16c38d3e2f9b481b8e5707a_4170492795243380986.png",
+    "flavor": "誰もが知るフォンテーヌの肉料理。まず、肉の表面を油でカリカリになるまで焼いてから、玉ねぎと他の具材を炒める。そして、発酵したフルーツジュースを加えて一緒に煮込む。スープが濃くなったら、クリームを加えるのを忘れてはならない。出来上がった肉にクリームがまんべんなく絡み、フォンテーヌ人たちが最も慣れ親しんだ温かい味となる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6282?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなフルーツネクター",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/06/16/b36e79e281c916a59db1e22906afd8a1_7918070375813084496.png",
+    "flavor": "沢山の果汁を混ぜたドリンク。一口飲めば、まるで陽射しを浴びたフルーツバスケットに飛び込んだかのように、爽やかな香りが鼻をくすぐる。飲むたびに、完璧に溶け合ったフルーツの風味を感じさせてくれるこのドリンクは、熱波が襲ってきた時に飲めば、魂の救済になると言っても過言ではない！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7819?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "フルーツネクター",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/06/16/8c93c3c9493b579e24edd73b5edb5aea_2386706363287281045.png",
+    "flavor": "沢山の果汁を混ぜたドリンク。決められた割合で投入された色んなフルーツの味が溶け合って、絶妙な甘酸っぱさを醸し出している。氷を入れて飲むとさらに美味しい。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7818?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなブレイズ・ミートシチュー",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/962f57b742e145913a8c84c6a726325b_2665251798791541755.png",
+    "flavor": "辛い煮込み料理。色んな香料が肉の濃厚な香りを際立たせ、適度な辛さが口の中を覚醒させる。じゅわーっと溢れ出す肉汁とともに、幸福感が沸き上がる。最後の一滴まで飲み干したいっ！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6740?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ブレイズ・ミートシチュー",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/03/75248538/0f94c772d18b5c5e89f4d7340d1d3378_7867898928005002958.png",
+    "flavor": "辛い煮込み料理。どこにでもある獣肉に香辛料をたっぷり加え、肉がほろほろに崩れるまでじっくり煮込んだもの。鍋の蓋を開けると、辛そうな熱気が立ち込める。お祝いメニューに悩んだ時は、これを選べば間違いなし！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6739?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなプクプクアイスクリーム",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/07/26/75248538/5640ebd6b6329b16890b13d6c1361b32_6796190113647939097.png",
+    "flavor": "水色のアイスクリーム。カップにあるキュートなプクプク獣の模様がいいアクセントとなっている。ミルクの香りが織りなすまろやかな味わいが、塩気と交じり合う。食べるときはまるで海流を漂うかのような、新たな冒険に出会える。このような美味しい冒険は、いつまでも終わらないことを願いたい！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6287?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "プクプクアイスクリーム",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/07/26/75248538/ae9ee2f3f9afcc8cb22ec5d1daf7e418_308971203544489690.png",
+    "flavor": "水色のアイスクリーム。真夏に暑さをしのぐアイスクリームを食べるのは最高の楽しみである。涼しく爽やかな口当たりは、まるで海に飛び込んだかのように雑念を消し去り、心に爽快感だけを残す。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6286?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなプクプクシュークリーム",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/11/10/75248538/23d950dec1143e784ed6d560ac7faca3_3838263578070212118.png",
+    "flavor": "クリームを挟んだデザート。一口食べると病みつきになり、思わず残りを一気に平らげてしまう。口元に付いたクリームでさえ、心を幸せな気持ちで満たしてくれる。食後のデザートがいつもこれだったら、この冒険生活はどれほど素晴らしいものになるだろう！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4590?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "プクプクシュークリーム",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/11/09/75248538/13e91906ab1188f1ec1355140ee3647a_2648147392728930604.png",
+    "flavor": "クリームを挟んだデザート。外側のふわふわな生地がたっぷりのクリームを包み込み、まるでプクプク獣のお腹のようにぽっちゃりとして愛らしい。濃厚で柔らかいクリームはみんなの心をつかむ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4586?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなベッシーチキン",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/09/11/75248538/c4481cd74b31604d19d62ebef022163e_5290238724400395562.png",
+    "flavor": "フォンテーヌの有名な伝統料理。旨味たっぷりの汁が肉の中にぎゅっと閉じ込められ、豊かな香りが魅力のこの料理は、グルメたちの最愛の一品。あっという間に一皿を平らげた後も、その僅かに残る余韻を楽しもうと思わず唇を舐めてしまう。ほっぺが落ちる程美味しいこの料理は、フォンテーヌのグルメ界の輝く宝石と言っていいだろう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4192?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ベッシーチキン",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/09/11/75248538/38b043c08d05f5a887cefb89641954a2_6575074434294954737.png",
+    "flavor": "フォンテーヌの有名な伝統料理。「ベッシー」はフォンテーヌで「膀胱」を意味する。その名の通り、漬け込んで下味をつけた若鶏をイノシシの膀胱に詰めて密封して出し汁を加えたら、怒ったフライムのようにパンパンになるまで煮込む。通常は、中身の鶏肉だけを食べる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4190?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなベリーとお肉のソテー",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/e082b9fa2a467d8b016239caa67a9787_4062309440553884806.png",
+    "flavor": "マッシュポテトを添えたお肉のソテー。柔らかいお肉の旨味を、塩が引き立てている。ベリーの自然な甘みと合わされば、まるで舌の上でピクニックをしているかのよう。楽しく、心癒される一品だ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8675?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ベリーとお肉のソテー",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/740a40d3e352382e17c048f491cec6b6_277628600534177050.png",
+    "flavor": "マッシュポテトを添えたお肉のソテー。細切りにした肉を炒めてから煮込み、火が通ったらマッシュポテトの上に乗せる。潰したベリーと一緒に食べれば、栄養バランスも満腹感も抜群だ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8674?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなホワイトベリークッコ",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/10/20/1f2c829afc111f97ae6a905ad6676e74_5372966587206357159.png",
+    "flavor": "辺境でよく見かける甘いパイ。ずっしりした生地はほのかな穀物の香りで、二種のベリーの甘酸っぱさを引き立てている。重厚で元気の出る味わい。ナド・クライの人々の心の慰めとなっているのも頷ける。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8958?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ホワイトベリークッコ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/10/20/895a643aa22ca597fc6259bc312a867a_1751886797392301726.png",
+    "flavor": "辺境でよく見かける甘いパイ。もとはホワイトベリーだけを使って作られていたことから、この名が付いた。後にソマルの実が加えられるようになり、二種のベリーが互いを引き立て合うことで、より豊かな味わいとなったが、今も当初の名前で呼ぶ習慣は消えていない。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8957?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなホワイトベリークルムカケ",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/2f1caa7dbb1dc1276c1a42dd0c768065_8050460791146274896.png",
+    "flavor": "ナド・クライの定番スイーツ。サクサクの表面と、中のなめらかで甘いクリームという対照的な食感が、口の中で絶妙なハーモニーを奏でる。余韻を楽しむ暇も惜しんで、お皿に手を伸ばしてしまう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8653?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ホワイトベリークルムカケ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/849347dbf48f158303c35f04fe222fbb_7934970591131745995.png",
+    "flavor": "ナド・クライの定番スイーツ。鉄板の上で焼いた生地を素早く巻いて、中をクリームで満たし、フルーツを盛り付ける。そのサクサクとした食感と、漂う甘い卵の香りから、とても子供に人気がある。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8652?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなボルシチ",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/ef8c990d80c248272d3bd72427ed3fca_2264385241507854913.png",
+    "flavor": "真っ赤なスープ。熱々のスープが喉を通った瞬間から、温もりが食道を伝って体内を駆け巡り、まるで誰かが胸の奥に炎を灯したかのように、その熱が静かに広がり、最後には耳の先まで温まる。吹雪の道を急ぐ時、この一杯のスープはコートをもう一枚羽織るよりも、はるかに頼りになる！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11290?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ボルシチ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/8cd7b101e238f5220a69e2969b04ee89_3089602805092876265.png",
+    "flavor": "真っ赤なスープ。先にベースのスープを煮出し、数回に分けて各種食材を入れる。味が互いに溶け合うまでじっくりと煮込み、食卓に出す前にサワークリームをひとさじ添えることが多い。飲むと、身体の中に穏やかな温もりが長く続き、屋外の厳しい寒さもしのげる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11289?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなポテトボート",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/01/26/194600931/ad584297947ddc7f504fa006d96087f4_7199494019389018772.png",
+    "flavor": "焼き上げたお菓子。砂金の川のように流れ出す魅力的なチーズが香りを凝縮し、美味しいルッカデヴァータダケと繊細で柔らかいジャガイモを運んでくれる。口に入れれば、まるで船に乗って、川をのんびり漂っているかのような気分に。この美食の旅が少しでも長く続きますように…",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3376?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "美味しそうなポム・ブラック・プティング",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/07/75248538/502c89cfe9957771120dd3531fd17972_1860185456680139444.png",
+    "flavor": "フォンテーヌの伝統料理。ブラッドソーセージの脂っこさを、甘く香ばしいリンゴが絶妙に中和しており、辺りにはこんがり焼けた香ばしい匂いが漂う。思わず目を輝かせて、感嘆の声を上げてしまった。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4445?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ポム・ブラック・プティング",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/07/75248538/72cc51db35a028339bc73852a7be12f4_8151566150274582277.png",
+    "flavor": "フォンテーヌの伝統料理。リンゴのスライスとブラッドソーセージをそれぞれ焼いてから盛り付け、ソースを添えて楽しむ。この料理名から、甘いデザートだと勘違いする外国人観光客は少なくない。「ブラック·プティング」とはブラッドソーセージのことである。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4444?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなポワソンシーフードスープ",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/a31e32c096840f5bf33b731b8f32abe2_2855899818535844605.png",
+    "flavor": "水産物で作ったスープ。お日様の光を浴びて金色に輝くさざ波のような濃厚なスープは、海の豊かな香りとともに口の中に流れ込む。たっぷり入った様々な海鮮の具は、代々受け継がれる名画の色合いのように、相互に入り混じりながらも調和がとれている。あっという間に飲み干した後は、スープの1滴たりとも残すまいとパンにつけて食べずにはいられない。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4197?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ポワソンシーフードスープ",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/26/75248538/2ec0dc2e19fa33493e6b201047c784d6_6525607173110991087.png",
+    "flavor": "水産物で作ったスープ。発祥地は漁村のポワソンで、最初は漁民たちが売れ残った魚を適当に鍋に入れて煮込んだだけのものだったが、新鮮な旨味が際立つということで、フォンテーヌの人気料理となっていった。今では水産物なら何でも入れてオーケーな料理になっている。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4195?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなポワソンチャンティー・パイ",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/09bb8b6ede6361865be69a9a36d746a3_974498206753510462.png",
+    "flavor": "魚がベースのミートパイ。火の踊りの中で、魚の脂がじわっとパイに染み込み、サクッと膨らんだ皮に焼き色が付きはじめる。出来立てのパイを待ちかねてフーフー吹きながら一口かじると、お魚たちが舌先で讃美歌を歌い始めたかのようだ。伸びやかに響くその歌声はとてもロマンチックだ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4168?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ポワソンチャンティー・パイ",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/28/75248538/dff297e145b6e35cc8c10b1905c9ded5_2184228232521827139.png",
+    "flavor": "魚がベースのミートパイ。具を混ぜ合わせたら、生地で包んでパイの形に整える。一番大事なステップは、魚の頭をちゃんと良いポジションに調整してから焼くこと。焼き上がったパイから突き出す魚の頭は揃って上を向いていて、まるで呪文を唱えているかのよう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4176?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなポンコロ・ワッカリング",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2023/12/27/75248538/c3d1586b11e2716406a7036e9c55499d_5270870379396228840.png",
+    "flavor": "金色に輝く揚げ物で一種の軽食。出来たての香ばしい香りが漂うと、誰もがすぐに食欲をそそられる。左手で「ワッカリング」を持ち、右手で「ポンコロ」をつまむ。軽妙なサクサク音と共に、口いっぱいに旨味が広がる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4816?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ポンコロ・ワッカリング",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2023/12/25/75248538/3d5700ea79283be84a1bc1d3161a8309_8299260576258222554.png",
+    "flavor": "金色に輝く揚げ物で一種の軽食。鶏ひき肉をドーナツ状にし、輪切りにした玉ねぎと合わせて「リング」を作る。魚のすり身とマッシュポテトを丸めて「コロコロ」とした形にする。最後に揚げ物用の鍋に入れると、ジュワジュワという音と共に「ポンコロ・ワッカリング」が誕生する。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4815?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなポートフィッシュバーガー",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/07/c3e8bb38461133917e89f421f6a0837e_3155595721850938215.png",
+    "flavor": "魚肉を挟んだハンバーガー。しっかりとしたバンズ、柔らかな魚の切り身、シャキシャキとした具材が織りなす食感のグラデーションに、思わず大口を開けて平らげてしまいたくなる。この本場の味を毎日楽しむために、一家そろってドーンマンポートへ移住した人がいるという噂すらあるが、あながち大袈裟な話でもなさそうだ…",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/10466?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ポートフィッシュバーガー",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/03/7b73a9edac3c0a7d49d3e74e0e29622b_3972861528706273470.png",
+    "flavor": "魚肉を挟んだハンバーガー。焼き立てのバンズを切り開き、新鮮な葉菜、漬け込んだ魚の切り身、スライスした玉ねぎを順に乗せ、最後にソースをかける。塩味の中に酸味も感じられ、食欲をそそる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/10465?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなポート風トリップ",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/08/75248538/641f92beb2516083c521625ad863bbad_8070765725830688129.png",
+    "flavor": "内臓を主な材料とした料理。大きくてホロホロのハチノスは、フルーティーな香りを放っている。意表を突く斬新さはないが、芳醇な伝統の風味に満ちる。食べ始めたら、もうフォークが止まらない！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4439?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ポート風トリップ",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/08/75248538/9f0c62081b175139f2a86957ffa90e0b_2856228993748600878.png",
+    "flavor": "内臓を主な材料とした料理。食材を切り、鍋に入れて、生地で鍋の口を封じてから焼き上げる。とある小さな港町発祥の料理。その港町の物語は上昇した海水により失われてしまったが、この料理の美味しさは今でもフォンテーヌに伝わっている。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4438?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなミステリードリンク",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/12/08/169033420/f24222217c58301175230befcc6f981f_367167815705332758.png",
+    "flavor": "グレインの実で作ったドリンク。鮮やかな色をした液体が静かにグラスの中に浮かんでいる姿は、まるできらびやかなグラデーションを見せる宝石のよう。ほのかな香りと甘さが、古の部族の神秘を覗き見るような余韻に誘う。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7179?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ミステリードリンク",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/11/23/75248538/d899f00031473cfea63e0194c3426a7c_1892868874136792959.png",
+    "flavor": "グレインの実で作ったドリンク。謎煙の主のとあるシャーマンが発明したもので、当初は病気の治療を目的として作られた。時とともに、材料が足されたり減らされたりして姿を変え、今では宴でよく見かける定番ドリンクとなった。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7178?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなミニドゥボールケーキ・改良版",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/05/07/6a5f6c6e458f76588181cef90dc6d81d_4443263818539574232.png",
+    "flavor": "ドゥボールケーキを改良して作った小さなケーキ。ティータイムの美しい演奏が流れる中、なめらかなソースは手から滑り落ちるシルクのように舌を撫で、人々を虜にする…今夜の夢にも、この小さなケーキは出てくるだろう…",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7644?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ミニドゥボールケーキ・改良版",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/05/07/9ecf1c80719458606d3edfa0341eeb37_2626311966454762548.png",
+    "flavor": "ドゥボールケーキを改良して作った小さなケーキ。毎日、限定16個しか販売されないドゥボールケーキよりも、共に体験した不思議な冒険のほうが貴重で、覚えておくべき価値がある。もしかしたら、エスコフィエもこのレシピを書き記す時、同じようなことを考えていたのかもしれない…",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7643?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなミントバブルガム",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/05/21/58e535a62c2c6040f5693d217cf063f8_3060446050919042078.png",
+    "flavor": "弾力のある柔らかいお菓子。爽やかな味わいが滑り台で急降下するように喉を通り、心地よい爽快感をもたらす。さらに面白いことに、軽く息を吹き込むだけで、透き通った風船を膨らませることができるのだ。暇つぶしにはうってつけだろう！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/10792?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ミントバブルガム",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/05/21/77de6f34c8c9482780e85872acfac20a_2711276864063281386.png",
+    "flavor": "弾力のある柔らかいお菓子。二種類の異なる味が融合しており、少しのコツでカッコよく大きな風船を膨らませることができる。だが、あまり大きすぎる風船を作らないよう注意が必要だ。もし割ってしまったら、顔中がベタベタになるのは避けられない！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/10791?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなミントフルーツティー",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/04/04/171031298/720f900fa5474c7542ad28c724143568_1261432968770895064.png",
+    "flavor": "さっぱりした爽やかなドリンク。お茶の甘くて濃厚な風味が爽やかな花の香りと融合し、同時に果物の甘さと絡み合う。それが喉を通れば、まるで芳しい花が咲き誇ったかのよう。あれ、なんでまたコップに氷しか残ってないんだろう？",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3691?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ミントフルーツティー",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/04/04/171031298/8f4c24bb9c6a93b6289cf8d2696fbaf9_3225707042218333383.png",
+    "flavor": "さっぱりした爽やかなドリンク。お茶のいい香りとフルーツの甘酸っぱい味が融合し、一瞬にして舌を満足させる。気づけば、もう一杯飲み干してしまっている。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3689?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなミートソースラザニア",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/9ace902ff51ce7bc990ed82a409ac8f2_7754634416148769966.png",
+    "flavor": "焼き上げたパスタ料理。鍋と火の歌の中で精練されたミートソースが、ラザニア用パスタとチーズで築き上げられた王座で王冠をその手に。口に入れた瞬間、言葉では言い表せない程の美味しさに脳が占領され、今日を「ミートソースラザニアの日」と定めたくなる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4177?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ミートソースラザニア",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/26/75248538/6096e83fc343235a5ea3969fceb503f3_4402698512023025076.png",
+    "flavor": "焼き上げたパスタ料理。ラザニア用パスタにミートソース、チーズ、ホワイトソースを乗せ、その上にさらにパスタを重ねる。この手順を何度か繰り返した後、チーズが膨らんでこんがりと焼き色が付くまで焼く。美味しさの秘密は、丁寧に煮込んだミートソースにある。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4178?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなミートライ麦パン",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/06/25/1b8cb1c35a78fd8c174a984488f3132a_520947177574950656.png",
+    "flavor": "魚肉入りのパン。こんがりと焼きあがった硬めのパンを両手でちぎると、ベーコンの濃厚な香りに続き、魚肉の爽やかな香りが広がる。そうして肉汁の染み込んだパンの香ばしさは極上だ。一口食べると、冷えた身体もほかほかと温まるだろう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/10998?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ミートライ麦パン",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/06/25/10ddd8e06627c2c99148e40a0419f460_4249192885444981171.png",
+    "flavor": "魚肉入りのパン。頭と骨を取り除いた魚肉をベーコンで包み、それをさらにライ麦の生地で包んで焼き上げたもの。魚肉のジューシーさを保つためには、パン生地の厚さが肝心である。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/10997?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなミートラバーフェスタ",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/06/16/d23fc5e12c6c01311fd8579aaac0d9df_7106300593959223487.png",
+    "flavor": "肉料理とコーヒーのセット。特製のソースは、まるで風元素のように肉の濃厚な香りを拡散させ、プリッとしたエビが舌の上で踊り出す。そして溢れ出る肉汁は、何度でも心を満たしてくれる…たとえお腹いっぱいになっても、このミートラバーフェスタを終わらせるわけにはいかない！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7816?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ミートラバーフェスタ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/06/16/a1c010d092464764baa4344730e57917_7197001378273195650.png",
+    "flavor": "肉料理とコーヒーのセット。カリッと揚げられた鶏肉のステーキに、野菜とむきエビが添えられている。陸と河からやってきたそれぞれの風味を大胆に組み合わせた一品。美味しい食べ物とは、未知の冒険のように無限の可能性を持っているものなのだ…思わず感嘆してしまう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7815?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなメドヴィク",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/df7dcdd655ebe541380dd86045b0f506_8665278685178109161.png",
+    "flavor": "蜂蜜を使ったケーキ。琥珀色のハニー生地と乳白色のクリームが交互に重なり合っている。一層、また一層とぴったり重なり合う姿はまるで年代記のようで、どのページにも同じように素晴らしく、人々を魅了する物語が綴られている。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11299?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "メドヴィク",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/55c736d0bad552c7a391e92d5d0ad08c_8697206233375365761.png",
+    "flavor": "蜂蜜を使ったケーキ。蜂蜜を加えた生地を薄く伸ばして焼き上げ、次にサワークリームのアイシングを層ごとに塗って重ねる。最後に細かく砕いた生地を散らし、蜂蜜シロップをかける。きれいな仕上がりにするためには、どの工程も決して手を抜くことはできない。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11298?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなモツのコリコリ炒め",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/10/75248538/f2c4d90f4742b5e2524765672aef9a08_2898686255360552095.png",
+    "flavor": "璃月の名物料理の一つ。紅と白の二輪の肉の花が、舌の先で咲いているかのようだ。柔らかくて歯ごたえが良く、塩辛い風味がよく染み込んでいて、まさに絶品と言える。ペロリと一皿平らげて、美味なりと連呼することだろう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4972?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "モツのコリコリ炒め",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/09/75248538/8a1a425f741edb05b1fdb43f0d9726e7_4203585661634514338.png",
+    "flavor": "璃月の名物料理の一つ。油を強火で熱し、鍋を大きく振り回す。火加減のコントロールがとても試され、少しでも足りなければやや生焼けとなり、やりすぎるとへたってコリコリではなくなる。璃月の熟練料理人が腕前を自慢する時によく選ばれる一品。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4971?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなモルス",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/09/18/9e9d3e961fa8671c6b357aac44fb27be_5826270557229857495.png",
+    "flavor": "深紅色の果実酒。まだ口元に近づけてもいないのに、甘酸っぱいベリーの香りがすでに鼻に忍び込んでくる。口当たりは清冽でありながら淡白ではなく、ハチミツの甘さが絶妙にベリーのほのかな酸味を包み込み、一口で誰の味蕾をも虜にしてしまう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11755?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "モルス",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/09/18/690c095d6799c9b009787435b7e495ac_4571010591998694860.png",
+    "flavor": "深紅色の果実酒。野原で摘んだベリーを弱火でじっくり煮込み、潰して果汁を濾した後、ハチミツと少量の砂糖を加え、冷ませば出来上がり。甘酸っぱくて美味しく、スネージナヤの若い女性たちに大人気。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11754?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなラタトゥイユ・タッセス",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/4559d19bea68b3fad1c6b1c8831bc09c_4004415741016773097.png",
+    "flavor": "色んな野菜を入れて作ったごった煮。噂によれば、かつてフォンテーヌで最も厳しいと言われる美食家が、この素朴な一品を食べた後、自身の子供時代を思い出し、熱い涙を流したという。この物語には誇張された部分があるかもしれないが、目の前のこの料理は正真正銘の美食と言えよう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4186?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ラタトゥイユ・タッセス",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/28/75248538/ee9b7e6b2bbade3924b575e37385b625_5683277963675773820.png",
+    "flavor": "色んな野菜を入れて作ったごった煮。フォンテーヌの農民たちが野菜の豊作を祝って気まぐれに作る。明確な食材の配分や決まった料理法はなく、焼いても炒めても一番素朴な美味しさを届けてくれる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4184?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなルーレットカクテル",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/98f490975555a33149dc00a48d7219fa_7234858896521930727.png",
+    "flavor": "カラフルなドリンク。花や果実の甘さと爽やかさが完全に調和している。一杯だけでは満足できず、針を回す前に心の中でつい、空のカップに止まりませんようにと願ってしまう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8678?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ルーレットカクテル",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/49c7e48d043e2d7ab9a097dd2e9ac1fb_1725664259515710598.png",
+    "flavor": "カラフルなドリンク。テーブルゲームに使われる楽しい飲み物。針が指し示したドリンクを飲むというルールだ。ドリンクのレシピはデミアンが改良したもので、「フラッグシップ」の通常のメニューとは異なり、すべて甘く飲みやすいノンアルコール飲料となっている。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8677?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなロヒケイット",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/10/20/3fcf8ff44df85fe539271156829e2096_7114478505544385471.png",
+    "flavor": "極寒地帯では定番の濃厚スープ。絹のように滑らかなスープが具材を均等に包み込み、ひと口飲めば、体の内側に真っ赤な太陽が昇るかのように、温かな心地よさが広がっていく。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8961?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ロヒケイット",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/10/20/c3825e47f6b25bbda96a765a8c6555a8_2154766966111900363.png",
+    "flavor": "極寒地帯では定番の濃厚スープ。鮭の身を切り分け、新鮮な野菜とともに煮込み、仕上げにクリームや調味料を加えれば、なめらかな口当たりの温かなスープが完成だ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8960?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなローズシュリカンド",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/01/27/194600931/125693e093a85f84deb8a5271d84667f_5090880914516806554.png",
+    "flavor": "発酵乳で作られたデザート。密度ある凝乳（カード）と新鮮な花びら、香ばしいナッツの三者が甘く芳醇な味わいを醸し出す。滑らかなミルクの香りが喉を駆け抜け、あの頃咲き誇った花の馨りがゆったりと心に流れる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3088?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ローズシュリカンド",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/01/27/194600931/93b8a70d7bdb9714f50edaa4942d3bce_6056621874605759456.png",
+    "flavor": "発酵乳で作られたデザート。牛乳を発酵させた後、ろ過してヨーグルトにする。そこに砂糖を加えて均等に混ぜ、乾燥させたローズと砕いたナッツを飾る。当初、この食べ方は冒険者と旅商人の間でしか流行らなかったが、今ではスメール全体に広がっており、朝ごはんにも、午後のデザートとしても、その姿が見られる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3089?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうなワンダーボックス",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/27/75248538/1c62dd398e73d6f6ace4d7e98ad2b959_5005506481374562599.png",
+    "flavor": "仲間たちの考えたレシピを元に作られたお菓子の詰め合わせ。みんなの気持ちがたっぷり込められている。驚くほど細かい技によって仕上げられたお菓子からは真心が伝わってくる。食べるのがもったいぐらいだ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6749?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "ワンダーボックス",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/27/75248538/b950d4a0a1c62032d0baa7f49ca51172_4454834575614067476.png",
+    "flavor": "仲間たちの考えたレシピを元に作られたお菓子の詰め合わせ。みんなの気持ちがたっぷり込められた、可愛くて繊細なお菓子が箱の中に丁寧に詰められている。みんなの気持ちはどんな味なんだろう？",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6748?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな仔鳩の茶葉燻製",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/10/75248538/940904b2eb34d0233704f84b2faa4b02_2031266020904401127.png",
+    "flavor": "人々に愛される料理。薄い皮はパリッとしており、まるで褐色を帯びた半透明の紙のようである。引き締まった鳩肉とコクのある肉汁は、客の食欲を満足させるばかりか、その心までをも鷲掴みにする。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4987?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "仔鳩の茶葉燻製",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/09/75248538/be62c89618e20acd9257dbc2f9da3bea_233434259683936040.png",
+    "flavor": "人々に愛される料理。お茶とタレに仔鳩を一晩漬け込んだ後、乾かして油で揚げる。すると、鳩肉からはお茶の香ばしさが溢れ出てくる。この作り方は長年にわたり受け継がれてきており、宴会の美食とされている。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4986?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな仙果スムージー",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/31/75248538/e028880153e5190b845b80647cacf9b9_2503440603525189338.png",
+    "flavor": "シンプルな色合いのドリンク。ほんのわずかにフルーツの香りを帯びた爽やかなかき氷を口に入れると、思わずこんな想像をしてみる——慶雲頂の仙気をまとった雲も、こんなふわふわで不思議な味がするんじゃないだろうか？",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4243?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "仙果スムージー",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/31/75248538/9e0d91cc6a5fa73b7076e2e53ad3e8dd_5746331588405553895.png",
+    "flavor": "シンプルな色合いのドリンク。フルーツ味のフローズンヨーグルトを、青空と白い雲の形に盛りつけた一品で、下層にはカットフルーツとゼリーが分厚く敷かれている。爽やかな味はまさに夏にピッタリ！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4244?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな仙茶酥",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/09/22/41244b33d55229c5ebb2a0334e09fdbf_1316100611234289624.png",
+    "flavor": "宵観餅を真似て作られた新しいお菓子。仙茶のほのかな苦みが舌の根元からゆっくりと広がり、奥深くに沈むどっしりとした甘みが感じられ、最後はほのかに木の香りを思わせる静かな余韻に収束していく。まるで遠くから漂ってくる茶葉を炒る香りが感じられるようだ。さすが二人のシェフが生み出したレシピ！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11752?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "仙茶酥",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/09/22/64b48d0a25cff64711ec2a04fc9fa34b_7220548054063673286.png",
+    "flavor": "宵観餅を真似て作られた新しいお菓子。フォンテーヌの折り畳んで伸ばすパイ生地の技法で形を作り、中の餡には沈玉仙茶を焙煎して粉に挽いたエキスを使用している。表面に模様を刻み、卵黄液を塗って黄金色になるまで焼き上げる。形はフォンテーヌに由来し、魂は璃月に帰す…二つの国が一体となった逸品。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11751?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな八宝福禄鴨",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/10/75248538/03a277e51d5dca285e0514bfaf5bdb73_2146378108869630989.png",
+    "flavor": "真の力量が試される料理。丸々と太った福禄鴨が鍋から出ると、食欲を抑えきれなくなる。最後に濃厚な餡をかけ、さらに赤くつや出しをする。こうして、色・香り・味が集まって一体となる。一口食べれば忘れられないこと違いなし。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4969?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "八宝福禄鴨",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/09/75248538/c82b76bbf1c62613a1ea3c75274323a4_884176601736945822.png",
+    "flavor": "真の力量が試される料理。骨を取った仔鴨に、肉や野菜を合わせた八種の具材を入れ、それを八宝と呼ぶ。そして、ひょうたんの形に整えて福禄吉祥の意味を表す。素材への理解、包丁さばき、絶妙な火加減、どれも欠けてはならない。そのため、あらゆる宴会の席において主役として堂々と登場するのに相応しい一品。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4968?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな千霊ムース",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2023/12/27/75248538/b9b41726668159a6d9c155d86392227d_220899453088873073.png",
+    "flavor": "青く輝く千霊祭のデザート。それはキラキラと透き通っており、まるで輝く水面のよう。形は上品で趣があり、枝から摘んだばかりの花を思わせる。口当たりが軽やかで、雪溶けのような喉越しを味わえる。千霊祭で最も幸せな点を挙げるなら、これほど美味しいものを食べられることであろう！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4824?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "千霊ムース",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2023/12/25/75248538/4cd8fdaff7a2e8b5cc460c3fe503d90a_5200638768087970009.png",
+    "flavor": "青く輝く千霊祭のデザート。湖光の鈴蘭のつぼみの形を参考にして作られたムース。千霊祭の風習がお菓子をねだるものに変わってから、一転して最も人気のあるフォンテーヌのお祭りグルメになった。「トライアル・オア・トリート（お菓子をくれなきゃ裁判するぞ）！」が聞こえたら、みんなに分けてあげるのを忘れずに！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4823?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな古華風・魚と羊肉の煮込み",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/10/75248538/652b061e199406b254fd259faba441d4_5881193768140104280.png",
+    "flavor": "手記に載っていた古い料理。乳白色のスープが喉を通ると、あまりに美味しすぎて、胃が二つないのを惜しいと思ってしまう。冬にこんな鍋を食べたら、次の春は物足りなく感じてしまうのではないだろうか。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4990?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "古華風・魚と羊肉の煮込み",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/09/75248538/b8c5bb2cd900569c41dc9e7e0285d294_8218232763740397586.png",
+    "flavor": "手記に載っていた古い料理。鮮魚と羊肉を鍋で一緒に煮込む。柔らかな「魚」と旨味の詰まった「羊」が合わされば、まさに「鮮」らかな一品となるだろう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4989?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな大肉団子の醤油煮",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/10/75248538/d2b2ee543f7d6df61ee9813eba8337ea_8014396247676352735.png",
+    "flavor": "伝統的な璃月の名物料理。青々とした刻みネギと赤い肉団子がお互いを引き立て合っている。繊細かつ卓越した包丁さばきによって、口に入れるとすぐにとろけ、脂がのっているのにしつこくない。一口食べれば、思わず絶賛の声が漏れる。すべて平らげれば、きっと幸運に恵まれるだろう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4975?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "大肉団子の醤油煮",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/09/75248538/26c735416cb8ed1a540ccebbddd5d45c_9011499387234385245.png",
+    "flavor": "伝統的な璃月の名物料理。適度に脂がのった肉にシャキシャキとしたタケノコを刻んで合わせ、手でこねて丸く成形してから、揚げて煮込む。多くの人々に好まれており、家庭料理としても宴会料理としても振る舞われる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4974?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな宮廷焼き魚",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/09/18/2be0e5a425ef86f34e619969da9b82e0_3950941491007617752.png",
+    "flavor": "丸ごと一匹の魚で作った料理。幾層にも重なるサクサクの黄金色の皮の下、魚肉は舌の上でとろけるほど柔らかく、濃厚なクリームソースが肉汁とともに口の中に広がる。もし晩餐会に出されれば、最も寡黙なスネージナヤの貴族でさえ、思わず絶賛するだろう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11749?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "宮廷焼き魚",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/09/18/6c36325488101b5c09b1353fdd2e920b_456702193612369590.png",
+    "flavor": "丸ごと一匹の魚で作った料理。大きい魚を漬け込んでから焼き上げ、付け合わせで彩りを添える。レシピはスネージナヤパレスに由来すると伝えられ、今ではスネージナヤの宴席に欠かせない、もてなしの重要な一品となっている。工程は複雑かつ手が込んでおり、完成品には酷寒の地ならではのまろやかさと荘厳さが漂う。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11748?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな山と海と空",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/12/08/169033420/065cd43c16073d1c7c4fa21686364065_7716443743721048552.png",
+    "flavor": "肉と野菜の盛り合わせ。香料の風味がたっぷり浸み込んだ分厚い肉塊と、歯ごたえのある野菜や果物が舌の上で踊り出す。味覚も胃袋も大感動。ファンが大勢いるのも納得の一品だ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7170?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "山と海と空",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/11/23/75248538/1bd28cf75ccba467a3cbf0f29d95b447_1019330997725798329.png",
+    "flavor": "肉と野菜の盛り合わせ。陸海空で捕れた食材を焼いて、盛り付けたもの。どんな人もこの料理の中には好みの食材を見つけられるため、ナタでは、重要な宴に欠かせない料理である。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7169?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな心尽くし",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/27/75248538/5d43adb7c773adc68d3cc364f6b56073_6680788390849624448.png",
+    "flavor": "豊富な食材を用いた主食。黄金色の卵液がご飯の一粒一粒に錦の衣を羽織らせ、ハムの芳醇な薫りが、強い火力によってその中に見事に沁み込んでいる。このように心のこもった料理を味わえば、遠路はるばる訪れた親族や友人の誰もが「わが家に帰ったような気分」になるだろう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4966?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "心尽くし",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/27/75248538/44ced277dee7bd10d87eb4cde210998e_4107176382754184143.png",
+    "flavor": "豊富な食材を用いた主食。ハムや鳥の卵などの食材を米と一緒に炒めたもの。入れる食材は自由度が高く、アレンジが多岐にわたるため、璃月のほとんどの家庭で作られている。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4965?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな晶螺マドレーヌ",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/02b8a382eed2ae9b65ec7500f80df842_4003856994817542145.png",
+    "flavor": "可愛い形をしたデザート。フォンテーヌにはある言い伝えがある——「もし世の中に晶螺マドレーヌが嫌いな人がいるとすれば、それはきっと晶螺マドレーヌを食べたことがないからだろう。」ふわふわの口当たりと甘さが織りなすこのケーキを食べたら、きっと誰もが直ちにその虜となるだろう！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4207?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "晶螺マドレーヌ",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/27/75248538/808e2c9de3f04715b27f20d32b7921bd_687224317214299770.png",
+    "flavor": "可愛い形をしたデザート。噂によれば、フォンテーヌの裕福な家の料理人が、坊ちゃんをあやすために蒼晶螺の形を真似て作ったケーキだとか。話の真偽は証明しようもないが、その美味しさは紛れもない真実である。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4205?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな梅落雪間酔",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2025/01/25/75248538/639d115241f2c97de9f976da4130ff0a_701986246586931376.png",
+    "flavor": "上品な見た目の璃月料理。粉雪のようにふんわりしており、まるで本物の雪が舌先に舞い降りたかのよう。その直後、カニの濃厚で新鮮な味わいがやって来て、一瞬で口の中を満たしていく。それはまるで、静寂の銀世界に咲き誇る一輪の梅の花のように人を魅了させる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7340?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "梅落雪間酔",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/12/26/760201491c57f4376de5073664009930_8272744230991318367.png",
+    "flavor": "上品な見た目の璃月料理。蒸し上げたカニを丁寧にほぐし、カニみそとカニの身を鍋で茹で、それを再び甲羅に詰め直す。雪のように泡立てた卵白でそれに蓋をして、仕上げに彩りのハムを散らして焼き上げる。濃厚なカニとふわふわの卵白の組み合わせは、思わず拍手喝采したくなるほど絶品だ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7339?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな水郷のアスピック",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/284037ad33f8d331b280c93b4165f38d_3283554579024375539.png",
+    "flavor": "水産物で作った冷菜。肉ゼリーと魚卵が口の中でプチプチと炸裂し、驚きと喜びに満ちた味覚を楽しめる。間もなくして一皿平らげられた。周りに誰もいないし…こっそりお皿を舐めてもいいだろう、ね？",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4201?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "水郷のアスピック",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/26/75248538/938045744be10a4f550005af8240b010_4181663124769462436.png",
+    "flavor": "水産物で作った冷菜。ミンチにした魚肉をいくつかに分けて長方形の型に入れ、蒸した後、十分に冷ましてからお皿に盛りつけてテーブルへ。冷菜だが、場の雰囲気を温めてくれる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4199?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな沈玉茶",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/10/75248538/69627b7f7b5dc8c6a1f33eb96db6ef34_1382738701439611336.png",
+    "flavor": "よく見る璃月のお茶。その口当たりは淡く上品。まるでそよ風が、沈玉の谷いっぱいに広がる爽やかな香りを口の中に運び、茶山の上でさらさらと湧く水の音を耳元に届けてくれているかのようだ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4993?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "沈玉茶",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/09/75248538/8719435477b0deaa99cd55318a75fa84_1014939630525903896.png",
+    "flavor": "よく見る璃月のお茶。時に、人生とはお茶をじっくり嗜んだ後の余韻のようなものなのかもしれない。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4992?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな清心の花パイ",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2025/01/06/75248538/2212d8536b5d317e459720b3dde05758_8872468106059592272.png",
+    "flavor": "花びらで作られたお菓子。一口食べれば、口いっぱいに花々が咲き誇り、その香りが心に染みわたるような感覚になる。名残惜しく思いながら、最後の一口を食べ終えると、手にはまだほんのりと香りが残っている…",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7337?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "清心の花パイ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/12/26/f535448b8b675de35ec94b22ad394d35_7433022974522600781.png",
+    "flavor": "花びらで作られたお菓子。朝露を含む清心の花びらで作った餡を、何層も重ねた生地で包み、丁寧に焼き上げた。生地はサクサクで油のいい香りがする。できたてが一番おいしい。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7336?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな清露デュエット",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/31/75248538/66d2ae5855b182acc30945d3c1eaba5a_2532477986675292911.png",
+    "flavor": "二種のフルーツのフレーバーが楽しめるドリンク。一口飲むと、果物の香りが口の中でこだまし、白いビーチに座ってオレンジ色の朝日がゆっくりと昇る景色を眺めているかのような感覚とともに、気持ちもやる気満々になる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4246?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "清露デュエット",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/31/75248538/2428ec3620771f34d7d4e50355387f2b_6895160338431543289.png",
+    "flavor": "二種のフルーツのフレーバーが楽しめるドリンク。果実をたっぷり敷いた上に、茶殻と果汁のスムージーを注げば完成。爽やかで多層的なフルーツの香りが立つこのドリンクを拒める人はいないだろう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4247?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな温泉タイム",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/06/75248538/9ffa3de9479b5c655acdc9deea169343_2778828852598014429.png",
+    "flavor": "グレインの実で作ったピザ。長く伸びたチーズの糸がまるで金色の滝のよう。ジューシーなグレインの実の甘みと塩気のハーモニーに胃袋が踊りまくる。一皿平らげた後もしばらく余韻が残る。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6701?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "温泉タイム",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/03/75248538/afb930f27899bc17a87d7f54f05012c3_1435880734043801444.png",
+    "flavor": "グレインの実で作ったピザ。生地の上にグレインの実を平らに載せて、チーズをふんだんに載せてオーブンで焼き上げる。最後に、かわいいコホラ竜を描き上げたら完成！アツアツの一口は、温泉で過ごした贅沢なひと時を思い出させてくれる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6700?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな火山ケーキ",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/12/08/169033420/f38c31b7f81855dda30fbfb1853b682b_5924228487030998386.png",
+    "flavor": "火山の形をしたケーキ。熱々の「小さな火山」と冷たい「火山雲」が、香ばしく濃厚な「マグマ」と共に口の中に流れ込む。甘さだけでなく、心地よさに包まれる一品。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7173?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "火山ケーキ",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/11/23/75248538/b7313d6b5c46179ddfaa65a3ce12c86a_3436099390843576938.png",
+    "flavor": "火山の形をしたケーキ。材料を入れたら、とろみがつくまでかき混ぜて、型に入れて焼く。時間をしっかり測ることで、中身はとろとろのまま、表面だけ固く焼き上げることができる——まるで火山のように。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7172?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな炎岩の歌",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2025/01/06/75248538/98a73e6bb70930968157e37425531cb3_7301929948915544444.png",
+    "flavor": "ナタの伝統料理。じっくりと火を通したおかげで食材の中に旨味エキスがたっぷり閉じ込められている。料理の風味にさらなる華を添えるのは、まるで貴重なウォーベンに織り込まれた金糸のような、ほのかに漂うスモーキーな香り。一口ほおばれば、誰もが感嘆の声を上げてしまう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7334?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "炎岩の歌",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/12/26/b34f78536683f3927d9a51dc273ba67a_4592673581704732481.png",
+    "flavor": "ナタの伝統料理。大きな葉で食材を包み、あつあつに熱した石と一緒に地面に掘った穴に入れて蒸し上げるのが、最も伝統的な作り方。湯気が煙のように激しく立ち上れば、みんなで一緒に食べられるナタのごちそうの完成だ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7333?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな燻製フィッシュステーキ",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/d154529187e23b314ae5e0d349f43697_6150070642365889847.png",
+    "flavor": "大きな魚の切り身。やわらかな切り身は口に入れるとすっと溶け、塩気と旨味の中にほのかな甘みが漂う。最後に燻製の香りが口内をゆるやかにめぐり、美味の余韻に完璧な幕を下ろす。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8661?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "燻製フィッシュステーキ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/9a7d852d346dfcc9b8430da7fafbe36a_1688040562923312325.png",
+    "flavor": "大きな魚の切り身。塩漬けした切り身を木の板に固定し、燻製に仕上げる。完成品は形をしっかりと保ちながらも、非常に独特な燻製の風味を持っている。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8660?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな牛ハツの串焼き",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/10/10/75248538/eb2fc360c44927f74f2f9b4ba01853a7_2592042967576670152.png",
+    "flavor": "街角でよく見かける串焼き。炭火の上に横たわった肉から伝わってくるジュージューという音は、食欲の戦いの始まりを宣言する角笛の音のように、食べるのを待ちきれなくさせる。焼きあがったら、弾むような歯ごたえと溢れるほど濃厚な肉汁の相乗効果で、最高に爽快な食体験を提供してくれるだろう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7047?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "牛ハツの串焼き",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/10/10/75248538/9d590a9f44dd326287c687fbc9675403_6627062696073020920.png",
+    "flavor": "街角でよく見かける串焼き。漬けた牛ハツを串に刺してから木炭の火で焼くと、美味しそうな色と香りになる。さらに焼いたグレインの実とジャガイモを添えれば、ナタの軽食界で不動の人気を誇る黄金コンビの出来上がりだ！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7046?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな特製ドリンク「455」",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/06/16/74800503f2af76e26f4ed7a68eba543f_8781773721627665077.png",
+    "flavor": "近頃かなり流行っている特製ドリンク。爽やかな口当たりで、一口飲めば長い干ばつの終わりを告げる恵みの雨のように、疲れと焦燥感を吹き飛ばしてくれる。「まるで傾いていた世界が、元に戻るかのようだ！」——このドリンクを飲んで、そう語った人すらいる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7797?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "特製ドリンク「455」",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/06/16/af7bfae26d8d2cf554ca7bde6fa93270_4449762294914177220.png",
+    "flavor": "近頃かなり流行っている特製ドリンク。爽やかな香りとなめらかな口当たりが美味しく、運動で失ったエネルギーを素早くチャージできる。喉が渇いた時は、一本飲んでみるといい。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7796?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな獣肉のビリヤニ",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/11/29/86506456/4e9f475ae70b43d6763429bebfe28552_5556147725723283247.png",
+    "flavor": "肉の香ばしい匂いがするビリヤニ。パティサラの花びらは散らばるオアシスのように、ロングライスと肉でできた黄金色の王座に横たわる。香辛料の香りが米粒に均一に絡みついており、口に入れる度にさまざまな味を楽しめる。そしてまもなく皿の上が空っぽになると、最後の味を噛み締めようと、食通も唇を舐めずにはいられない。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/2951?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "美味しそうな獣肉ハリケーン",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/06/75248538/98cb2a6b6864be064993489f931746de_1688236615673620393.png",
+    "flavor": "人気の肉料理。濃厚な肉の香りが体と心に旋風を巻き起こし、肉料理への欲求を満たしてくれる。なるほど、大勢が集まる場でこの料理が必ず登場するのも頷ける。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6692?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "獣肉ハリケーン",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/02/75248538/55266d39f9d77fa29828d7d4850d5b6d_4307891458393388962.png",
+    "flavor": "人気の肉料理。薄切りの肉の上にベーコンやほかの食材を載せて巻き上げ、きつね色に焼いた後、スープに入れて煮込めば完成。切った断面に浮かび上がる、肉に包まれた餡の模様はまるで竜巻のよう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6691?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな玉紋茶葉蛋",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/10/75248538/a9ba44bab4d6f34f0249917ee5f695d3_4233610346311308129.png",
+    "flavor": "伝統的な璃月料理の一つ。茶の香りが卵の中に見事に溶け込んでいて、大きくかぶりついても、少しずつかじっても、どちらも味わい深いものがある。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4984?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "玉紋茶葉蛋",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/09/75248538/e5d8085b3a2365054b45e05afe127ede_6131643925116480104.png",
+    "flavor": "伝統的な璃月料理の一つ。その作り方は人々によく知られている。煮込む際、茶の香りが卵の殻にあるヒビから中に染み込んでいく。出来上がったものには、まるで玉石の上を走るきめ細やかなヒビのような模様が入っており、実に美しい。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4983?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな瓊玉果湯",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/04/14/171031298/60b4ce8fadb7f0cb3424834f7d0b0594_229014712260572990.png",
+    "flavor": "璃月の伝統的なデザート。透き通ったスープに浸る大きな果物は、さらさらと流れる川に漂う船のようであり、舌に踊る花と果物の香りはまるでそよ風のようだ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3782?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "瓊玉果湯",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/04/14/171031298/f6baf2db428e917a15ff032833e6d75d_2050461474881259380.png",
+    "flavor": "璃月の伝統的なデザート。沸かしたお湯に、様々な食材を入れる。しばらくすると氷砂糖を入れて、とろんと透明になるまで弱火で煮込む。長時間煮込んだおかげで、舌の上で溶けてしまうほど柔らかな食感になっており、子供からお年寄りまで食べやすい甘味に仕上がっている。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3781?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな白の雪玉花",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/45eb69d0ecd59fc7215fe95bb784e524_246459929522348051.png",
+    "flavor": "定番のレイヤードサラダ。縁に添えられた雪玉花は、まるで雪原の果てに咲いているかのよう。黄金色の卵黄は落日となって、地平線を染め上げている。目にも美しい芸術品にすっかり夢中になり、スプーンが空の皿に触れて小さな音を立てた時、ようやく我に返る——ああ、もう食べ終わっていたのか？",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11305?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "白の雪玉花",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/544ea9287ffa47e46b7b92bbb3a2031a_5558243251516609137.png",
+    "flavor": "定番のレイヤードサラダ。下ごしらえした食材を層状に重ね、各層の間に味付けしたサワークリームソースを塗る。盛り付け後は、味をしっかりとなじませるためにしばらく寝かせるのが一般的だ。出来上がった姿が、雪原に雪玉花が群れ咲く様子に似ていることから、この名が付けられた。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11304?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな知足常楽",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/27/75248538/5053defa9b0a6150fc9838c5dfc0f5ae_9167993608415249926.png",
+    "flavor": "にがりの旨味が香る豆腐料理。香ばしく炒めた豆腐には濃厚な香りの出汁が含まれており、クセになる辛さの中に何とも言えない「肉の香り」が漂う。軽く噛むだけで口の中にコクが広がり、余韻が尽きない。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4963?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "知足常楽",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/27/75248538/d998615b3f412bbf1f1bb4bc62bafe86_7111393371103819131.png",
+    "flavor": "にがりの旨味が香る豆腐料理。豆腐を炒め、タレを絡めて両面を焼き、色づいたら完成。ごく一般的な材料を使っているが、濃厚な風味は香り高く、ご飯がすすむ。家庭料理にぴったりな一品といえる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4962?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな繁絃急管",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/27/75248538/f976ffbc5d24f6ef2ffcc15dabf9b165_1172849323542623103.png",
+    "flavor": "独特な風味の肉料理。それぞれ食感の異なるこま切り肉はさまざまな楽器を一斉に奏でたようで、繊細な味付けがたくさんの香りを巧みに融合させている。ある評論家が言うように、百の調べに乗って味が千変万化し、複雑に絡み合うこま切れ肉からは色々な味が続々と出てくる——その妙はまるで仙境に登るかのごとく…",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4960?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "繁絃急管",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/27/75248538/6fbe3a2dec450c99f6c08ef8433f5958_2757433045347191771.png",
+    "flavor": "独特な風味の肉料理。いろんな種類の肉類をこま切りにし、味付けして炒めたもの。使用する具材が複雑で、味の変化も多岐にわたるため、シェフの力量が大変試される料理である。老舗の料理屋でも、この料理はめったに見られない。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4959?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな肉の壺焼き",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/5cd4414e1d0bf768cf73e8d7e507a1aa_3875560129960656629.png",
+    "flavor": "陶器の壺に盛られた肉料理。蓋代わりのパイ生地を開けると、濃厚な肉の香りが湯気とともに押し寄せてくる。まるで雪の夜に暖炉へよく燃える薪を一本くべたかのようで、思わずその温かさに溺れてしまいそうになる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11278?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "肉の壺焼き",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/e24d2d76054a978d0f74afac5f826622_2938179391204236912.png",
+    "flavor": "陶器の壺に盛られた肉料理。切り分けた食材をそれぞれ壺に入れ、パイ生地で蓋をしてオーブンに入れる。焼き上がったらサクサクのパイの蓋を外し、サワークリームを加えて味を調える。作り方は複雑ではないものの、オーブンの温度管理や蒸し焼きの時間の見極めには、ある程度の経験が必要だ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11277?lang=ja-jp"
   },
   {
     "name": "美味しそうな肉厚ファイトバーガー",
     "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/09/b1b7d23ceb0c76352ba49501a1437867_85990258134844066.png",
     "flavor": "肉厚パティで作ったバーガー。「その美味しさで美食家を圧倒せよ！」という想いを胸に作られた。分厚く切られた肉厚のパティと、その旨味を引き立たせるさまざまな食材の組み合わせは圧巻。かぶりついた瞬間、まさに圧倒的な満足感が得られること間違いなし…",
-    "link": "https://wiki.hoyolab.com/pc/genshin/entry/13842?lang=ja-jp"
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/13842?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "肉厚ファイトバーガー",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/09/a49ebd642859453257ea5f32de39d2bb_8058775604471458803.png",
+    "flavor": "肉厚パティで作ったバーガー。焼き上げられた柔らかいバンズ生地からは、かすかに焦げ目のついた香りが漂っている。ジューシーなお肉と濃厚なソースの相性はぴったりだ。様々な食材と相まって、奥行きのある食感とたっぷりの栄養をもたらしてくれる一品。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/13841?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな肉詰め豆腐",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/05/15/fa8eae7e6d46a55e841e177e997944e1_5999099290270333084.png",
+    "flavor": "肉餡を詰めた豆腐料理。金縁の骨灰磁器の平皿に、4つの黄金色に輝く肉詰め豆腐がきれいに並べられている。湯気が香りを伴って立ち上り、鼻腔をくすぐるとたちまち食欲がそそられる。豆腐をぺろりと平らげた後に皿に残る琥珀色のタレは、ご飯に混ぜて食べると極上の味わいだ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/10789?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "肉詰め豆腐",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/05/15/7e7ffa26c8c1b460ac17a070420a3a43_8546657364073662532.png",
+    "flavor": "肉餡を詰めた豆腐料理。豆腐の中央をくり抜き、味をつけた肉餡を詰めて黄金色になるまで揚げる。その後、タレをかけて煮込めば完成だ。シンプルで目立たない食材は、このようにして街の人々に最も親しまれる味へと姿を変える。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/10788?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな良茶満月",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/10/75248538/5cdd9132dcf2e255e490df88d66cc089_6416606948223745023.png",
+    "flavor": "卵黄が入った茶葉のお菓子。舌触りの良い卵黄がほろほろとほぐれ、そこに幽谷のかすかなお茶の香りが混ざり合う。ほんの一口かじるだけで確実に幸せな気持ちになることができ、うっとりとする。飽きることなく何個でも食べられ、最後は口の端についた皮さえも逃がさず食べたくなる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4981?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "良茶満月",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/09/75248538/e1e07c17bd28938b2995b3357d4cbb6b_6302744490358336277.png",
+    "flavor": "卵黄が入った茶葉のお菓子。まず塩漬け卵を蒸し焼きにして、餡で包む。そして茶葉の粉末を加えた皮で覆い、満月の形状になるようにこねて、焼き上げる。外はサクサク、中の餡は甘じょっぱい。異なる味が層となり、人々を魅了する。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4980?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな花と果実のトリオ",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/25/75248538/1a69782042748a1fc6c9ca4f32f1a228_7607592714850674716.png",
+    "flavor": "ロマンチックな匂い溢れるデザート。甘ったるい香りが漂うサクサクの皮と口当たりのいい爽やかなフルーツ餡が口の中で溶け込み合う絶品。一番歓声を上げたくなるのは、こんがり焼き色と雪のような真っ白がいい具合に混じったメレンゲ。まるで太陽の光で焼かれた雲のようで、まさに空へ舞い上がるほどの美味しさを舌先にたっぷりとプレゼントしてくれる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4155?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "花と果実のトリオ",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/28/75248538/9ded4f98b5ce67e2f177250249738240_1139196871969039171.png",
+    "flavor": "ロマンチックな匂い溢れるデザート。用意したタルト生地にジャムとバブルオレンジのフィリングを載せてさらに生地を重ね、メレンゲを乗せてオーブンで焼けば出来上がり。花と果物の三重の香りをいっぺんに楽しむことができて、食後のデザートにはもってこいな一品。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4157?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな蜜汁チャーシュー",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/10/75248538/c863f328c041f2268a452044e47b119a_6302031794386406345.png",
+    "flavor": "璃月伝統の焼き料理の一つ。赤くふっくらとしており、香りは芳醇で味は濃厚。一目見ただけで食べたくてたまらなくなるだろう。口に入れると甘みのある肉からたっぷりの肉汁が広がる。ご飯一杯ではとても足りないだろう！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4978?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "蜜汁チャーシュー",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/09/75248538/8e963140a273bd2abc25f1f465ace439_8252704958718032792.png",
+    "flavor": "璃月伝統の焼き料理の一つ。「叉焼」という名の通り、しっかり漬け込んだ肉を特製の鉄の「叉」に刺し、かまどに吊るして焼き上げたもの。出来立てのチャーシューの美味しさは多くの美食家を虜にしている。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4977?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな豊穣のフルーツジュース",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/17/f59fd49715d311c54fd800c8daf86b58_2520712956061682340.png",
+    "flavor": "爽やかな香りのフレッシュなジュース。まるで朝の果樹園にいるような感覚に包まれる。露のついた果物が舌の上で溶け、元気がみなぎる…あれ？どうして(♂:俺♀:私)はトレーニングジムのほうに走っているんだろう？",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7536?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "豊穣のフルーツジュース",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/17/39d6fe165d46d21785da65c8101c9177_7236678719378364978.png",
+    "flavor": "爽やかな香りのフレッシュなジュース。健康にいいうえ、眠気を覚ます効果もある。「豊穣の邦」のトレーニング好きは、ほぼ毎日飲みにくる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7535?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな豊穣瑞雪餅",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/fcc483f25085d4a727fb229867d1b2ed_7108064966210894146.png",
+    "flavor": "米で作られた璃月のお菓子。新雪のように真っ白で、食感も淡く、さらりと溶けていく。食べ終わっても、すっきりとした繊細な甘さが心地よく残る。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/9157?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "豊穣瑞雪餅",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/12/2236352ac79a25cbaf6e0d7dd52e3150_175443310185090548.png",
+    "flavor": "米で作られた璃月のお菓子。米粉に砂糖と水を混ぜ合わせ、丸めて型に詰めたら、あとは蒸すだけ。真っ白に蒸し上がった姿は、まるで五穀豊穣をもたらす瑞雪のよう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/9156?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな超贅沢盛り合わせピザ",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/04/06/171031298/2721dd9bdee29277da7650edecf80076_13977028288001918.png",
+    "flavor": "トッピングの豊富なピザ。出来たての湯気の中、パリッとした耳を軽く引っ張ると、まるで滝のようなチーズが香ばしい肉の香りを纏って、舌を満足させてくれる。もちろん、満腹感もがっつりだ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3697?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "超贅沢盛り合わせピザ",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/04/06/171031298/6a7a0bf48ff912a0ae4925246f44b24b_5891705559068489465.png",
+    "flavor": "トッピングの豊富なピザ。まずたくさんのハムを下に敷いて、小さく切った獣肉を加えていき、肉によって他とは比べものにならない満足感を作り出す。焼いた後は、肉の香ばしさとチーズの濃厚さが絡み合い、人を魅了する味となる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3696?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな辺境クリスプ・ブレッド",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/d509786530d8b64ea13450ac3bc0e899_5327595619620569590.png",
+    "flavor": "ライ麦で作られたクリスプ・ブレッド。コクのある穀物の香りは、まるで麦畑からの挨拶のよう。素朴な味わいが、何ものにも代えがたい安らぎを与えてくれる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8665?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "辺境クリスプ・ブレッド",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/743580e2234d62c8a862b7acfad620ee_638446284358553642.png",
+    "flavor": "ライ麦で作られたクリスプ・ブレッド。生地の模様は寒波石で型押しされており、中央の穴も寒波石を模しているという。ほとんど水分を含まないため、長期保存に適している。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8664?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな野菜の缶詰スープ",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/07/ba7019e64fa5c1cf2fb49853990d0246_2867153786736115677.png",
+    "flavor": "いろんな野菜で作られたスープ。極めてシンプルな調理法で野菜本来の味を引き出した。一口飲むだけで、お腹から全身へ、ホッと温かくなっていく。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/9166?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "野菜の缶詰スープ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/07/4d68d249eb24056981603c05f997215d_4769680547854527168.png",
+    "flavor": "いろんな野菜で作られたスープ。様々な具材を細かく切って水から煮込んだ、シンプルな一品。あっさりとして美味しく、しかもヘルシー。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/9165?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな金玉満堂",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/27/75248538/da24ab22c1dd1b066084b3cda642d784_3086648837396925045.png",
+    "flavor": "新鮮な香り漂う璃月の料理。なめらかに練り上げたカニの身とみそがプリプリしたエビを包んだ様は、まるで精巧に細工された宝物のようで、思わず食指が動く。味見をすると、口の中に新鮮な香りがあふれ、舌の上では波が湧き上がる——エビとカニの群れがなす、美味の川を堪能できるだろう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4957?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "金玉満堂",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/27/75248538/9e13e2e1fbcad06b4b91ad2e59d1f008_2074051495362363935.png",
+    "flavor": "新鮮な香り漂う璃月の料理。味付けされたエビに、濃厚なかにみそを合わせて焼き上げたもの。輝くかにみそはまるで金、透き通ったエビはまるで玉のようであることから、「金玉満堂」と名付けられた。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4956?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな鍛金冷玉",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/02/22/0ac359a425f2ab12a6a58df180d7d88a_6996112096464949684.png",
+    "flavor": "璃月の鶏肉料理。鶏皮は歯切れがよく弾力があり、煮こごりは豊潤な脂の香りを放つ。引き締まった身は塩味と旨味を兼ね備え、骨ですらほのかな甘みを感じさせる…様々な風味が絡み合い、味覚を完全に征服する。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/9875?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "鍛金冷玉",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/02/09/fb479c027b647cb6e0ca97006d4a6813_4606327915413879666.png",
+    "flavor": "璃月の鶏肉料理。調理時に複雑な香料は加えず、新鮮な食材そのものの味わいを最大限に引き出すことにこだわっている。皮はなめらかで肉は柔らかく、旨味たっぷり。タレをつけるとより一層風味が増す。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/9874?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな雪国スープ",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/cc817b3f7b113241a1d2bc89a9534247_4056814356555913230.png",
+    "flavor": "冷製のスープ。微かに光を帯びた乳白色のスープは、口に含むと清らかな白雪のようで、即座にサワークリームの豊かなコクが広がり、気分をすっきりさせてくれる。野菜のシャキシャキ感、卵黄のしっかりとした食感、角切りハムの旨味と、ひとさじごとに違った食感が楽しめ、まるで美味しいサプライズボックスを開けているかのようだ。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11287?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "雪国スープ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/bdea188fc9a985014394616d6dfa6345_3080076392461523783.png",
+    "flavor": "冷製のスープ。火を通した食材を器に均等に敷き詰め、そこにサワークリームで調えたスープを注ぐ。スネージナヤ人の中には、最も寒い日に大きな器一杯の冷たいスープを一気に飲み干すことに挑戦し、自らが厳しい寒さに打ち勝つ猛者であることを証明しようとする者もいる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11286?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな雪色ノクターン",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/02/c818c0cc864781bee6a0ad6957c49837_631156280400582130.png",
+    "flavor": "炭酸入りの特製ドリンク。ピンクとオレンジ色の液体がグラスの中で静かに揺れ、きめ細かな気泡が我先にと立ち上る様子は、夜に粉雪がとめどなく舞い落ちる光景によく似ている。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/13663?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "雪色ノクターン",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/02/3cde6c6b2ac865ebdec1825da051444d_7179539861950122410.png",
+    "flavor": "炭酸入りの特製ドリンク。ベリーとライ麦を醸造し、ソーダを注いでブレンドしたもの。口当たりは甘酸っぱく、麦の香りが広がる。ノンアルコールだが、決して物足りなさを感じさせない。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/13662?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな香味ミートロール",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/02/17/132746206/a446c17005e879b045f07f0506bc982c_6040049332763655108.png",
+    "flavor": "ひき肉をベースにした料理。パリッとした歯ざわりの皮に、風味豊かなおいしい具が包まれていて、普通のミートロールよりも層が厚いのが特徴。一つ食べるだけで、肉の香りが幸福感とともに脳天を突き抜け、独特の味わいを楽しめる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3471?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "香味ミートロール",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/02/17/132746206/0a95de77d47e8797e046592d9ff48a95_4857671191051359193.png",
+    "flavor": "ひき肉をベースにした料理。まずは小麦を砕いて炊き、ひき肉を混ぜて皮を作る。そして玉ねぎと肉を炒めて具を作り、最後にミートロールをこねて、黄金色になるまで揚げる。火加減をうまく調整できれば、簡単にたらふくお肉を楽しめる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3469?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな高らかな歌声",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/12/08/169033420/d6a4a8080067e1d9441524ac4726d238_6091146414351320363.png",
+    "flavor": "スッとするのど飴。透き通った飴が喉に冷たい風を送り込み、湧き出る泉のように喉を潤してくれる。澄んだ声は生まれたばかりの小鳥のように翼を広げ、待ちに待った空へと飛んでいく…",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7182?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "高らかな歌声",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/11/23/75248538/1271bf87c8aafdd065a0b05b3bf43a9a_5167486698404827354.png",
+    "flavor": "スッとするのど飴。花翼の集の秘密兵器で、喉を潤すのに使われているらしい。たくさん舐めて高らかに歌おう！ただし、舐め過ぎ注意。過度の糖分はかえって喉をカサカサにしてしまう。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/7181?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな魚のクリームソース",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/01/26/194600931/4ce7e274a0532e45bdf044a3eaf41df0_1298480276799799367.png",
+    "flavor": "魚にソースをかけた料理。繊細なクリームソースの上に横たわる白く透き通った魚肉は、一口食べただけで魚が飛び出すような新鮮な美味しさを感じさせてくれる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3377?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "魚のクリームソース",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/01/26/194600931/b2f21c22613631c006551f3de013993f_6485653124063232430.png",
+    "flavor": "魚にソースをかけた料理。新鮮な魚を干して焼き上げ、パリッとした皮と香ばしい魚肉に雪のようなクリームソースと緑のミントを飾る。調理法はシンプルだが、独特な風味がある。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/3382?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな魚のミントソースグリル",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/07/75248538/fd9d6abdbf2f4bbe1284d195d2bfe4bd_7316689879253543299.png",
+    "flavor": "たっぷりソースの絡んだ焼き魚。香ばしいカリカリの皮と、柔らかく弾力のある身…ごく普通の調理方法が生んだ、最上の味わい。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6713?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "魚のミントソースグリル",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/03/75248538/85ccb3aa4a2e2b7f4948afa165f20b92_2782579640128171102.png",
+    "flavor": "たっぷりソースの絡んだ焼き魚。魚の身に切り込みを入れ、腹に香料を入れて焼き上げた後、濃厚なミントソースをかければ完成。爽やかな香りに満ちた魚肉が食欲をそそる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/6712?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな鮮魚のストロガニナ",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/efca5b49abda71df1602b5119226e5cc_3321912044755483314.png",
+    "flavor": "細長い魚の切り身。紙のように薄い魚肉が、小さな氷の彫刻の花びらのように皿に盛られている。一片つまんで口に入れると、すっきりとした甘みが舌先で雪のように溶けて広がる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11284?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "鮮魚のストロガニナ",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/8745a116e62bc370547ebc9b2dab32e9_8152661230837760788.png",
+    "flavor": "細長い魚の切り身。鋭い刃物で凍った魚の表面を斜めに削ぎ、薄く長い巻き状の切り身にしたもの。一般的には粗塩をつけて食べる、スネージナヤでよく見られる生食の冷菜。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/11283?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな鳥肉のホワイトベリー漬け焼き",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/d2efb66022125afdaf01b4dfdde59f15_2735843161312626936.png",
+    "flavor": "切り分けられた鳥肉の料理。琥珀のように透き通ったソースが、隅々まで均一に絡んでいる。酸味と甘みのある衣の中には、柔らかくジューシーな肉の塊が詰まっており、どんな主食と合わせてもあっという間に食べてしまう一品！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8687?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "鳥肉のホワイトベリー漬け焼き",
+    "quality": "normal",
+    "image": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/a760dcc503a3d4c4c822909c2dd2ff89_2612876053979348338.png",
+    "flavor": "切り分けられた鳥肉の料理。国外からナド・クライに伝わり広まった料理と言われている。味は甘酸っぱく、確かに美味しい。ただ、名前だけ見ると…鳥肉のスイートフラワー漬け焼きを真似たのだろうか？",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/8686?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな鴨肉のコンフィ",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/bbee3d761dd107f78c44025eb2244a76_8888008471856957578.png",
+    "flavor": "焼いて仕上げた料理。ふっくらとジューシーな鴨のもも肉は「コンフィ」という名の魔法によって、皮はカリッと、肉質はちょうどいい加減の柔らかさに仕上がっている…調理に費やした時間と苦労がこの瞬間、全て報われたのだ！",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4164?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "鴨肉のコンフィ",
+    "quality": "normal",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/26/75248538/44e1018cbfbd80c68b73ded383f5ca92_5523948226805772646.png",
+    "flavor": "焼いて仕上げた料理。香辛料と塩にしばらく漬け込んだ鴨のもも肉をきれいに洗い、鴨の脂に漬けて弱火でじっくり煮込む。最後に煮込んだもも肉をからりと焼き上げて出来上がり。鴨の脂で香ばしく焼き上げたジャガイモとともにいただけば、これぞ逸品。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/4166?lang=ja-jp"
+  },
+  {
+    "name": "美味しそうな鴨胸肉のオレンジソースソテー",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/06/07/75248538/7f9ac358fc7a417dfeb0bfca654fc723_8193509580283923475.png",
+    "flavor": "果物の香りがする肉料理。柑橘の香りがジューシーな鴨肉に独特の甘さを添える。完全に飲み込む前に、フォークが次の一切れに移ってしまう——待ちきれないほどの美味しさなのだ。フォンテーヌの食文化がいかに変化しようとも、この料理が定番の一品として残り続けているのも納得できる。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/5718?lang=ja-jp",
+    "quality": "delicious"
+  },
+  {
+    "name": "鴨胸肉のオレンジソースソテー",
+    "quality": "normal",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/06/07/75248538/ec8a8fdbb8bb79376eb09e61f3e76c74_4660692981092509091.png",
+    "flavor": "果物の香りがする肉料理。鴨の胸肉を焼いてからスライスして盛り付け、バブルオレンジで作ったソースをかける。カリッとした皮と分厚く柔らかい肉、そして酸味の効いたソースが合わさり、フォンテーヌの伝統的な美味しさを織りなす。",
+    "link": "https://wiki.hoyolab.com/pc/genshin/entry/5717?lang=ja-jp"
   }
 ]
