@@ -1,0 +1,48 @@
+name: 料理データを更新
+
+# 手動実行と、週1回の自動実行。
+# スクリプト自体を変更するプルリクエストでも動かして、
+# foods.json が作れることをマージ前に確かめる。
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 18 * * 0" # 日本時間 月曜 3:17 ごろ
+  pull_request:
+    paths:
+      - "update_foods.py"
+      - ".github/workflows/update-foods.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-foods
+  cancel-in-progress: false
+
+jobs:
+  update-foods:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # プルリクエストでは、その枝自体に foods.json を戻す
+          ref: ${{ github.head_ref || github.ref_name }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: HoYoWiki から料理データを取得
+        run: python3 update_foods.py
+
+      - name: 変更があればコミット
+        run: |
+          if [ -z "$(git status --porcelain -- foods.json)" ]; then
+            echo "foods.json に変更はありませんでした"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add foods.json
+          git commit -m "料理データを自動更新"
+          git push origin "HEAD:${{ github.head_ref || github.ref_name }}"
