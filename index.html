@@ -192,104 +192,27 @@ titleBgm.addEventListener("timeupdate", () => {
   
 });  
   
-const foods = [  
- /*モンド*/   
-    
-{    
-  name:"美味しそうなアップルシュトゥルーデル",    
-  image:"https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/09/06/75248538/f1a8b5eb086db5004a298eedeb3f9f41_6150476580846727733.png?x-oss-process=image%2Fformat%2Cwebp",    
-  flavor:"リンゴをベースにした伝統的なスイーツ。甘いリンゴの香りが鼻から抜けると、暖炉の傍にいるかのような幸福感に包まれる。一口目を飲み込まないうちから、まるで誰かに操られるかのように、フォークは次の一切れへと伸びていく。",    
-  link:"https://wiki.hoyolab.com/pc/genshin/entry/6695?lang=ja-jp"    
-},    
-    
-{    
-  name:"美味しそうな「お肉ツミツミ」",    
-  image:"https://upload-static.hoyoverse.com/hoyolab-wiki/2022/12/11/194600931/7f32723cfabd2b75a1a9ae5189579b53_8483101986751071701.png?x-oss-process=image%2Fformat%2Cwebp",    
-  flavor:"たくさんの材料を使った肉料理。食材を積み重ねて目でも楽しめる。適切な割合になっているので、どの層の組合せを食べても食べ飽きない。あぁ、もっと高く積み重ねてみたいなぁ。",    
-  link:"https://wiki.hoyolab.com/pc/genshin/entry/1370?lang=ja-jp"    
-},    
+let foods = [];
+
+fetch("foods.json")
+  .then((response) => {
+    if (!response.ok) throw new Error("foods.json が読めませんでした");
+    return response.json();
+  })
+  .then((data) => {
+    foods = data;
+  })
+  .catch((error) => {
+    console.error(error);
+  });  
   
-  /*璃月*/  
-  
-  {    
-  name: "美味しそうな大肉団子の醤油煮",    
-  image: "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/10/75248538/d2b2ee543f7d6df61ee9813eba8337ea_8014396247676352735.png",    
-  flavor: "伝統的な璃月の名物料理。青々とした刻みネギと赤い肉団子がお互いを引き立て合っている。繊細かつ卓越した包丁さばきによって、口に入れるとすぐにとろけ、脂がのっているのにしつこくない。一口食べれば、思わず絶賛の声が漏れる。すべて平らげれば、きっと幸運に恵まれるだろう。",    
-  link: "https://wiki.hoyolab.com/pc/genshin/entry/4975?lang=ja-jp"    
-},  
-    
-  /*スメール*/    
-  
-{  
-  name:"美味しそうなバターチキン",  
-  image:"https://upload-static.hoyoverse.com/hoyolab-wiki/2022/09/19/132746206/123914095668cc24ecba8ce6203f6e3e_6356619267971910408.png",  
-  flavor:"風味豊かな料理。滑らかなソースが柔らかくジューシーなチキンをまんべんなく包み込み、口の中に広がる豊かな調味料が「美味しさの元素爆発」をもたらし…おっと、いつの間にかお皿が空っぽ。ソースも最後の一滴まで、ナンにつけて平らげちゃった。",  
-  link:"https://wiki.hoyolab.com/pc/genshin/entry/2786?lang=ja-jp",  
-  },  
-  
-  {    
-    name: "美味しそうなポテトボート",    
-    image: "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/01/26/194600931/ad584297947ddc7f504fa006d96087f4_7199494019389018772.png",    
-    flavor: "焼き上げたお菓子。砂金の川のように流れ出す魅力的なチーズが香りを凝縮し、美味しいルッカデヴァータダケと繊細で柔らかいジャガイモを運んでくれる。口に入れれば、まるで船に乗って、川をのんびり漂っているかのような気分に。この美食の旅が少しでも長く続きますように…",    
-    link: "https://wiki.hoyolab.com/m/genshin/entry/3376?lang=ja-jp"    
-  },    
-      
-  {    
-    name:"美味しそうなマサラチーズボール",    
-    image:"https://upload-static.hoyoverse.com/hoyolab-wiki/2022/09/19/194600931/c7e5579c25ad39d4be1c2b1abf809206_5750200935067516739.png?x-oss-process=image%2Fformat%2Cwebp",    
-    flavor:"パイモンが目を瞑り、長いこと思い悩んだ末に改良したアランナラ料理だが──実はスメールで古くから流行していた調理法。独自の香料の加え方により、素材そのものの味が引き出されている。このおかげで味覚が少し刺激され、味がより豊かになった…チーズボールの外側のカリッとした食感と内側のやわらかい食感が、熱々のポテトの食感と補い合っている。",    
-    link:"https://wiki.hoyolab.com/pc/genshin/entry/2777?lang=ja-jp"    
-  },    
-      
-/*フォンテーヌ*/    
-  
-  {  
-  name:"美味しそうなガーリックバゲット",  
-  image:"https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/136a63f3b3e261bc680582d402e2da6a_6409653201387545800.png",  
-  flavor:"スライスしたバゲット。フォンテーヌでは、一番美味しいバゲットを作るパン職人を選抜する大会が定期的に開かれるという。選抜されたパン職人はパレ・メルモニアでその腕を披露することになる。もしこのバゲットで大会に参加したら、優勝すること間違いなし！",  
-  link:"https://wiki.hoyolab.com/pc/genshin/entry/4172?lang=ja-jp"  
-},  
-    
-  {  
-  name:"美味しそうなフォンテーヌ風オニオンスープ",  
-  image:"https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/af7f6f66ca7ee9c51268c577ffb71dff_5329398968785237942.png",  
-  flavor:"玉ねぎがベースのスープ。とろーんと伸びる金色のチーズに、上の面はサクサクで下の面はジュワーッと柔らかいパン。玉葱のコクに薄めの塩味がアクセントとなり、少しいただくだけで全身がぽっかぽかになる。",  
-  link:"https://wiki.hoyolab.com/pc/genshin/entry/4182?lang=ja-jp"  
-  },  
-    
-  {    
-    name: "美味しそうなポートフィッシュバーガー",    
-    image: "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/07/c3e8bb38461133917e89f421f6a0837e_3155595721850938215.png?x-oss-process=image%2Fformat%2Cwebp",    
-    flavor: "魚肉を挟んだハンバーガー。しっかりとしたバンズ、柔らかな魚の切り身、シャキシャキとした具材が織りなす食感のグラデーションに、思わず大口を開けて平らげてしまいたくなる。この本場の味を毎日楽しむために、一家そろってドーンマンポートへ移住した人がいるという噂すらあるが、あながち大袈裟な話でもなさそうだ…",    
-    link: "https://wiki.hoyolab.com/pc/genshin/entry/10466?lang=ja-jp"    
-  },    
-    
-  {    
-    name:"美味しそうなポート風トリップ",    
-    image:"https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/08/75248538/641f92beb2516083c521625ad863bbad_8070765725830688129.png?x-oss-process=image%2Fformat%2Cwebp",    
-    flavor:"内臓を主な材料とした料理。大きくてホロホロのハチノスは、フルーティーな香りを放っている。意表を突く斬新さはないが、芳醇な伝統の風味に満ちる。食べ始めたら、もうフォークが止まらない！",    
-    link:"https://wiki.hoyolab.com/pc/genshin/entry/4439?lang=ja-jp"    
-  },    
-    
-  {    
-    name:"美味しそうなミートソースラザニア",    
-    image:"https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/24/75248538/9ace902ff51ce7bc990ed82a409ac8f2_7754634416148769966.png?x-oss-process=image%2Fformat%2Cwebp",    
-    flavor:"焼き上げたパスタ料理。鍋と火の歌の中で精練されたミートソースが、ラザニア用パスタとチーズで築き上げられた王座で王冠をその手に。口に入れた瞬間、言葉では言い表せない程の美味しさに脳が占領され、今日を「ミートソースラザニアの日」と定めたくなる。",    
-    link:"https://wiki.hoyolab.com/pc/genshin/entry/4177?lang=ja-jp"    
-  },   
-  
-  /*イベントやメール等配布のやつ*/  
-  {  
-  name:"美味しそうな獣肉シチュー",  
-  image:"https://upload-static.hoyoverse.com/hoyolab-wiki/2023/02/25/171031298/cb8acae3c537b5e67e09577a33a782ce_8136403050030497185.png?x-oss-process=image%2Fformat%2Cwebp",  
-  flavor:"煮込んだ料理。濃厚なスープと旨味たっぷりの獣肉が香ばしい香りを漂わせる。野菜は十分に煮込まれ、豊かな味をもたらした…このような美味い一品は、湯気が立ってもついつい食べたくなってしまい、あっという間に飲み干してしまう…そうだ、スープにパンをつけて食べるのも悪くないかも？",  
-  link:"https://wiki.hoyolab.com/pc/genshin/entry/1435?lang=ja-jp"  
-},  
-    
-];  
-  
-function drawFood() {  
-  
+function drawFood() {
+
+  if (foods.length === 0) {
+    alert("料理を読み込み中です。少し待ってからもう一度押してください。");
+    return;
+  }
+
   if (soundEnabled && titleBgm.paused) {  
     titleBgm.play().catch(() => {});  
   }  
